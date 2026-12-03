@@ -22,12 +22,14 @@
     "alertsNone": "Avisos, sin alertas",
     "alertsNearby_one": "Avisos, {{count}} alerta cercana",
     "alertsNearby_other": "Avisos, {{count}} alertas cercanas",
-    "logout": "Cerrar sesión"
+    "logout": "Cerrar sesión",
+    "alertsEmpty": "No hay ninguna mascota perdida cerca. Si se pierde alguna en tu barrio, te avisaremos."
   },
   "language": {
     "label": "Idioma"
   },
   "errors": {
     "generic": "Algo ha fallado. Inténtalo de nuevo."
-  }
+  },
+  "documentTitle": "PetPanic · Mascotas perdidas y zonas de paseo"
 }

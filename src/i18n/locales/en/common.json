@@ -22,12 +22,14 @@
     "alertsNone": "Alerts, none nearby",
     "alertsNearby_one": "Alerts, {{count}} nearby",
     "alertsNearby_other": "Alerts, {{count}} nearby",
-    "logout": "Log out"
+    "logout": "Log out",
+    "alertsEmpty": "No lost pets nearby. If one goes missing in your area, we'll let you know."
   },
   "language": {
     "label": "Language"
   },
   "errors": {
     "generic": "Something went wrong. Please try again."
-  }
+  },
+  "documentTitle": "PetPanic · Lost pets and walking zones"
 }

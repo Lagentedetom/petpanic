@@ -64,7 +64,7 @@ export default function NotificationPrompt() {
             </div>
             <div className="flex-1">
               <h4 className="font-bold text-sm mb-1">{t('notificationPrompt.title')}</h4>
-              <p className="text-stone-400 text-xs leading-relaxed mb-3">
+              <p className="text-stone-500 text-xs leading-relaxed mb-3">
                 {t('notificationPrompt.text')}
               </p>
               <div className="flex gap-2">

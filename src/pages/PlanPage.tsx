@@ -230,7 +230,7 @@ export default function PlanPage() {
                   )}
                 </span>
                 <span className="block font-display text-2xl font-extrabold text-orange-400">{priceOf(interval)}</span>
-                <span className="block text-xs text-stone-400">{interval === 'year' ? t('social.perYear') : t('social.perMonth')}</span>
+                <span className="block text-xs text-stone-500">{interval === 'year' ? t('social.perYear') : t('social.perMonth')}</span>
               </button>
             ))}
           </div>
@@ -257,10 +257,10 @@ export default function PlanPage() {
           ) : (
             <p className="text-sm text-stone-300">{t('social.storeSoon')}</p>
           )}
-          {canBuyHere && isTrialing && <p className="text-xs text-stone-400 -mt-2">{t('social.trialNote')}</p>}
+          {canBuyHere && isTrialing && <p className="text-xs text-stone-500 -mt-2">{t('social.trialNote')}</p>}
 
           {native ? (
-            <div className="space-y-3 text-xs text-stone-400 leading-relaxed">
+            <div className="space-y-3 text-xs text-stone-500 leading-relaxed">
               <p>{store === 'apple' ? t('legal.autoRenewApple') : t('legal.autoRenewGoogle')}</p>
               <p className="flex flex-wrap gap-x-4 gap-y-1">
                 <a href="/terminos" className="underline text-stone-300">{t('legal.terms')}</a>
@@ -274,7 +274,7 @@ export default function PlanPage() {
               )}
             </div>
           ) : (
-            <p className="text-xs text-stone-400">{t('legal.webNote')}</p>
+            <p className="text-xs text-stone-500">{t('legal.webNote')}</p>
           )}
         </section>
       )}

@@ -8,7 +8,7 @@ export default function BottomNav() {
   const { t } = useTranslation('common');
   const location = useLocation();
   const navigate = useNavigate();
-  const { nearbyAlerts } = useApp();
+  const { nearbyAlerts, showToast } = useApp();
   const path = location.pathname;
 
   const items = [
@@ -38,6 +38,7 @@ export default function BottomNav() {
         className={cn(tab, 'relative text-stone-500')}
         onClick={() => {
           if (nearbyAlerts.length > 0) navigate(`/alerts/${nearbyAlerts[0].id}`);
+          else showToast(t('nav.alertsEmpty'), 'info');
         }}
       >
         <Bell className="w-6 h-6" aria-hidden="true" />

@@ -100,7 +100,7 @@ export default function ProtectorasAltaPage() {
           <p className="text-stone-600 leading-relaxed">
             <Trans t={t} i18nKey="signup.sent.body" values={{ email }} components={{ strong: <strong />, em: <em /> }} />
           </p>
-          <p className="text-xs text-stone-400">
+          <p className="text-xs text-stone-500">
             <Trans t={t} i18nKey="signup.sent.spam" values={{ sender: 'alertas@petpanic.es' }} components={{ strong: <strong /> }} />
           </p>
         </div>
@@ -166,7 +166,7 @@ export default function ProtectorasAltaPage() {
               required
               autoComplete="postal-code"
             />
-            <p className="text-xs text-stone-400 mt-1 min-h-[1.25rem]">
+            <p className="text-xs text-stone-500 mt-1 min-h-[1.25rem]">
               {cpBase.length === 5 && cpChecking && t('signup.fields.postcodeChecking')}
               {cpBase.length === 5 && !cpChecking && cpInfo && (
                 <span className="text-stone-600">
@@ -190,7 +190,7 @@ export default function ProtectorasAltaPage() {
               className={inputClass}
               required
             />
-            <p className="text-xs text-stone-400 mt-1">{t('signup.fields.radiusHint')}</p>
+            <p className="text-xs text-stone-500 mt-1">{t('signup.fields.radiusHint')}</p>
           </Field>
         </div>
 
@@ -219,7 +219,7 @@ export default function ProtectorasAltaPage() {
           {submitting ? t('signup.submitting') : t('signup.submit')}
         </button>
 
-        <p className="text-xs text-stone-400 leading-relaxed">
+        <p className="text-xs text-stone-500 leading-relaxed">
           <Trans t={t} i18nKey="signup.consent" components={{ privacyLink: <a href="/privacidad" className="underline" /> }} />
         </p>
       </form>

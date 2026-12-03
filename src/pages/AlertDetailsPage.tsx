@@ -240,16 +240,16 @@ export default function AlertDetailsPage() {
             src={`https://www.openstreetmap.org/export/embed.html?bbox=${selectedAlert.lng - 0.002}%2C${selectedAlert.lat - 0.002}%2C${selectedAlert.lng + 0.002}%2C${selectedAlert.lat + 0.002}&layer=mapnik&marker=${selectedAlert.lat}%2C${selectedAlert.lng}`} />
           <div className="absolute bottom-4 right-4">
             <a href={`https://www.google.com/maps?q=${selectedAlert.lat},${selectedAlert.lng}`} target="_blank" rel="noopener noreferrer"
-              className="bg-white/90 backdrop-blur-sm text-stone-900 text-[10px] font-bold px-4 py-2 rounded-full shadow-lg flex items-center gap-2 hover:bg-white transition-all hover:scale-105">
+              className="bg-white/90 backdrop-blur-sm text-stone-900 text-xs font-bold px-4 py-2 rounded-full shadow-lg flex items-center gap-2 hover:bg-white transition-all hover:scale-105">
               <MapPin className="w-3 h-3 text-red-600" /> {t('details.openInMaps')}
             </a>
           </div>
         </div>
 
         <div className="p-6 grid grid-cols-2 gap-4 border-b border-stone-100 bg-stone-50/50">
-          <div><h4 className="text-[10px] font-bold uppercase tracking-widest text-stone-400 mb-1">{t('details.breed')}</h4><p className="text-sm font-medium">{selectedAlert.pet_breed || t('details.notSpecified')}</p></div>
-          <div><h4 className="text-[10px] font-bold uppercase tracking-widest text-stone-400 mb-1">{t('details.color')}</h4><p className="text-sm font-medium">{selectedAlert.pet_color || t('details.notSpecified')}</p></div>
-          <div className="col-span-2"><h4 className="text-[10px] font-bold uppercase tracking-widest text-stone-400 mb-1">{t('details.traits')}</h4><p className="text-sm text-stone-600 italic">"{selectedAlert.pet_traits || t('details.noDescription')}"</p></div>
+          <div><h4 className="text-xs font-bold uppercase tracking-widest text-stone-500 mb-1">{t('details.breed')}</h4><p className="text-sm font-medium">{selectedAlert.pet_breed || t('details.notSpecified')}</p></div>
+          <div><h4 className="text-xs font-bold uppercase tracking-widest text-stone-500 mb-1">{t('details.color')}</h4><p className="text-sm font-medium">{selectedAlert.pet_color || t('details.notSpecified')}</p></div>
+          <div className="col-span-2"><h4 className="text-xs font-bold uppercase tracking-widest text-stone-500 mb-1">{t('details.traits')}</h4><p className="text-sm text-stone-600 italic">"{selectedAlert.pet_traits || t('details.noDescription')}"</p></div>
         </div>
 
         <div className="p-6 bg-orange-50 border-b border-orange-100">
@@ -307,7 +307,7 @@ export default function AlertDetailsPage() {
               </button>
             </form>
           ) : (
-            <div className="pt-4 text-center text-xs text-stone-400 italic">
+            <div className="pt-4 text-center text-xs text-stone-500 italic">
               {t('chat.closed')}
             </div>
           )}

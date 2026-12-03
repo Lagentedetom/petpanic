@@ -67,7 +67,7 @@ export default function ProfilePage() {
                 <input id="profile-last-name" required type="text" autoComplete="family-name" value={profileForm.last_name} onChange={e => setProfileForm(prev => ({ ...prev, last_name: e.target.value }))} className="w-full bg-stone-50 border border-stone-200 rounded-2xl px-5 py-3 focus:ring-2 focus:ring-orange-500 outline-none" placeholder={t('form.lastNamePlaceholder')} /></div>
               <div className="space-y-2"><label htmlFor="profile-display-name" className="text-sm font-bold uppercase tracking-wider text-stone-500">{t('fields.displayName')}</label>
                 <input id="profile-display-name" type="text" autoComplete="username" value={profileForm.display_name} onChange={e => setProfileForm(prev => ({ ...prev, display_name: e.target.value }))} className="w-full bg-stone-50 border border-stone-200 rounded-2xl px-5 py-3 focus:ring-2 focus:ring-orange-500 outline-none" placeholder={t('form.displayNamePlaceholder')} />
-                <p className="text-[10px] text-stone-400">{t('form.displayNameHint')}</p></div>
+                <p className="text-xs text-stone-500">{t('form.displayNameHint')}</p></div>
             </div>
             <div className="flex gap-4">
               <button type="button" onClick={() => setIsEditing(false)} className="flex-1 bg-stone-100 text-stone-600 font-bold py-4 rounded-2xl transition-all">{t('form.cancel')}</button>
@@ -84,10 +84,10 @@ export default function ProfilePage() {
             </div>
             <div className="space-y-4 pt-4 border-t border-stone-100">
               <div className="grid grid-cols-2 gap-4">
-                <div className="space-y-1"><p className="text-[10px] font-bold text-stone-400 uppercase tracking-widest ml-1">{t('fields.firstName')}</p><p className="bg-stone-50 p-3 rounded-xl font-medium text-stone-600">{userProfile?.first_name || '-'}</p></div>
-                <div className="space-y-1"><p className="text-[10px] font-bold text-stone-400 uppercase tracking-widest ml-1">{t('fields.lastName')}</p><p className="bg-stone-50 p-3 rounded-xl font-medium text-stone-600">{userProfile?.last_name || '-'}</p></div>
+                <div className="space-y-1"><p className="text-xs font-bold text-stone-500 uppercase tracking-widest ml-1">{t('fields.firstName')}</p><p className="bg-stone-50 p-3 rounded-xl font-medium text-stone-600">{userProfile?.first_name || '-'}</p></div>
+                <div className="space-y-1"><p className="text-xs font-bold text-stone-500 uppercase tracking-widest ml-1">{t('fields.lastName')}</p><p className="bg-stone-50 p-3 rounded-xl font-medium text-stone-600">{userProfile?.last_name || '-'}</p></div>
               </div>
-              <div className="space-y-1"><p className="text-[10px] font-bold text-stone-400 uppercase tracking-widest ml-1">{t('fields.friendCode')}</p><p className="bg-orange-50 p-3 rounded-xl font-bold text-orange-600 tracking-widest">{userProfile?.friend_code}</p></div>
+              <div className="space-y-1"><p className="text-xs font-bold text-stone-500 uppercase tracking-widest ml-1">{t('fields.friendCode')}</p><p className="bg-orange-50 p-3 rounded-xl font-bold text-orange-600 tracking-widest">{userProfile?.friend_code}</p></div>
             </div>
             <button
               onClick={() => navigate('/plan')}
@@ -104,7 +104,7 @@ export default function ProfilePage() {
             </button>
 
             <div className="space-y-1 mt-6">
-              <label htmlFor="profile-language" className="block text-[10px] font-bold text-stone-400 uppercase tracking-widest ml-1">{t('common:language.label')}</label>
+              <label htmlFor="profile-language" className="block text-xs font-bold text-stone-500 uppercase tracking-widest ml-1">{t('common:language.label')}</label>
               <select
                 id="profile-language"
                 value={currentLanguage}
@@ -126,7 +126,7 @@ export default function ProfilePage() {
 
       {!isEditing && (
         <button onClick={() => setShowDeleteConfirm(true)}
-          className="w-full flex items-center justify-center gap-2 text-stone-400 text-xs font-medium hover:text-red-600 transition-colors py-4">
+          className="w-full flex items-center justify-center gap-2 text-stone-500 text-xs font-medium hover:text-red-600 transition-colors py-4">
           <Trash2 className="w-4 h-4" /> {t('delete.button')}
         </button>
       )}

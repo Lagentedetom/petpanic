@@ -120,7 +120,7 @@ export default function LoginPage() {
           ) : (
             <form onSubmit={handleResetPassword} className="space-y-4 mb-8 text-left">
               <div className="space-y-1">
-                <label htmlFor="reset-email" className="text-[10px] font-bold uppercase tracking-widest text-stone-400 ml-2">{t('fields.email')}</label>
+                <label htmlFor="reset-email" className="text-xs font-bold uppercase tracking-widest text-stone-500 ml-2">{t('fields.email')}</label>
                 <div className="relative">
                   <Mail aria-hidden="true" className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-stone-400" />
                   <input id="reset-email" type="email" required value={email} onChange={e => setEmail(e.target.value)}
@@ -141,7 +141,7 @@ export default function LoginPage() {
             {mode === 'register' && (
               <>
                 <div className="space-y-1">
-                  <label htmlFor="auth-display-name" className="text-[10px] font-bold uppercase tracking-widest text-stone-400 ml-2">{t('fields.displayName')}</label>
+                  <label htmlFor="auth-display-name" className="text-xs font-bold uppercase tracking-widest text-stone-500 ml-2">{t('fields.displayName')}</label>
                   <div className="relative">
                     <UserIcon aria-hidden="true" className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-stone-400" />
                     <input id="auth-display-name" type="text" required value={displayName} onChange={e => setDisplayName(e.target.value)}
@@ -152,14 +152,14 @@ export default function LoginPage() {
                 </div>
                 <div className="grid grid-cols-2 gap-4">
                   <div className="space-y-1">
-                    <label htmlFor="auth-first-name" className="text-[10px] font-bold uppercase tracking-widest text-stone-400 ml-2">{t('fields.firstName')}</label>
+                    <label htmlFor="auth-first-name" className="text-xs font-bold uppercase tracking-widest text-stone-500 ml-2">{t('fields.firstName')}</label>
                     <input id="auth-first-name" type="text" required value={firstName} onChange={e => setFirstName(e.target.value)}
                       placeholder={t('fields.firstNamePlaceholder')}
                       autoComplete="given-name"
                       className="w-full bg-stone-50 border border-stone-200 rounded-2xl px-5 py-3 outline-none focus:ring-2 focus:ring-orange-500 transition-all" />
                   </div>
                   <div className="space-y-1">
-                    <label htmlFor="auth-last-name" className="text-[10px] font-bold uppercase tracking-widest text-stone-400 ml-2">{t('fields.lastName')}</label>
+                    <label htmlFor="auth-last-name" className="text-xs font-bold uppercase tracking-widest text-stone-500 ml-2">{t('fields.lastName')}</label>
                     <input id="auth-last-name" type="text" required value={lastName} onChange={e => setLastName(e.target.value)}
                       placeholder={t('fields.lastNamePlaceholder')}
                       autoComplete="family-name"
@@ -169,7 +169,7 @@ export default function LoginPage() {
               </>
             )}
             <div className="space-y-1">
-              <label htmlFor="auth-email" className="text-[10px] font-bold uppercase tracking-widest text-stone-400 ml-2">{t('fields.email')}</label>
+              <label htmlFor="auth-email" className="text-xs font-bold uppercase tracking-widest text-stone-500 ml-2">{t('fields.email')}</label>
               <div className="relative">
                 <Mail aria-hidden="true" className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-stone-400" />
                 <input id="auth-email" type="email" required value={email} onChange={e => setEmail(e.target.value)}
@@ -179,7 +179,7 @@ export default function LoginPage() {
               </div>
             </div>
             <div className="space-y-1">
-              <label htmlFor="auth-password" className="text-[10px] font-bold uppercase tracking-widest text-stone-400 ml-2">{t('fields.password')}</label>
+              <label htmlFor="auth-password" className="text-xs font-bold uppercase tracking-widest text-stone-500 ml-2">{t('fields.password')}</label>
               <div className="relative">
                 <Lock aria-hidden="true" className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-stone-400" />
                 <input id="auth-password" type="password" required value={password} onChange={e => setPassword(e.target.value)}
@@ -215,7 +215,7 @@ export default function LoginPage() {
 
             {mode === 'login' && (
               <button type="button" onClick={() => switchMode('reset')}
-                className="w-full text-stone-400 text-xs font-medium hover:text-orange-600 transition-colors">
+                className="w-full text-stone-500 text-xs font-medium hover:text-orange-600 transition-colors">
                 {t('login.forgotPassword')}
               </button>
             )}
@@ -253,9 +253,9 @@ export default function LoginPage() {
         )}
 
         <div className="flex flex-wrap justify-center gap-x-4 gap-y-1 mt-6 pt-4 border-t border-stone-100">
-          <Link to="/terminos" className="text-[10px] text-stone-400 hover:text-stone-600 transition-colors">{t('footer.terms')}</Link>
-          <Link to="/privacidad" className="text-[10px] text-stone-400 hover:text-stone-600 transition-colors">{t('footer.privacy')}</Link>
-          <Link to="/protectoras" className="text-[10px] text-stone-400 hover:text-stone-600 transition-colors">{t('footer.shelters')}</Link>
+          <Link to="/terminos" className="text-xs text-stone-500 hover:text-stone-600 transition-colors">{t('footer.terms')}</Link>
+          <Link to="/privacidad" className="text-xs text-stone-500 hover:text-stone-600 transition-colors">{t('footer.privacy')}</Link>
+          <Link to="/protectoras" className="text-xs text-stone-500 hover:text-stone-600 transition-colors">{t('footer.shelters')}</Link>
         </div>
       </motion.div>
     </div>

@@ -191,7 +191,7 @@ export default function DashboardPage() {
                   includeMargin
                 />
               </div>
-              <p className="text-[10px] text-stone-400 break-all">{PUBLIC_APP_URL}/pet/{qrPet.id}</p>
+              <p className="text-xs text-stone-500 break-all">{PUBLIC_APP_URL}/pet/{qrPet.id}</p>
               <button onClick={() => setQrPet(null)}
                 className="w-full py-3 border border-stone-200 rounded-2xl font-bold text-stone-600 hover:bg-stone-50 transition-colors">
                 {t('common:actions.close')}

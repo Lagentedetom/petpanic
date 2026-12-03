@@ -35,7 +35,7 @@ export default function PrivacyPage() {
           <h1 className="text-2xl font-bold">{t('privacy.title')}</h1>
         </div>
 
-        <p className="text-xs text-stone-400">{t('updated', { date: updated })}</p>
+        <p className="text-xs text-stone-500">{t('updated', { date: updated })}</p>
 
         <div className="prose prose-stone prose-sm max-w-none space-y-4 text-stone-600 text-sm leading-relaxed">
           <h2 className="text-lg font-bold text-stone-900">{t('privacy.controller.title')}</h2>

@@ -90,7 +90,7 @@ export default function ZoneDetailsPage() {
       </div>
 
       <div className="bg-stone-900 text-white p-8 rounded-3xl space-y-2">
-        <p className="text-stone-400 text-xs font-bold uppercase tracking-widest">{t('details.currentStatus')}</p>
+        <p className="text-stone-500 text-xs font-bold uppercase tracking-widest">{t('details.currentStatus')}</p>
         <h3 className="text-3xl font-black">
           {t('details.walking', { count: presenceWithSelf.length })}
         </h3>
@@ -103,7 +103,7 @@ export default function ZoneDetailsPage() {
 
       {selectedZone.is_member ? (
         <div className="space-y-4">
-          <h4 className="text-xs font-bold uppercase tracking-widest text-stone-400 px-2">{t('details.presentNow')}</h4>
+          <h4 className="text-xs font-bold uppercase tracking-widest text-stone-500 px-2">{t('details.presentNow')}</h4>
           {presenceWithSelf.length === 0 ? (
             <div className="bg-white p-12 rounded-3xl border border-stone-100 text-center italic text-stone-400">{t('details.nobodyHere')}</div>
           ) : (
@@ -122,7 +122,7 @@ export default function ZoneDetailsPage() {
                     </div>
                     <div className="flex-1">
                       <h5 className="font-bold">{isSelf ? t('details.you') : presence.user_name}</h5>
-                      <p className="text-xs text-stone-400">{t('details.withPets', { pets: presence.pet_names.join(', ') || t('details.noPet') })}</p>
+                      <p className="text-xs text-stone-500">{t('details.withPets', { pets: presence.pet_names.join(', ') || t('details.noPet') })}</p>
                     </div>
                     <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse shadow-[0_0_10px_rgba(34,197,94,0.5)]" />
                   </div>

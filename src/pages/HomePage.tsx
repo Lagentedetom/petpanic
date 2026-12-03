@@ -20,7 +20,7 @@ export default function HomePage() {
       {/* Header */}
       <header className="flex items-center justify-between">
         <div>
-          <p className="text-stone-400 text-xs font-bold uppercase tracking-widest">{t('greeting')}</p>
+          <p className="text-stone-500 text-xs font-bold uppercase tracking-widest">{t('greeting')}</p>
           <h1 className="text-2xl font-black tracking-tight text-stone-900">
             {userProfile?.first_name || userProfile?.display_name.split(' ')[0]}
           </h1>
@@ -69,7 +69,7 @@ export default function HomePage() {
           <Dog className="w-6 h-6 text-orange-600" />
         </div>
         <div className="flex-1">
-          <p className="text-[10px] font-bold uppercase tracking-widest text-stone-400">{t('pets.title')}</p>
+          <p className="text-xs font-bold uppercase tracking-widest text-stone-500">{t('pets.title')}</p>
           {pets.length > 0 ? (
             <p className="font-bold text-stone-900 truncate">{pets.map(p => p.name).join(', ')}</p>
           ) : (
@@ -91,14 +91,14 @@ export default function HomePage() {
           <div className="w-10 h-10 rounded-xl bg-emerald-50 flex items-center justify-center mb-3">
             <MapPin className="w-5 h-5 text-emerald-600" />
           </div>
-          <p className="text-[10px] font-bold uppercase tracking-widest text-stone-400 mb-1">
+          <p className="text-xs font-bold uppercase tracking-widest text-stone-500 mb-1">
             {primaryZone ? primaryZone.name : t('zones.title')}
           </p>
           <div className="flex items-baseline gap-1">
             <span className="text-3xl font-black text-stone-900">
               {primaryZone ? primaryZonePresence.reduce((acc, p) => acc + p.pet_names.length, 0) : walkingZones.length}
             </span>
-            <span className="text-xs text-stone-400 font-medium">
+            <span className="text-xs text-stone-500 font-medium">
               {primaryZone ? t('zones.walking') : t('zones.unit', { count: walkingZones.length })}
             </span>
           </div>
@@ -109,10 +109,10 @@ export default function HomePage() {
           <div className="w-10 h-10 rounded-xl bg-sky-50 flex items-center justify-center mb-3">
             <Users className="w-5 h-5 text-sky-600" />
           </div>
-          <p className="text-[10px] font-bold uppercase tracking-widest text-stone-400 mb-1">{t('friends.title')}</p>
+          <p className="text-xs font-bold uppercase tracking-widest text-stone-500 mb-1">{t('friends.title')}</p>
           <div className="flex items-baseline gap-1">
             <span className="text-3xl font-black text-stone-900">{acceptedFriends.length}</span>
-            <span className="text-xs text-stone-400 font-medium">{t('friends.unit')}</span>
+            <span className="text-xs text-stone-500 font-medium">{t('friends.unit')}</span>
           </div>
         </button>
       </div>

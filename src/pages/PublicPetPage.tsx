@@ -65,7 +65,7 @@ export default function PublicPetPage() {
           <div className="text-center">
             <div className="flex items-center justify-center gap-2 mb-1">
               <img src="/petpanic-logo.svg" alt={t('common:brand')} className="w-6 h-6" />
-              <span className="text-xs font-bold text-stone-400 uppercase tracking-widest">{t('common:brand')}</span>
+              <span className="text-xs font-bold text-stone-500 uppercase tracking-widest">{t('common:brand')}</span>
             </div>
             <h1 className="text-3xl font-black">{pet.name}</h1>
             <p className="text-stone-500 text-sm mt-1">{t('public.registeredBy', { name: ownerName })}</p>
@@ -83,19 +83,19 @@ export default function PublicPetPage() {
 
           <div className="grid grid-cols-2 gap-4">
             <div className="bg-stone-50 p-4 rounded-2xl">
-              <p className="text-[10px] font-bold text-stone-400 uppercase tracking-widest mb-1">{t('fields.species')}</p>
+              <p className="text-xs font-bold text-stone-500 uppercase tracking-widest mb-1">{t('fields.species')}</p>
               <p className="font-medium capitalize">{t(`species.${pet.species}`, { defaultValue: pet.species })}</p>
             </div>
             <div className="bg-stone-50 p-4 rounded-2xl">
-              <p className="text-[10px] font-bold text-stone-400 uppercase tracking-widest mb-1">{t('fields.breed')}</p>
+              <p className="text-xs font-bold text-stone-500 uppercase tracking-widest mb-1">{t('fields.breed')}</p>
               <p className="font-medium">{pet.breed || t('fields.empty')}</p>
             </div>
             <div className="bg-stone-50 p-4 rounded-2xl">
-              <p className="text-[10px] font-bold text-stone-400 uppercase tracking-widest mb-1">{t('fields.color')}</p>
+              <p className="text-xs font-bold text-stone-500 uppercase tracking-widest mb-1">{t('fields.color')}</p>
               <p className="font-medium">{pet.color || t('fields.empty')}</p>
             </div>
             <div className="bg-stone-50 p-4 rounded-2xl">
-              <p className="text-[10px] font-bold text-stone-400 uppercase tracking-widest mb-1">{t('fields.traits')}</p>
+              <p className="text-xs font-bold text-stone-500 uppercase tracking-widest mb-1">{t('fields.traits')}</p>
               <p className="font-medium text-xs">{pet.traits || t('fields.empty')}</p>
             </div>
           </div>
@@ -107,7 +107,7 @@ export default function PublicPetPage() {
             </a>
           )}
 
-          <p className="text-center text-xs text-stone-400">
+          <p className="text-center text-xs text-stone-500">
             {t('public.footer')}
           </p>
         </div>

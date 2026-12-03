@@ -144,7 +144,7 @@ export default function WalkingZonesPage() {
           {walkingZones.map(zone => (
             <React.Fragment key={zone.id}>
               <Marker position={[zone.lat, zone.lng]}>
-                <Popup><div className="p-2"><h4 className="font-bold text-sm">{zone.name}</h4><p className="text-xs text-stone-500 mb-2">{t('list.members', { count: zone.member_count ?? 0 })}</p><button onClick={() => navigate(`/zones/${zone.id}`)} className="w-full bg-orange-600 text-white text-[10px] font-bold py-1.5 rounded-lg">{t('map.viewDetails')}</button></div></Popup>
+                <Popup><div className="p-2"><h4 className="font-bold text-sm">{zone.name}</h4><p className="text-xs text-stone-500 mb-2">{t('list.members', { count: zone.member_count ?? 0 })}</p><button onClick={() => navigate(`/zones/${zone.id}`)} className="w-full bg-orange-600 text-white text-xs font-bold py-1.5 rounded-lg">{t('map.viewDetails')}</button></div></Popup>
               </Marker>
               <Circle center={[zone.lat, zone.lng]} radius={zone.radius} pathOptions={{ color: currentZoneId === zone.id ? '#ea580c' : '#78716c', fillColor: currentZoneId === zone.id ? '#ea580c' : '#78716c', fillOpacity: 0.2 }} />
             </React.Fragment>
@@ -177,12 +177,12 @@ export default function WalkingZonesPage() {
       {isCreatingZone && (
         <div id="create-zone-form" className="bg-white p-6 rounded-3xl border-2 border-orange-400 shadow-lg shadow-orange-100 space-y-4">
           <h3 className="font-bold">{t('create.title')}</h3>
-          <p className="text-xs text-stone-400">{t('create.hint')}</p>
+          <p className="text-xs text-stone-500">{t('create.hint')}</p>
           <form onSubmit={handleCreateZone} className="space-y-4">
             <input type="text" placeholder={t('create.namePlaceholder')} value={zoneForm.name} onChange={e => setZoneForm(prev => ({ ...prev, name: e.target.value }))}
               className="w-full bg-stone-50 border border-stone-200 rounded-2xl px-5 py-3 outline-none" />
             <div className="space-y-1">
-              <label className="text-[10px] font-bold uppercase tracking-widest text-stone-400">{t('create.radiusLabel', { radius: zoneForm.radius })}</label>
+              <label className="text-xs font-bold uppercase tracking-widest text-stone-500">{t('create.radiusLabel', { radius: zoneForm.radius })}</label>
               <input type="range" min="50" max="1000" step="50" value={zoneForm.radius} onChange={e => setZoneForm(prev => ({ ...prev, radius: parseInt(e.target.value) }))} className="w-full accent-orange-600" />
             </div>
             <div className="flex gap-2">
@@ -194,7 +194,7 @@ export default function WalkingZonesPage() {
       )}
 
       <div className="grid gap-4">
-        <h3 className="text-xs font-bold uppercase tracking-widest text-stone-400 px-2">{t('list.available')}</h3>
+        <h3 className="text-xs font-bold uppercase tracking-widest text-stone-500 px-2">{t('list.available')}</h3>
         {walkingZones.length === 0 ? (
           <div className="bg-white p-12 rounded-3xl border border-stone-100 text-center italic text-stone-400">{t('list.empty')}</div>
         ) : walkingZones.map(zone => {
@@ -203,7 +203,7 @@ export default function WalkingZonesPage() {
             <div key={zone.id} className={cn("bg-white p-6 rounded-3xl border transition-all cursor-pointer", isActive ? "border-orange-500 ring-2 ring-orange-100" : "border-stone-200")} onClick={() => navigate(`/zones/${zone.id}`)}>
               <div className="flex justify-between items-start mb-4 gap-3">
                 <div className="min-w-0 flex-1"><h3 className="text-xl font-bold truncate">{zone.name}</h3><p className="text-stone-400 text-sm">{t('list.radius', { radius: zone.radius })}</p></div>
-                {isActive && <span className="bg-orange-100 text-orange-600 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest animate-pulse">{t('list.youAreHere')}</span>}
+                {isActive && <span className="bg-orange-100 text-orange-600 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest animate-pulse">{t('list.youAreHere')}</span>}
                 <button onClick={(e) => { e.stopPropagation(); togglePrimaryZone(zone.id); }}
                   aria-label={t('list.primaryZone')}
                   className={cn("p-3 rounded-xl transition-all", userProfile?.primary_zone_id === zone.id ? "bg-emerald-100 text-emerald-600" : "bg-stone-100 text-stone-400")}>
@@ -231,7 +231,7 @@ export default function WalkingZonesPage() {
                     {!canJoinZone && <Lock className="w-3 h-3" />}
                     {t('list.join')}
                   </button>
-                ) : <span className="text-xs font-bold text-stone-400 uppercase tracking-widest">{t('list.member')}</span>}
+                ) : <span className="text-xs font-bold text-stone-500 uppercase tracking-widest">{t('list.member')}</span>}
               </div>
             </div>
           );

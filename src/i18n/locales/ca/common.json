@@ -22,12 +22,14 @@
     "alertsNone": "Avisos, cap alerta",
     "alertsNearby_one": "Avisos, {{count}} alerta a prop",
     "alertsNearby_other": "Avisos, {{count}} alertes a prop",
-    "logout": "Tanca la sessió"
+    "logout": "Tanca la sessió",
+    "alertsEmpty": "No hi ha cap mascota perduda a prop. Si se'n perd alguna al teu barri, t'avisarem."
   },
   "language": {
     "label": "Idioma"
   },
   "errors": {
     "generic": "Alguna cosa ha fallat. Torna-ho a provar."
-  }
+  },
+  "documentTitle": "PetPanic · Mascotes perdudes i zones de passeig"
 }

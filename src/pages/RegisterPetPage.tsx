@@ -151,7 +151,7 @@ export default function RegisterPetPage() {
             <label htmlFor="pet-contact" className="text-sm font-bold uppercase tracking-wider text-stone-500">{t('register.contact')}</label>
             <input id="pet-contact" required type="text" value={petForm.contact_info || ''} onChange={e => setPetForm(prev => ({ ...prev, contact_info: e.target.value }))}
               className="w-full bg-stone-50 border border-stone-200 rounded-2xl px-5 py-3 outline-none focus:ring-2 focus:ring-orange-500" placeholder={t('register.contactPlaceholder')} />
-            <p className="text-[10px] text-stone-400">{t('register.contactHelp')}</p>
+            <p className="text-xs text-stone-500">{t('register.contactHelp')}</p>
           </div>
         </div>
 

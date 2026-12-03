@@ -25,7 +25,7 @@ export default function TermsPage() {
           <h1 className="text-2xl font-bold">{t('terms.title')}</h1>
         </div>
 
-        <p className="text-xs text-stone-400">{t('updated', { date: updated })}</p>
+        <p className="text-xs text-stone-500">{t('updated', { date: updated })}</p>
 
         <div className="prose prose-stone prose-sm max-w-none space-y-4 text-stone-600 text-sm leading-relaxed">
           {SECTIONS.map(s => (

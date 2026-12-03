@@ -57,7 +57,10 @@ export function setLanguage(lang: Language) {
 }
 
 i18n.on('languageChanged', (lang) => {
-  if (typeof document !== 'undefined') document.documentElement.lang = lang;
+  if (typeof document === 'undefined') return;
+  document.documentElement.lang = lang;
+  const title = i18n.t('common:documentTitle', { lng: lang });
+  if (title && title !== 'documentTitle') document.title = title;
 });
 
 void i18n.use(initReactI18next).init({

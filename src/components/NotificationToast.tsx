@@ -22,7 +22,7 @@ export default function NotificationToast() {
             <div className="flex-1">
               <div className="flex items-center gap-2 mb-0.5">
                 <Bell className="w-3 h-3 animate-pulse" />
-                <span className="text-[10px] font-bold uppercase tracking-widest opacity-80">{t('lostPetToast.label')}</span>
+                <span className="text-xs font-bold uppercase tracking-widest opacity-80">{t('lostPetToast.label')}</span>
               </div>
               <p className="text-sm font-bold leading-tight">{t('lostPetToast.message', { name: notification.pet_name })}</p>
             </div>
