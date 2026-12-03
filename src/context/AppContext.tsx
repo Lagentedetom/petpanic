@@ -661,14 +661,10 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   };
 
   const searchUsersFn = async (code: string): Promise<UserProfile[]> => {
-    // Reads from `public_profiles` view (id, display_name, photo_url, friend_code)
-    // because the underlying `profiles` table is now self+friends-only RLS.
-    // The view exposes exactly the four fields the friend-search UI needs.
-    const { data } = await supabase
-      .from('public_profiles')
-      .select('id, display_name, photo_url, friend_code')
-      .eq('friend_code', code.trim().toUpperCase())
-      .limit(1);
+    // Exact-match lookup through the find_profile_by_friend_code RPC
+    // (authenticated only). public_profiles no longer lists strangers, so
+    // friend codes can't be enumerated.
+    const { data } = await supabase.rpc('find_profile_by_friend_code', { p_code: code.trim().toUpperCase() });
     return ((data ?? []) as UserProfile[]).filter(u => u.id !== user?.id);
   };
 

@@ -15,17 +15,15 @@ export default function PublicPetPage() {
   useEffect(() => {
     if (!petId) return;
     const fetch = async () => {
-      // The QR-public-pet page is reachable without login. The `pets` and
-      // `profiles` tables are RLS-locked (owner-only / self+friends), so
-      // anon reads must go through the public views, which:
-      //   - public_pets: returns same fields, but `contact_info` is masked
-      //     to NULL when is_lost=false (privacy by default)
-      //   - public_profiles: returns id, display_name, photo_url, friend_code
-      const { data } = await supabase.from('public_pets').select('*').eq('id', petId).single();
+      // The QR-public-pet page is reachable without login. Pets and profiles
+      // are RLS-locked, so anon reads go through the get_public_pet RPC, which
+      // returns this one pet (never the whole census), without owner_id, with
+      // the owner's display name, and contact_info only when the pet is lost.
+      const { data } = await supabase.rpc('get_public_pet', { p_pet_id: petId }).maybeSingle();
       if (data) {
-        setPet(data as Pet);
-        const { data: profile } = await supabase.from('public_profiles').select('display_name').eq('id', data.owner_id).single();
-        if (profile) setOwnerName(profile.display_name);
+        const { owner_name, ...rest } = data as Omit<Pet, 'owner_id'> & { owner_name: string | null };
+        setPet({ ...rest, owner_id: '' } as Pet);
+        if (owner_name) setOwnerName(owner_name);
       }
       setLoading(false);
     };
