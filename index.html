@@ -3,10 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <!-- Don't leak the user's current URL when fetching avatars, pet photos,
-         alert images or any third-party resource. Applied globally so individual
-         <img> tags don't need their own referrerPolicy. -->
-    <meta name="referrer" content="no-referrer" />
+    <!-- Don't leak the user's current URL to third parties: cross-origin requests
+         send only the origin (https://app.petpanic.es/), never the path. Not
+         no-referrer: OpenStreetMap blocks tile requests without a Referer
+         (403 "Access blocked"), which left the zones map blank (03-12-2026). -->
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>PetPanic - Alerta de Mascotas Perdidas</title>
 
     <!-- PWA -->

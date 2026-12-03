@@ -139,7 +139,7 @@ export default function WalkingZonesPage() {
 
       <div className="h-[350px] rounded-3xl overflow-hidden border border-stone-200 shadow-inner z-10 relative">
         <MapContainer center={mapCenter} zoom={13} style={{ height: '100%', width: '100%' }}>
-          <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' />
+          <TileLayer url="https://tile.openstreetmap.org/{z}/{x}/{y}.png" attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' />
           <MapFlyTo center={mapCenter} />
           {walkingZones.map(zone => (
             <React.Fragment key={zone.id}>

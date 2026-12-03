@@ -28,7 +28,7 @@
   "history": {
     "title": "Historial",
     "found": "{{name}} ha aparegut",
-    "after": "Després de {{duration}}",
+    "after": "Al cap de {{duration}}",
     "minutes": "{{count}} min",
     "hoursMinutes": "{{hours}} h {{minutes}} min"
   },
