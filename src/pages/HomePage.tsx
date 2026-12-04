@@ -1,7 +1,7 @@
 import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { motion } from 'motion/react';
-import { Dog, Cat, MapPin, Users, User as UserIcon, AlertCircle, ChevronRight, Settings } from 'lucide-react';
+import { Dog, Cat, MapPin, Users, User as UserIcon, AlertCircle, ChevronRight, Settings, Plane } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import Onboarding from '../components/Onboarding';
 
@@ -116,6 +116,18 @@ export default function HomePage() {
           </div>
         </button>
       </div>
+
+      {/* Viajes */}
+      <button onClick={() => navigate('/viajes')} className="w-full bg-white p-5 rounded-3xl border border-stone-200 shadow-sm flex items-center gap-4 text-left hover:border-stone-300 transition-colors">
+        <div className="w-12 h-12 rounded-2xl bg-sky-50 flex items-center justify-center flex-shrink-0">
+          <Plane className="w-6 h-6 text-sky-600" aria-hidden="true" />
+        </div>
+        <div className="flex-1">
+          <p className="text-[10px] font-bold uppercase tracking-widest text-stone-400">{t('travel:home.title')}</p>
+          <p className="font-bold text-stone-900">{t('travel:home.hint')}</p>
+        </div>
+        <ChevronRight className="w-5 h-5 text-stone-300" />
+      </button>
 
       {/* Perfil / Configuración */}
       <button onClick={() => navigate('/profile')} className="w-full bg-white p-4 rounded-2xl border border-stone-200 shadow-sm flex items-center gap-4 text-left hover:border-stone-300 transition-colors">

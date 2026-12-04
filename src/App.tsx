@@ -32,6 +32,9 @@ const ProtectorasConfirmarPage = lazy(() => import('./pages/ProtectorasConfirmar
 const ProtectorasBajaPage = lazy(() => import('./pages/ProtectorasBajaPage'));
 const BetaLandingPage = lazy(() => import('./pages/BetaLandingPage'));
 const DeleteAccountPage = lazy(() => import('./pages/DeleteAccountPage'));
+const TravelPage = lazy(() => import('./pages/TravelPage'));
+const PetHealthPage = lazy(() => import('./pages/PetHealthPage'));
+const VetSheetPage = lazy(() => import('./pages/VetSheetPage'));
 
 function PageLoader() {
   return (
@@ -106,6 +109,9 @@ function AppRoutes() {
               <Route path="/friends" element={<FriendsPage />} />
               <Route path="/profile" element={<ProfilePage />} />
               <Route path="/plan" element={<PlanPage />} />
+              <Route path="/viajes" element={<TravelPage />} />
+              <Route path="/viajes/:petId/salud" element={<PetHealthPage />} />
+              <Route path="/viajes/:petId/ficha" element={<VetSheetPage />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </AnimatePresence>

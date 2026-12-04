@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
-import { Dog, Cat, Plus, Bell, AlertCircle, MapPin, ChevronLeft, Edit2, CheckCircle2, X, QrCode, Clock, History } from 'lucide-react';
+import { Dog, Cat, Plus, Bell, AlertCircle, MapPin, ChevronLeft, Edit2, CheckCircle2, X, QrCode, Clock, History, Plane } from 'lucide-react';
 import { QRCodeSVG } from 'qrcode.react';
 import { useApp } from '../context/AppContext';
 import { calculateDistance, formatDistance } from '../utils';
@@ -71,6 +71,7 @@ export default function DashboardPage() {
                         <span className="px-2 py-0.5 bg-stone-100 text-stone-500 text-xs font-bold rounded-full uppercase tracking-wider flex-shrink-0">{t(`species.${pet.species}`, { defaultValue: pet.species })}</span>
                       </div>
                       <div className="flex gap-1">
+                        <button onClick={() => navigate(`/viajes?pet=${pet.id}`)} aria-label={t('travel:home.title')} className="p-3 text-stone-400 hover:text-orange-600 transition-colors"><Plane className="w-5 h-5" /></button>
                         <button onClick={() => setQrPet(pet)} aria-label={t('dashboard.showQr')} className="p-3 text-stone-400 hover:text-orange-600 transition-colors"><QrCode className="w-5 h-5" /></button>
                         <button onClick={() => navigate(`/pets/edit/${pet.id}`)} aria-label={t('dashboard.editPet')} className="p-3 text-stone-400 hover:text-orange-600 transition-colors"><Edit2 className="w-5 h-5" /></button>
                       </div>

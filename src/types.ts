@@ -37,6 +37,31 @@ export interface Pet {
   is_lost: boolean;
 }
 
+// Historial de salud de una mascota (tabla `pet_health`, solo la ve su dueño).
+// Las fechas van como 'YYYY-MM-DD'.
+export interface PetHealth {
+  pet_id: string;
+  owner_id: string;
+  birth_date: string | null;
+  sex: 'male' | 'female' | null;
+  sterilized: boolean | null;
+  weight_kg: number | null;
+  microchip: string;
+  passport_number: string;
+  rabies_vaccinated_at: string | null;
+  rabies_valid_until: string | null;
+  other_vaccines: string;
+  allergies: string;
+  conditions: string;
+  medications: string;
+  surgeries: string;
+  diet: string;
+  vet_name: string;
+  vet_phone: string;
+  notes: string;
+  updated_at?: string;
+}
+
 export interface Alert {
   id: string;
   pet_id: string;
