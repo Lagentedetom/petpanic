@@ -154,7 +154,7 @@ export default function VetSheetPage() {
             )}
             {status === 'error' && <p className="text-sm text-red-600" role="alert">{t('sheet.errors.generic')}</p>}
             {!sameLanguage && hasFreeText && !fresh && status !== 'loading' && <p className="text-sm text-stone-500">{t('sheet.untranslated')}</p>}
-            {!sameLanguage && fresh && <p className="text-xs text-stone-400">{t('sheet.cached')}</p>}
+            {!sameLanguage && fresh && <p className="text-xs text-stone-500">{t('sheet.cached')}</p>}
             {!sameLanguage && fresh && translation.symptoms_back && (
               <div className="text-sm bg-stone-50 rounded-2xl p-4 border border-stone-100">
                 <p className="text-xs font-bold uppercase tracking-wider text-stone-500 mb-1">{t('sheet.back')}</p>

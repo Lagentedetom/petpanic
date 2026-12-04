@@ -123,7 +123,7 @@ export default function HomePage() {
           <Plane className="w-6 h-6 text-sky-600" aria-hidden="true" />
         </div>
         <div className="flex-1">
-          <p className="text-[10px] font-bold uppercase tracking-widest text-stone-400">{t('travel:home.title')}</p>
+          <p className="text-xs font-bold uppercase tracking-widest text-stone-500">{t('travel:home.title')}</p>
           <p className="font-bold text-stone-900">{t('travel:home.hint')}</p>
         </div>
         <ChevronRight className="w-5 h-5 text-stone-300" />

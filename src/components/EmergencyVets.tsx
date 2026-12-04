@@ -101,7 +101,7 @@ export default function EmergencyVets({ country, localLang }: Props) {
                 <div className="min-w-0">
                   <p className="font-bold truncate">{v.name || t('vets.unnamed')}</p>
                   <p className="text-xs text-stone-500">{formatDistance(v.distanceKm)}{v.address ? ` · ${v.address}` : ''}</p>
-                  {v.openingHours && <p className="text-xs text-stone-400 truncate">{v.openingHours}</p>}
+                  {v.openingHours && <p className="text-xs text-stone-500 truncate">{v.openingHours}</p>}
                 </div>
                 {v.emergency && <span className="flex-shrink-0 text-[11px] font-bold uppercase tracking-wide bg-red-600 text-white px-2 py-1 rounded-full">{t('vets.emergency')}</span>}
               </div>
@@ -126,7 +126,7 @@ export default function EmergencyVets({ country, localLang }: Props) {
           <ExternalLink className="w-4 h-4" aria-hidden="true" /> {t('vets.mapsFallback')}
         </a>
       )}
-      <p className="text-xs text-stone-400">{t('vets.disclaimer')}</p>
+      <p className="text-xs text-stone-500">{t('vets.disclaimer')}</p>
     </section>
   );
 }
