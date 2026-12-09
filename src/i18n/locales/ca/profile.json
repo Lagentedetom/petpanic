@@ -36,5 +36,6 @@
     "deleting": "S'està eliminant…",
     "noSession": "No hi ha cap sessió activa.",
     "failed": "No s'ha pogut eliminar el compte."
-  }
+  },
+  "changePassword": "Canvia la contrasenya"
 }

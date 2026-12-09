@@ -29,7 +29,7 @@ export default function CookieBanner() {
           <div className="max-w-2xl mx-auto bg-stone-900 text-white p-5 rounded-2xl shadow-2xl flex flex-col sm:flex-row items-start sm:items-center gap-4">
             <p className="text-xs text-stone-300 flex-1 leading-relaxed">
               {t('cookies.text')}{' '}
-              <Link to="/privacidad" className="text-orange-400 hover:underline">{t('cookies.privacyLink')}</Link>
+              <Link to="/privacidad" className="text-orange-400 hover:underline whitespace-nowrap">{t('cookies.privacyLink')}</Link>
             </p>
             <button onClick={handleAccept}
               className="bg-orange-600 text-white text-xs font-bold px-5 py-2.5 rounded-xl hover:bg-orange-700 transition-colors flex-shrink-0">

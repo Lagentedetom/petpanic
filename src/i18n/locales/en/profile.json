@@ -36,5 +36,6 @@
     "deleting": "Deleting…",
     "noSession": "There's no active session.",
     "failed": "Couldn't delete your account."
-  }
+  },
+  "changePassword": "Change password"
 }

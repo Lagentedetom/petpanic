@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
-import { ChevronLeft, Edit2, User as UserIcon, LogOut, Trash2, AlertTriangle, Sparkles, ChevronRight } from 'lucide-react';
+import { ChevronLeft, Edit2, User as UserIcon, LogOut, KeyRound, Trash2, AlertTriangle, Sparkles, ChevronRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useApp } from '../context/AppContext';
 import BlockedUsers from '../components/BlockedUsers';
@@ -118,6 +118,8 @@ export default function ProfilePage() {
             </div>
 
             <BlockedUsers />
+
+            <button onClick={() => navigate('/contrasena')} className="w-full flex items-center justify-center gap-2 bg-stone-50 border border-stone-200 text-stone-700 font-bold py-4 rounded-2xl hover:bg-stone-100 transition-all mt-4"><KeyRound className="w-5 h-5" /> {t('changePassword')}</button>
 
             <button onClick={logOut} className="w-full flex items-center justify-center gap-2 bg-red-50 text-red-600 font-bold py-4 rounded-2xl hover:bg-red-100 transition-all mt-4"><LogOut className="w-5 h-5" /> {t('logout')}</button>
           </>

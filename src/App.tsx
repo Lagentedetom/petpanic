@@ -4,6 +4,7 @@ import { AnimatePresence, MotionConfig } from 'motion/react';
 import { useTranslation } from 'react-i18next';
 import { AppProvider, useApp } from './context/AppContext';
 import { onDeepLink } from './lib/native';
+import { RECOVERY_FLAG } from './lib/supabase';
 import Header from './components/Header';
 import BottomNav from './components/BottomNav';
 import NotificationToast from './components/NotificationToast';
@@ -35,6 +36,7 @@ const DeleteAccountPage = lazy(() => import('./pages/DeleteAccountPage'));
 const TravelPage = lazy(() => import('./pages/TravelPage'));
 const PetHealthPage = lazy(() => import('./pages/PetHealthPage'));
 const VetSheetPage = lazy(() => import('./pages/VetSheetPage'));
+const NewPasswordPage = lazy(() => import('./pages/NewPasswordPage'));
 
 function PageLoader() {
   return (
@@ -83,6 +85,11 @@ function AppRoutes() {
     return <LoginPage />;
   }
 
+  // Came in through a password-recovery link: ask for the new password first.
+  if (sessionStorage.getItem(RECOVERY_FLAG) && location.pathname !== '/contrasena') {
+    return <Navigate to="/contrasena" replace />;
+  }
+
   return (
     <div className="min-h-screen bg-stone-50 text-stone-900 pb-20">
       {/* Skip-to-content for keyboard / screen-reader users (a11y) */}
@@ -112,6 +119,7 @@ function AppRoutes() {
               <Route path="/viajes" element={<TravelPage />} />
               <Route path="/viajes/:petId/salud" element={<PetHealthPage />} />
               <Route path="/viajes/:petId/ficha" element={<VetSheetPage />} />
+              <Route path="/contrasena" element={<NewPasswordPage />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </AnimatePresence>

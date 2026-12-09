@@ -36,5 +36,6 @@
     "deleting": "Eliminando…",
     "noSession": "No hay ninguna sesión activa.",
     "failed": "No se ha podido eliminar la cuenta."
-  }
+  },
+  "changePassword": "Cambiar contraseña"
 }
