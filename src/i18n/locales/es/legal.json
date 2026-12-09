@@ -67,7 +67,9 @@
         "account": "<strong>Datos de cuenta:</strong> correo electrónico, nombre, apellidos, nombre de usuario y foto de perfil (si usas Google).",
         "pets": "<strong>Datos de mascotas:</strong> nombre, especie, raza, color, características, foto y datos de contacto.",
         "location": "<strong>Datos de ubicación:</strong> tu posición aproximada, redondeada a unos 100 metros, mientras usas la app. No registramos tu ubicación en segundo plano.",
-        "usage": "<strong>Datos de uso:</strong> zonas de paseo a las que perteneces, alertas creadas y mensajes enviados."
+        "usage": "<strong>Datos de uso:</strong> zonas de paseo a las que perteneces, alertas creadas y mensajes enviados.",
+        "health": "<strong>Historial de salud y viajes:</strong> lo que apuntes del historial de cada mascota (vacunas, alergias, medicación, operaciones, dieta, notas), los viajes que prepares y, si pides la ficha en inglés, lo que escribas de cómo está ahora.",
+        "payments": "<strong>Datos de suscripción:</strong> si te suscribes a PetPanic Social, el plan, su estado y sus fechas. Los datos de la tarjeta los tratan Stripe, Apple o Google; nosotros no los vemos."
       }
     },
     "purpose": {
@@ -78,7 +80,9 @@
         "lostPets": "Facilitar la búsqueda de mascotas perdidas mediante alertas geolocalizadas.",
         "zones": "Mostrar tu presencia en las zonas de paseo a las que perteneces; tu nombre solo lo ven tus amigos.",
         "push": "Enviarte notificaciones push sobre alertas en un radio de 5 km de tu posición.",
-        "messages": "Permitir la comunicación entre usuarios a través de los mensajes de las alertas."
+        "messages": "Permitir la comunicación entre usuarios a través de los mensajes de las alertas.",
+        "travel": "Ayudarte a preparar viajes, buscar urgencias veterinarias y enseñar su ficha al veterinario, también traducida al inglés.",
+        "billing": "Gestionar tu suscripción a PetPanic Social."
       }
     },
     "legalBasis": {
@@ -96,7 +100,7 @@
     },
     "sharing": {
       "title": "6. Compartición de datos",
-      "body": "No vendemos ni cedemos tus datos a terceros. Utilizamos Supabase como proveedor de infraestructura (base de datos, autenticación y almacenamiento). Los datos se almacenan en servidores de Supabase en Londres (región eu-west-2, Reino Unido). El Reino Unido tiene una decisión de adecuación de la Comisión Europea, así que la transferencia está permitida por el RGPD."
+      "body": "No vendemos tus datos. Solo los compartimos con los proveedores que necesitamos para dar el servicio, y solo lo imprescindible: <strong>Supabase</strong> (base de datos, cuentas y archivos, con servidores en Londres; el Reino Unido tiene decisión de adecuación de la Comisión Europea); <strong>Netlify</strong> (alojamiento de la web); <strong>Stripe</strong>, <strong>Apple</strong>, <strong>Google</strong> y <strong>RevenueCat</strong> (cobro de la suscripción); <strong>Resend</strong> (envío de correos); <strong>Apple</strong> y <strong>Google</strong> (notificaciones push); <strong>Google Gemini</strong> (solo cuando pides la ficha en inglés: le enviamos los textos del historial y lo que escribas de cómo está, sin tu nombre ni tu teléfono); y <strong>OpenStreetMap</strong> (mapa y búsqueda de urgencias veterinarias: tu navegador le pide la zona que estás mirando). Cuando alguno trata datos fuera del Espacio Económico Europeo, lo hace con las garantías que exige el RGPD (decisión de adecuación, Marco de Privacidad de Datos UE-EE. UU. o cláusulas contractuales tipo)."
     },
     "retention": {
       "title": "7. Conservación de los datos",

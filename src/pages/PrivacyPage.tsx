@@ -3,11 +3,11 @@ import { ChevronLeft } from 'lucide-react';
 import { Trans, useTranslation } from 'react-i18next';
 
 // Fecha de la última revisión de la política (auditoría legal del 19-10-2026).
-const LAST_UPDATED = new Date(2026, 9, 19);
+const LAST_UPDATED = new Date(2026, 11, 9);
 
 // Secciones con lista: [sección, elementos de la lista]
-const DATA_ITEMS = ['account', 'pets', 'location', 'usage'] as const;
-const PURPOSE_ITEMS = ['account', 'lostPets', 'zones', 'push', 'messages'] as const;
+const DATA_ITEMS = ['account', 'pets', 'health', 'location', 'usage', 'payments'] as const;
+const PURPOSE_ITEMS = ['account', 'lostPets', 'zones', 'push', 'messages', 'travel', 'billing'] as const;
 const LEGAL_BASIS_ITEMS = ['consent', 'contract', 'legitimateInterest'] as const;
 const RIGHTS_ITEMS = ['access', 'rectification', 'erasure', 'portability', 'objection', 'restriction'] as const;
 const SECTIONS_AFTER_RIGHTS = ['security', 'storage', 'minors', 'authority'] as const;

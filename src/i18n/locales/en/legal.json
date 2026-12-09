@@ -67,7 +67,9 @@
         "account": "<strong>Account data:</strong> email address, first name, surname, username and profile photo (if you sign in with Google).",
         "pets": "<strong>Pet data:</strong> name, species, breed, colour, characteristics, photo and contact details.",
         "location": "<strong>Location data:</strong> your approximate position, rounded to about 100 metres, while you are using the app. We do not record your location in the background.",
-        "usage": "<strong>Usage data:</strong> walking areas you belong to, alerts you create and messages you send."
+        "usage": "<strong>Usage data:</strong> walking areas you belong to, alerts you create and messages you send.",
+        "health": "<strong>Health record and trips:</strong> what you note in each pet's health record (vaccines, allergies, medication, surgeries, diet, notes), the trips you plan and, if you ask for the sheet in English, what you write about how they are now.",
+        "payments": "<strong>Subscription data:</strong> if you subscribe to PetPanic Social, the plan, its status and its dates. Card details are handled by Stripe, Apple or Google; we never see them."
       }
     },
     "purpose": {
@@ -78,7 +80,9 @@
         "lostPets": "Help find lost pets through location-based alerts.",
         "zones": "Show your presence in the walking areas you belong to; only your friends can see your name.",
         "push": "Send you push notifications about alerts within 5 km of your position.",
-        "messages": "Allow users to communicate through alert messages."
+        "messages": "Allow users to communicate through alert messages.",
+        "travel": "Help you plan trips, find emergency vets and show their sheet to the vet, also translated into English.",
+        "billing": "Manage your PetPanic Social subscription."
       }
     },
     "legalBasis": {
@@ -96,7 +100,7 @@
     },
     "sharing": {
       "title": "6. Data sharing",
-      "body": "We do not sell or transfer your data to third parties. We use Supabase as our infrastructure provider (database, authentication and storage). Data is stored on Supabase servers in London (region eu-west-2, United Kingdom). The United Kingdom has an adequacy decision from the European Commission, so this transfer is permitted under the GDPR."
+      "body": "We do not sell your data. We only share it with the providers we need to run the service, and only what is strictly necessary: <strong>Supabase</strong> (database, accounts and files, with servers in London; the United Kingdom has an adequacy decision from the European Commission); <strong>Netlify</strong> (website hosting); <strong>Stripe</strong>, <strong>Apple</strong>, <strong>Google</strong> and <strong>RevenueCat</strong> (subscription billing); <strong>Resend</strong> (sending emails); <strong>Apple</strong> and <strong>Google</strong> (push notifications); <strong>Google Gemini</strong> (only when you ask for the sheet in English: we send the health record texts and what you write about how they are, without your name or phone number); and <strong>OpenStreetMap</strong> (map and emergency vet search: your browser asks it for the area you are looking at). When any of them processes data outside the European Economic Area, it does so with the safeguards required by the GDPR (adequacy decision, EU-US Data Privacy Framework or standard contractual clauses)."
     },
     "retention": {
       "title": "7. Data retention",

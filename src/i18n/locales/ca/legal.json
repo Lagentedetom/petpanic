@@ -67,7 +67,9 @@
         "account": "<strong>Dades del compte:</strong> correu electrònic, nom, cognoms, nom d'usuari i foto de perfil (si utilitzes Google).",
         "pets": "<strong>Dades de les mascotes:</strong> nom, espècie, raça, color, característiques, foto i dades de contacte.",
         "location": "<strong>Dades d'ubicació:</strong> la teva posició aproximada, arrodonida a uns 100 metres, mentre fas servir l'aplicació. No registrem la teva ubicació en segon pla.",
-        "usage": "<strong>Dades d'ús:</strong> zones de passeig de què formes part, alertes creades i missatges enviats."
+        "usage": "<strong>Dades d'ús:</strong> zones de passeig de què formes part, alertes creades i missatges enviats.",
+        "health": "<strong>Historial de salut i viatges:</strong> el que apuntis de l'historial de cada mascota (vacunes, al·lèrgies, medicació, operacions, dieta, notes), els viatges que preparis i, si demanes la fitxa en anglès, el que escriguis de com està ara.",
+        "payments": "<strong>Dades de subscripció:</strong> si et subscrius a PetPanic Social, el pla, el seu estat i les seves dates. Les dades de la targeta les tracten Stripe, Apple o Google; nosaltres no les veiem."
       }
     },
     "purpose": {
@@ -78,7 +80,9 @@
         "lostPets": "Facilitar la recerca de mascotes perdudes mitjançant alertes geolocalitzades.",
         "zones": "Mostrar la teva presència a les zones de passeig de què formes part; el teu nom només el veuen els teus amics.",
         "push": "Enviar-te notificacions push sobre alertes en un radi de 5 km de la teva posició.",
-        "messages": "Permetre la comunicació entre usuaris a través dels missatges de les alertes."
+        "messages": "Permetre la comunicació entre usuaris a través dels missatges de les alertes.",
+        "travel": "Ajudar-te a preparar viatges, buscar urgències veterinàries i ensenyar la seva fitxa al veterinari, també traduïda a l'anglès.",
+        "billing": "Gestionar la teva subscripció a PetPanic Social."
       }
     },
     "legalBasis": {
@@ -96,7 +100,7 @@
     },
     "sharing": {
       "title": "6. Comunicació de dades",
-      "body": "No venem ni cedim les teves dades a tercers. Utilitzem Supabase com a proveïdor d'infraestructura (base de dades, autenticació i emmagatzematge). Les dades s'emmagatzemen en servidors de Supabase a Londres (regió eu-west-2, Regne Unit). El Regne Unit té una decisió d'adequació de la Comissió Europea, de manera que la transferència està permesa per l'RGPD."
+      "body": "No venem les teves dades. Només les compartim amb els proveïdors que necessitem per donar el servei, i només el que és imprescindible: <strong>Supabase</strong> (base de dades, comptes i arxius, amb servidors a Londres; el Regne Unit té decisió d'adequació de la Comissió Europea); <strong>Netlify</strong> (allotjament del web); <strong>Stripe</strong>, <strong>Apple</strong>, <strong>Google</strong> i <strong>RevenueCat</strong> (cobrament de la subscripció); <strong>Resend</strong> (enviament de correus); <strong>Apple</strong> i <strong>Google</strong> (notificacions push); <strong>Google Gemini</strong> (només quan demanes la fitxa en anglès: li enviem els textos de l'historial i el que escriguis de com està, sense el teu nom ni el teu telèfon); i <strong>OpenStreetMap</strong> (mapa i cerca d'urgències veterinàries: el teu navegador li demana la zona que estàs mirant). Quan algun tracta dades fora de l'Espai Econòmic Europeu, ho fa amb les garanties que exigeix el RGPD (decisió d'adequació, Marc de Privacitat de Dades UE-EUA o clàusules contractuals tipus)."
     },
     "retention": {
       "title": "7. Conservació de les dades",
