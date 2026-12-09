@@ -1,0 +1,70 @@
+{
+  "list": {
+    "title": "ZONAS DE PASSEIO",
+    "available": "Zonas disponíveis",
+    "empty": "Ainda não há nenhuma zona. Sê o primeiro!",
+    "radius": "{{radius}} m de raio",
+    "youAreHere": "Estás aqui!",
+    "primaryZone": "Zona principal",
+    "members_one": "{{count}} membro",
+    "members_other": "{{count}} membros",
+    "join": "Juntar-me",
+    "member": "Membro"
+  },
+  "gate": {
+    "title": "Desbloqueia as zonas de passeio",
+    "subtitle": "Com a PetPanic Social podes criar a tua zona e juntar-te a outras",
+    "cta": "Ativar"
+  },
+  "trial": {
+    "usage": "Mês grátis · usas {{used}}/{{max}} zonas próprias",
+    "myPlan": "O meu plano"
+  },
+  "search": {
+    "placeholder": "Procura uma cidade ou zona (ex.: Logroño)",
+    "submit": "Procurar",
+    "locateMe": "A minha localização"
+  },
+  "map": {
+    "viewDetails": "Ver detalhes"
+  },
+  "create": {
+    "cta": "Criar zona aqui",
+    "title": "Criar uma zona nova",
+    "hint": "A zona vai ser criada na tua localização atual.",
+    "namePlaceholder": "Nome da zona (ex.: Parque del Retiro)",
+    "radiusLabel": "Raio (metros): {{radius}} m",
+    "submit": "Criar zona aqui",
+    "cancel": "Cancelar"
+  },
+  "limit": {
+    "trial": "Durante o mês grátis só podes criar 1 zona",
+    "reached_one": "Limite atingido ({{count}} zona)",
+    "reached_other": "Limite atingido ({{count}} zonas)"
+  },
+  "toasts": {
+    "noGeolocation": "O teu navegador não suporta a geolocalização.",
+    "locationFailed": "Não foi possível obter a tua localização.",
+    "needSocialCreate": "Precisas da PetPanic Social para criar zonas de passeio.",
+    "needSocialJoin": "Precisas da PetPanic Social para te juntares a uma zona.",
+    "trialLimit": "Durante o mês grátis só podes criar 1 zona. Ativa a Social para criares até 5.",
+    "limitReached_one": "Atingiste o limite de {{count}} zona.",
+    "limitReached_other": "Atingiste o limite de {{count}} zonas."
+  },
+  "details": {
+    "notFound": "Não foi possível encontrar a zona.",
+    "currentStatus": "Estado atual",
+    "walking_one": "{{count}} PESSOA A PASSEAR",
+    "walking_other": "{{count}} PESSOAS A PASSEAR",
+    "privacyNote": "Por privacidade, só vês os nomes dos teus amigos. Os restantes aparecem como uma contagem anónima.",
+    "joinToSee": "Junta-te à zona para veres quem está a passear.",
+    "presentNow": "Agora na zona",
+    "nobodyHere": "Neste momento não está ninguém na zona.",
+    "you": "Tu",
+    "withPets": "Com: {{pets}}",
+    "noPet": "Sem animal",
+    "othersHidden_one": "+ {{count}} pessoa a passear na zona. Só vês o nome dela se forem amigos.",
+    "othersHidden_other": "+ {{count}} pessoas a passear na zona. Só vês os nomes delas se forem amigos.",
+    "membersOnly": "Tens de ser membro desta zona para veres quem está a passear."
+  }
+}

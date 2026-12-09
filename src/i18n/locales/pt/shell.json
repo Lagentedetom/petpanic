@@ -1,0 +1,33 @@
+{
+  "skipToContent": "Saltar para o conteúdo",
+  "cookies": {
+    "text": "Esta app usa o armazenamento local do dispositivo para manter a tua sessão. Não usamos cookies de terceiros nem rastreio publicitário.",
+    "privacyLink": "Política de privacidade",
+    "accept": "Aceitar"
+  },
+  "notificationPrompt": {
+    "title": "Ativa as notificações",
+    "text": "Recebe avisos quando um animal se perder perto de ti, mesmo com a app fechada.",
+    "enable": "Ativar",
+    "enabling": "A ativar…",
+    "later": "Agora não",
+    "close": "Fechar"
+  },
+  "trial": {
+    "daysLeft_one": "Resta-te {{count}} dia de PetPanic Social grátis",
+    "daysLeft_other": "Restam-te {{count}} dias de PetPanic Social grátis",
+    "daysLeftUrgent_one": "Só te resta {{count}} dia de Social!",
+    "daysLeftUrgent_other": "Só te restam {{count}} dias de Social!",
+    "ended": "O teu teste gratuito terminou — ativa a Social",
+    "discover": "Descobre a PetPanic Social — 2 meses grátis"
+  },
+  "lostPetToast": {
+    "label": "Alerta perto de ti!",
+    "message": "{{name}} perdeu-se perto de ti."
+  },
+  "errorBoundary": {
+    "title": "Algo correu mal",
+    "text": "Ocorreu um erro inesperado. Tenta novamente.",
+    "retry": "Tentar novamente"
+  }
+}

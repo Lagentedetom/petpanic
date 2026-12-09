@@ -36,7 +36,7 @@ export const SHEET_LANGUAGE_BY_COUNTRY: Record<string, SheetLanguage> = {
   IT: 'it', SM: 'it', VA: 'it', PT: 'pt', NL: 'nl', ES: 'es', AD: 'ca',
   GB: 'en', IE: 'en', MT: 'en',
 };
-export const SHEET_LANGUAGES = ['es', 'ca', 'en', 'fr', 'it', 'pt', 'de', 'nl'] as const;
+export const SHEET_LANGUAGES = ['es', 'ca', 'eu', 'gl', 'en', 'fr', 'it', 'pt', 'de', 'nl'] as const;
 export type SheetLanguage = (typeof SHEET_LANGUAGES)[number];
 
 export function sheetLanguageFor(country: string): SheetLanguage {

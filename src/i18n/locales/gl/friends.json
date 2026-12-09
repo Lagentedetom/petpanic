@@ -1,0 +1,33 @@
+{
+  "header": {
+    "title": "AMIGOS",
+    "yourCode": "O teu código"
+  },
+  "search": {
+    "placeholder": "Introduce o código do teu amigo",
+    "submit": "Buscar"
+  },
+  "results": {
+    "title": "Resultados",
+    "sendRequest": "Enviar solicitude a {{name}}",
+    "pending": "Pendente",
+    "friends": "Amigos"
+  },
+  "card": {
+    "code": "Código: {{code}}"
+  },
+  "pending": {
+    "title": "Solicitudes pendentes",
+    "newRequest": "Nova solicitude",
+    "fallbackUser": "este usuario",
+    "accept": "Aceptar a solicitude de {{name}}",
+    "decline": "Rexeitar a solicitude de {{name}}"
+  },
+  "list": {
+    "title": "Os teus amigos",
+    "empty": "Aínda non engadiches ningún amigo.",
+    "unknownUser": "Usuario conectado",
+    "fallbackFriend": "este amigo",
+    "remove": "Eliminar a {{name}} dos teus amigos"
+  }
+}

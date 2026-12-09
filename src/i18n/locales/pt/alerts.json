@@ -1,0 +1,34 @@
+{
+  "details": {
+    "title": "Detalhes do alerta",
+    "notFound": "Não encontrámos este alerta.",
+    "resolvedBanner": "<strong>Alerta resolvido.</strong> Este animal já apareceu. A página fica disponível como referência, mas o chat já não aceita mensagens novas.",
+    "lostSince": "Perdeu-se {{time}}",
+    "mapTitle": "Localização aproximada do animal",
+    "openInMaps": "ABRIR NO GOOGLE MAPS",
+    "breed": "Raça",
+    "color": "Cor",
+    "traits": "Características",
+    "notSpecified": "Não especificado",
+    "noDescription": "Sem descrição adicional",
+    "ownerContact": "Contacto do dono",
+    "contactNote": "Por favor, entra em contacto apenas se tiveres informação útil."
+  },
+  "share": {
+    "button": "Partilhar alerta",
+    "title": "{{name}} perdeu-se!",
+    "text": "Ajuda a encontrar {{name}} ({{description}}). Contacto: {{contact}}",
+    "fallbackDescription": "animal",
+    "copied": "Alerta copiado para a área de transferência"
+  },
+  "chat": {
+    "title": "Mensagens de ajuda",
+    "empty": "Ainda não há mensagens. Se souberes alguma coisa, escreve aqui.",
+    "photoAlt": "Foto anexada",
+    "messageLabel": "Mensagem",
+    "placeholder": "Escreve uma mensagem…",
+    "attachPhoto": "Anexar foto",
+    "send": "Enviar mensagem",
+    "closed": "O chat foi fechado quando o alerta foi resolvido."
+  }
+}

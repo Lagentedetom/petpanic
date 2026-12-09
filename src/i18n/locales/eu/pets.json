@@ -1,0 +1,75 @@
+{
+  "species": {
+    "perro": "Txakurra",
+    "gato": "Katua",
+    "otro": "Beste bat"
+  },
+  "fields": {
+    "name": "Izena",
+    "species": "Espeziea",
+    "breed": "Arraza",
+    "color": "Kolorea",
+    "traits": "Ezaugarriak eta izaera",
+    "empty": "-"
+  },
+  "dashboard": {
+    "nearbyTitle": "Inguruko alertak (2 km baino gutxiagora)",
+    "lostTitle": "{{name}} galdu da!",
+    "distanceFromYou": "zugandik {{distance}}-ra",
+    "myPets": "Nire maskotak",
+    "registerPet": "Erregistratu maskota",
+    "empty": "Oraindik ez duzu maskotarik erregistratu.",
+    "registerNow": "Erregistratu orain",
+    "showQr": "Ikusi QR kodea",
+    "editPet": "Editatu maskota",
+    "found": "Agertu da!",
+    "panicButton": "IZU-BOTOIA"
+  },
+  "history": {
+    "title": "Historia",
+    "found": "{{name}} agertu da",
+    "after": "{{duration}} igarota",
+    "minutes": "{{count}} min",
+    "hoursMinutes": "{{hours}} h {{minutes}} min"
+  },
+  "panicConfirm": {
+    "title": "{{name}} galdu da?",
+    "description": "Inguruko erabiltzaileei abisatuko zaie. Abisuak bidali ondoren, ezin dira atzera bota.",
+    "confirm": "Bai, aktibatu alerta"
+  },
+  "qr": {
+    "title": "QR kodea: {{name}}",
+    "description": "Eskaneatu zure maskotaren profil publikoa irekitzeko. Deskargatu, inprimatu eta jarri lepokoan.",
+    "download": "Deskargatu inprimatzeko"
+  },
+  "register": {
+    "titleNew": "Erregistratu maskota",
+    "titleEdit": "Editatu maskota",
+    "photo": {
+      "uploading": "Igotzen…",
+      "change": "Aldatu argazkia",
+      "add": "Igo argazkia",
+      "previewAlt": "Maskotaren argazkia",
+      "inputLabel": "Aukeratu maskotaren argazki bat",
+      "errorType": "JPG, PNG edo WebP irudiak bakarrik onartzen dira.",
+      "errorSize": "Irudiak ezin du 5 MB gainditu."
+    },
+    "namePlaceholder": "Adib.: Max",
+    "breedPlaceholder": "Adib.: Labradorra",
+    "colorPlaceholder": "Adib.: Marroia eta zuria",
+    "traitsPlaceholder": "Adib.: Erraz beldurtzen da, oso maitekorra da…",
+    "contact": "Harremanetarako datuak (pribatuak)",
+    "contactPlaceholder": "Adib.: Telefonoa 600 000 000",
+    "contactHelp": "Izu-botoia aktibatzen baduzu bakarrik erakusten dira: orduan, inguruko erabiltzaileek eta zure maskotaren QR kodea eskaneatzen duen edonork ikusiko dituzte.",
+    "submitNew": "Gorde maskota",
+    "submitEdit": "Gorde aldaketak"
+  },
+  "public": {
+    "notFound": "Ez dugu maskota hau aurkitu.",
+    "registeredBy": "Erregistratzailea: {{name}}",
+    "lostTitle": "{{name}} galdu da!",
+    "lostHelp": "Maskota hau ikusten baduzu, abisatu lehenbailehen jabeari.",
+    "callOwner": "Deitu jabeari",
+    "footer": "PetPanic bidez sortutako profila"
+  }
+}

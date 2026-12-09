@@ -30,7 +30,7 @@ const json = (status: number, body: Record<string, unknown>) =>
   new Response(JSON.stringify(body), { status, headers: corsHeaders });
 
 const LANGUAGE_NAMES: Record<string, string> = {
-  es: "Spanish (Spain)", ca: "Catalan", en: "English", fr: "French",
+  es: "Spanish (Spain)", ca: "Catalan", eu: "Basque", gl: "Galician", en: "English", fr: "French",
   it: "Italian", pt: "Portuguese (Portugal)", de: "German", nl: "Dutch",
 };
 

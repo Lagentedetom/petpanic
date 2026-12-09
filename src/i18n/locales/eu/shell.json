@@ -1,0 +1,33 @@
+{
+  "skipToContent": "Joan edukira",
+  "cookies": {
+    "text": "Aplikazio honek gailuaren biltegiratze lokala erabiltzen du zure saioa irekita mantentzeko. Ez dugu hirugarrenen cookierik ezta publizitate-jarraipenik erabiltzen.",
+    "privacyLink": "Pribatutasun-politika",
+    "accept": "Onartu"
+  },
+  "notificationPrompt": {
+    "title": "Aktibatu jakinarazpenak",
+    "text": "Jaso abisuak zure inguruan maskota bat galtzen denean, aplikazioa itxita egon arren.",
+    "enable": "Aktibatu",
+    "enabling": "Aktibatzen…",
+    "later": "Orain ez",
+    "close": "Itxi"
+  },
+  "trial": {
+    "daysLeft_one": "PetPanic Social doan erabiltzeko egun {{count}} geratzen zaizu",
+    "daysLeft_other": "PetPanic Social doan erabiltzeko {{count}} egun geratzen zaizkizu",
+    "daysLeftUrgent_one": "Social planeko egun {{count}} besterik ez zaizu geratzen!",
+    "daysLeftUrgent_other": "Social planeko {{count}} egun besterik ez zaizkizu geratzen!",
+    "ended": "Zure doako proba amaitu da — aktibatu Social",
+    "discover": "Ezagutu PetPanic Social — 2 hilabete doan"
+  },
+  "lostPetToast": {
+    "label": "Alerta zure inguruan!",
+    "message": "{{name}} galdu da zure inguruan."
+  },
+  "errorBoundary": {
+    "title": "Zerbaitek huts egin du",
+    "text": "Ustekabeko errore bat gertatu da. Saiatu berriro.",
+    "retry": "Saiatu berriro"
+  }
+}

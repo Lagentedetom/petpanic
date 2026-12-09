@@ -1,0 +1,70 @@
+{
+  "list": {
+    "title": "PASEO-GUNEAK",
+    "available": "Gune erabilgarriak",
+    "empty": "Oraindik ez dago gunerik. Izan zaitez lehena!",
+    "radius": "{{radius}} m-ko erradioa",
+    "youAreHere": "Hemen zaude!",
+    "primaryZone": "Gune nagusia",
+    "members_one": "{{count}} kide",
+    "members_other": "{{count}} kide",
+    "join": "Batu",
+    "member": "Kidea"
+  },
+  "gate": {
+    "title": "Desblokeatu paseo-guneak",
+    "subtitle": "PetPanic Social planarekin zure gunea sor dezakezu eta besteetara batu",
+    "cta": "Aktibatu"
+  },
+  "trial": {
+    "usage": "Doako hilabetea · {{used}}/{{max}} gune propio erabiltzen ari zara",
+    "myPlan": "Nire plana"
+  },
+  "search": {
+    "placeholder": "Bilatu hiri edo gune bat (adib.: Gasteiz)",
+    "submit": "Bilatu",
+    "locateMe": "Nire kokapena"
+  },
+  "map": {
+    "viewDetails": "Ikusi xehetasunak"
+  },
+  "create": {
+    "cta": "Sortu gunea hemen",
+    "title": "Sortu gune berri bat",
+    "hint": "Gunea zure oraingo kokapenean sortuko da.",
+    "namePlaceholder": "Gunearen izena (adib.: Doña Casilda parkea)",
+    "radiusLabel": "Erradioa (metroak): {{radius}} m",
+    "submit": "Sortu gunea hemen",
+    "cancel": "Utzi"
+  },
+  "limit": {
+    "trial": "Doako hilabetean gune 1 bakarrik sor dezakezu",
+    "reached_one": "Mugara iritsi zara ({{count}} gune)",
+    "reached_other": "Mugara iritsi zara ({{count}} gune)"
+  },
+  "toasts": {
+    "noGeolocation": "Zure nabigatzaileak ez du geokokapena onartzen.",
+    "locationFailed": "Ezin izan da zure kokapena lortu.",
+    "needSocialCreate": "PetPanic Social behar duzu paseo-guneak sortzeko.",
+    "needSocialJoin": "PetPanic Social behar duzu gune batera batzeko.",
+    "trialLimit": "Doako hilabetean gune 1 bakarrik sor dezakezu. Aktibatu Social 5 gune arte sortzeko.",
+    "limitReached_one": "{{count}} guneko mugara iritsi zara.",
+    "limitReached_other": "{{count}} guneko mugara iritsi zara."
+  },
+  "details": {
+    "notFound": "Ez da gunea aurkitu.",
+    "currentStatus": "Oraingo egoera",
+    "walking_one": "{{count}} PERTSONA PASEOAN",
+    "walking_other": "{{count}} PERTSONA PASEOAN",
+    "privacyNote": "Pribatutasunagatik, zure lagunen izenak bakarrik ikusiko dituzu. Gainerakoak zenbaketa anonimo gisa agertzen dira.",
+    "joinToSee": "Batu gunera nor dabilen paseoan ikusteko.",
+    "presentNow": "Orain gunean",
+    "nobodyHere": "Oraintxe ez dago inor gunean.",
+    "you": "Zu",
+    "withPets": "Norekin: {{pets}}",
+    "noPet": "Maskotarik gabe",
+    "othersHidden_one": "+ {{count}} paseatzaile gehiago gunean. Lagunak bazarete bakarrik ikusiko duzu haren izena.",
+    "othersHidden_other": "+ {{count}} paseatzaile gehiago gunean. Lagunak bazarete bakarrik ikusiko dituzu haien izenak.",
+    "membersOnly": "Gune honetako kide izan behar duzu nor dabilen paseoan ikusteko."
+  }
+}

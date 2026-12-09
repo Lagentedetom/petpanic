@@ -1,0 +1,24 @@
+{
+  "greeting": "Ola",
+  "openProfile": "Abrir o meu perfil",
+  "nearby": {
+    "title": "Alertas próximas",
+    "lostTitle": "{{name}} perdeuse!",
+    "nearYou": "Preto de ti"
+  },
+  "pets": {
+    "title": "As miñas mascotas",
+    "empty": "Rexistra a túa primeira mascota"
+  },
+  "zones": {
+    "title": "Zonas de paseo",
+    "walking": "paseando",
+    "unit_one": "zona",
+    "unit_other": "zonas"
+  },
+  "friends": {
+    "title": "Amigos",
+    "unit": "na túa rede"
+  },
+  "settings": "O meu perfil e configuración"
+}

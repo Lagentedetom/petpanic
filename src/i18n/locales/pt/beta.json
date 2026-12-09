@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "title": "PetPanic — Experimenta a app | Beta fechada"
+  },
+  "header": {
+    "cta": "Experimentar a app"
+  },
+  "hero": {
+    "badge": "Beta fechada — piloto com associações",
+    "title": "Se se perder,<br/><accent>que o bairro inteiro o procure.</accent>",
+    "lead": "Quando lanças um aviso, a PetPanic envia uma notificação a quem tem a app a menos de 5 km e um e-mail às associações da tua zona que se inscreveram.",
+    "install": "Instalar a app",
+    "tryWeb": "Experimentar no navegador",
+    "note": "Sem cartão. Procurar é grátis, sempre."
+  },
+  "whatIs": {
+    "title": "Que o aviso não fique num candeeiro.",
+    "problem": "Uma mensagem no grupo de WhatsApp do prédio ou um cartaz colado num candeeiro só é visto por quem passa por lá. Entretanto, o teu animal continua a afastar-se.",
+    "solution": "A <strong>PetPanic</strong> envia o teu aviso a quem tem a app a menos de 5 km e às associações da zona que se inscreveram. Sem imprimir nada. Sem esperar que alguém o partilhe."
+  },
+  "how": {
+    "title": "Como funciona",
+    "steps": {
+      "register": {
+        "title": "Regista o teu animal",
+        "desc": "Uma foto, o nome e uns dados básicos."
+      },
+      "alert": {
+        "title": "Se se perder, lança um aviso",
+        "desc": "Um só botão. A app obtém a tua localização e cria o alerta na hora."
+      },
+      "notify": {
+        "title": "Avisamos quem está perto",
+        "desc": "Quem tem a PetPanic a menos de 5 km recebe uma notificação e as associações da zona que se inscreveram, um e-mail."
+      },
+      "together": {
+        "title": "Procuram-no juntos",
+        "desc": "No chat do alerta, quem o vê escreve-te e envia-te fotos. Quando aparecer, marcas o alerta como resolvido."
+      }
+    }
+  },
+  "features": {
+    "title": "O que faz por ti",
+    "items": {
+      "nearby": {
+        "title": "Avisos a menos de 5 km",
+        "desc": "A notificação só chega a quem tem a PetPanic a menos de 5 km do aviso. Sem spam, sem ruído."
+      },
+      "shelters": {
+        "title": "Associações da zona",
+        "desc": "As associações da tua zona que se inscreveram recebem o teu aviso por e-mail."
+      },
+      "chat": {
+        "title": "Chat do alerta",
+        "desc": "Cada alerta tem o seu chat, com fotos, para que quem vir o teu animal te possa contar."
+      },
+      "tag": {
+        "title": "QR para a coleira",
+        "desc": "Descarregas, imprimes e pões na coleira. Se alguém encontrar o teu animal e o ler, vê a ficha dele e, se estiver perdido, o teu telemóvel."
+      },
+      "friends": {
+        "title": "Rede de amigos",
+        "desc": "Liga-te a outras pessoas que têm animais. Incluído na PetPanic Social."
+      },
+      "walks": {
+        "title": "Zonas de passeio",
+        "desc": "Guarda os sítios onde costumas passear. Incluído na PetPanic Social."
+      }
+    }
+  },
+  "pilot": {
+    "badge": "Para sócios do piloto",
+    "title": "Recebeste este link através da tua associação?",
+    "intro": "Estás entre as primeiras pessoas a experimentar a PetPanic. O que nos contares decide o que corrigimos e o que vem primeiro.",
+    "join": {
+      "title": "Como participar",
+      "install": {
+        "title": "Instala a app.",
+        "play": "Disponível no <link>Google Play (canal de teste)</link>. No iPhone, por agora, usa a versão web.",
+        "web": "Estamos a terminar o registo no Google Play. Até lá, podes usar a versão web abrindo <link>app.petpanic.es</link> no telemóvel."
+      },
+      "use": {
+        "title_one": "Usa-a {{count}} semana normalmente.",
+        "title_other": "Usa-a {{count}} semanas normalmente.",
+        "desc": "Regista o teu animal, lança um aviso de teste, liga-te a amigos, vê o mapa. O que farias a sério."
+      },
+      "tell": {
+        "title": "Conta-nos.",
+        "desc_one": "No fim do piloto enviamos-te um formulário curto ({{count}} minuto) para nos dizeres o que gostaste e o que não gostaste. Se alguma coisa não funcionar durante o piloto, escreve-nos diretamente para <mail>{{email}}</mail>.",
+        "desc_other": "No fim do piloto enviamos-te um formulário curto ({{count}} minutos) para nos dizeres o que gostaste e o que não gostaste. Se alguma coisa não funcionar durante o piloto, escreve-nos diretamente para <mail>{{email}}</mail>."
+      }
+    },
+    "perks": {
+      "title": "O que ganhas",
+      "trial": "<strong>2 meses grátis da PetPanic Social</strong>, sem cartão: zonas de passeio e amigos. Depois, se quiseres continuar, 2,99 €/mês ou 24,99 €/ano.",
+      "free": "<strong>Procurar é grátis, sempre.</strong> Para participar no piloto não tens de pagar nada.",
+      "team": "<strong>Acesso direto à equipa.</strong> Se alguma coisa não te convencer, escreves-nos e vemos isso contigo."
+    }
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": {
+      "free": {
+        "q": "É grátis?",
+        "a": "Procurar é grátis, sempre. A PetPanic Social, com zonas de passeio e amigos, custa 2,99 €/mês ou 24,99 €/ano, com 2 meses grátis sem cartão. Para o piloto não precisas dela."
+      },
+      "data": {
+        "q": "O que acontece aos meus dados?",
+        "a": "Os teus dados estão alojados em servidores europeus (Supabase, eu-west-2). Quando lanças um aviso, a localização dele chega a quem tem a PetPanic a menos de 5 km. Podes apagar a tua conta a qualquer momento a partir do perfil."
+      },
+      "iphone": {
+        "q": "Funciona no iPhone?",
+        "a": "A versão web (app.petpanic.es) funciona no iPhone. A app nativa para iOS ainda não está pronta; avisamos-te por e-mail quando estiver disponível no TestFlight."
+      },
+      "noPet": {
+        "q": "Sou sócio de uma associação mas não tenho animal. Posso participar?",
+        "a": "Sim. Podes registar-te sem animal próprio e usar a app para ajudar quando alguém lançar um aviso na tua zona. É exatamente o que mais precisamos de testar."
+      },
+      "duration": {
+        "q": "Quanto tempo dura o piloto?",
+        "a": "Três semanas de uso ativo e uma de encerramento. Depois decides se ficas ou não, sem compromisso."
+      }
+    }
+  },
+  "cta": {
+    "title": "Vamos a isso?",
+    "text": "Se chegaste até aqui, já fazes parte do piloto. Só te falta abrir a app.",
+    "open": "Abrir a PetPanic",
+    "write": "Escreve-nos",
+    "mailSubject": "Quero participar no piloto da PetPanic"
+  },
+  "footer": {
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "copyright": "© {{year}} La Gente de Tom S.L.U. — Feito em Sant Cugat."
+  }
+}

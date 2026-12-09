@@ -1,0 +1,23 @@
+{
+  "title": "Ezabatu zure kontua",
+  "intro": "Zure PetPanic kontua eta haren datu guztiak nahi duzunean ezaba ditzakezu, aplikaziotik edo guri idatzita.",
+  "inApp": {
+    "title": "Aplikaziotik",
+    "step1": "Sartu PetPanicen zure kontuarekin.",
+    "step2": "Ireki zure profila.",
+    "step3": "Sakatu «Ezabatu nire kontua» eta berretsi."
+  },
+  "byEmail": {
+    "title": "Aplikazioa jada ez baduzu",
+    "body": "Idatzi <a>{{email}}</a> helbidera, erregistratzeko erabili zenuen helbidetik, eta eskatu zure kontua ezabatzeko. Gehienez 30 egunean egiten dugu, eta eginda dagoenean abisatuko dizugu."
+  },
+  "what": {
+    "title": "Zer ezabatzen den",
+    "deleted": "Zure kontua, profila, maskotak, alertak, mezuak, lagunak eta gordetako kokapena ezabatzen dira.",
+    "kept": "PetPanic Social harpidetza bazenuen, fakturak zerga-legeak eskatzen duen denboran gordetzen dira, zure beste daturik gabe. App Storetik edo Google Playtik ordaintzen bazenuen, utzi han ere harpidetza: kontua ezabatzeak ez du bertan behera uzten."
+  },
+  "email": {
+    "subject": "Ezabatu nire PetPanic kontua",
+    "body": "Kaixo, nire PetPanic kontua eta haren datu guztiak ezabatzea nahi dut. Nire erregistro-helbidea hau bera da."
+  }
+}

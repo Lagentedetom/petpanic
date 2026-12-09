@@ -1,0 +1,96 @@
+{
+  "title": "Nire plana",
+  "toast": {
+    "activated": "Harpidetza aktibatu da. Ongi etorri PetPanic Social planera.",
+    "cancelled": "Ordainketa bertan behera utzi da. Social nahi duzunean aktiba dezakezu.",
+    "checkoutError": "Ezin izan da ordainketa hasi. Saiatu berriro.",
+    "purchased": "Erosketa eginda. Social segundo gutxitan aktibatuko da.",
+    "purchaseError": "Ezin izan da erosketa osatu. Saiatu berriro.",
+    "restored": "Erosketak leheneratu dira.",
+    "nothingToRestore": "Kontu honetan ez dago leheneratzeko harpidetzarik.",
+    "manageError": "Ezin izan da harpidetzaren kudeaketa ireki."
+  },
+  "status": {
+    "activeLabel": "Plan aktiboa",
+    "activeAnnual": "PetPanic Social urtekoa",
+    "activeMonthly": "PetPanic Social hilekoa",
+    "managedOnWeb": "Zure harpidetza PetPanicen webgunetik kudeatzen da.",
+    "managedOnApple": "Zure harpidetza App Storetik kudeatzen da, zure iPhonearen ezarpenetan.",
+    "managedOnGoogle": "Zure harpidetza Google Playtik kudeatzen da.",
+    "manage": "Kudeatu harpidetza",
+    "trialLabel": "Doako proba",
+    "trialDaysLeft_one": "PetPanic Social planeko egun {{count}} geratzen zaizu",
+    "trialDaysLeft_other": "PetPanic Social planeko {{count}} egun geratzen zaizkizu",
+    "trialBody": "Social osoa duzu, ezer ordaindu gabe eta txartelik eman gabe. Amaitzean, zuk erabakiko duzu jarraitu ala ez.",
+    "expiredLabel": "Zure doako proba amaitu da",
+    "expiredTitle": "Aktibatu Social zure guneetara itzultzeko",
+    "expiredBody": "Zure maskota bilatzea doakoa da oraindik ere. Paseo-guneak eta lagunak Social aktibatu bezain laster itzuliko dira."
+  },
+  "social": {
+    "badge": "Doakoa barne dago",
+    "intervalLabel": "Aukeratu noizero ordaindu",
+    "annual": "Urtekoa",
+    "monthly": "Hilekoa",
+    "perYear": "urtean",
+    "perMonth": "hilean",
+    "features": {
+      "zones": "Sortu zure paseo-gunea eta batu zure auzokoetara",
+      "join": "Agertu izena ematen duzun guneetan",
+      "count": "Ikusi zenbat jende dabilen orain paseoan zure guneetan",
+      "friendArrives": "Abisua lagun bat iristen denean, etxean egon arren",
+      "friends": "Lagunak kode bidez eta mezu pribatuak",
+      "travel": "Bidaiak: zer agiri behar dituen herrialde bakoitzean",
+      "vets": "Albaitaritza-larrialdiak zure inguruan edo zure helmugan"
+    },
+    "cta": "Aktibatu PetPanic Social",
+    "ctaTrial": "Harpidetu orain",
+    "trialNote": "Orain harpidetzen bazara, gaur kobratuko da eta proba amaitu egingo da.",
+    "storeSoon": "Aplikaziotik harpidetzeko aukera laster egongo da erabilgarri."
+  },
+  "legal": {
+    "autoRenewApple": "Automatikoki berritzen den harpidetza. Erosketa berrestean zure Apple kontuan kobratzen da, eta aldi bakoitzaren amaieran berritzen da, gutxienez 24 ordu lehenago bertan behera uzten ez baduzu. Zure Apple kontuaren ezarpenetan kudea eta bertan behera utz dezakezu.",
+    "autoRenewGoogle": "Automatikoki berritzen den harpidetza. Erosketa berrestean zure Google Play kontuan kobratzen da, eta aldi bakoitzaren amaieran berritzen da, lehenago bertan behera uzten ez baduzu. Google Play → Harpidetzak atalean kudea eta bertan behera utz dezakezu.",
+    "terms": "Erabilera-baldintzak",
+    "privacy": "Pribatutasun-politika",
+    "restore": "Leheneratu erosketak",
+    "webNote": "Ordainketa segurua Striperekin. Iraupen-konpromisorik gabe: nahi duzunean utz dezakezu."
+  },
+  "free": {
+    "title": "Zure maskota bilatzea",
+    "always": "doan, beti",
+    "features": {
+      "pets": "Mugarik gabeko fitxak zure maskota guztientzat",
+      "panic": "Izu-botoia eta alerta mapan",
+      "notify": "Abisua 5 km-ko eremuko bizilagunei eta animalia-babesleei",
+      "chat": "Alertaren txata, argazkiekin",
+      "qr": "QR kodea, inprimatu eta lepokoan jartzeko",
+      "health": "Maskota bakoitzaren osasun-historia",
+      "sheet": "Albaitariarentzako fitxa, ingelesez ere bai"
+    },
+    "note": "Hau ez da inoiz ordainpekoa izango. Social uzten baduzu, zure guneak mapan jarraituko dute eta bilaketak berdin funtzionatuko du."
+  },
+  "privacy": {
+    "title": "Zure kokapena, letra txikirik gabe",
+    "location": "Aplikazioa erabiltzen duzun bitartean, zure posizioa gordetzen dugu, <b>100 metro inguru biribilduta</b>, zer alerta dagozkizun jakiteko. Aplikazioa itxita dagoenean ez zaitugu jarraitzen, eta beste inork ez du ikusten non zauden.",
+    "zones": "Paseo-guneetan, <b>zure lagunek</b> bakarrik ikusten dute zure izena. Besteek zenbat jende dagoen ikusten dute, inoiz ez nor."
+  },
+  "faq": {
+    "title": "Ohiko galderak",
+    "free": {
+      "q": "Ordaindu behar dut alerta bat bidaltzeko?",
+      "a": "Ez. Alertak, abisuak, txata, fitxak eta lepokorako QR kodea doakoak dira, eta hala izaten jarraituko dute."
+    },
+    "trial": {
+      "q": "Nola dabil proba?",
+      "a": "Kontua sortzean, Social 2 hilabetez duzu, txartelik eman gabe. Amaitzean, harpidetzen ez bazara, paseo-guneak eta lagunak galtzen dituzu, baina bilaketak berdin jarraitzen du. Ez zaizu ezer kobratuko zuk eskatu gabe."
+    },
+    "cancel": {
+      "q": "Nahi dudanean utz dezaket?",
+      "a": "Bai, {{store}} bidez. Uzten baduzu, Social izango duzu dagoeneko ordaindu duzun aldiaren amaierara arte."
+    },
+    "zones": {
+      "q": "Zer gertatzen da nire guneekin Social uzten badut?",
+      "a": "Mapan jarraitzen dute guztientzat. Social berriro aktibatu bezain laster berreskuratzen duzu haien alderdi soziala, ezer galdu gabe."
+    }
+  }
+}

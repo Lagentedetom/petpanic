@@ -1,0 +1,42 @@
+{
+  "menu": {
+    "label": "Aukera gehiago",
+    "report": {
+      "alert": "Salatu alerta hau",
+      "message": "Salatu mezu hau",
+      "user": "Salatu erabiltzaile hau"
+    },
+    "block": "Blokeatu {{name}}"
+  },
+  "report": {
+    "title": {
+      "alert": "Salatu alerta",
+      "message": "Salatu mezua",
+      "user": "Salatu erabiltzailea"
+    },
+    "why": "Zer gertatzen da eduki honekin?",
+    "reasons": {
+      "spam": "Spama edo publizitatea da",
+      "offensive": "Iraingarria edo laidogarria da",
+      "fake": "Faltsua edo iruzurra da",
+      "danger": "Norbait edo animalia bat arriskuan jartzen du",
+      "other": "Beste zerbait"
+    },
+    "details": "Kontatu gehiago (aukerakoa)",
+    "promise": "Salaketa guztiak 24 ordu baino gutxiagoan berrikusten ditugu. Salatuak ez daki nork salatu duen.",
+    "send": "Bidali salaketa",
+    "sent": "Eskerrik asko. 24 ordu baino gutxiagoan berrikusiko dugu.",
+    "already": "Lehendik salatu zenuen. Berrikusten ari gara.",
+    "error": "Ezin izan da salaketa bidali. Saiatu berriro."
+  },
+  "block": {
+    "confirm": "{{name}} blokeatu nahi duzu? Ez dituzu haren mezuak gehiago ikusiko. Zure profiletik desblokea dezakezu.",
+    "done": "{{name}} blokeatu duzu.",
+    "error": "Ezin izan da blokeatu. Saiatu berriro.",
+    "thisUser": "erabiltzaile hau"
+  },
+  "blocked": {
+    "title": "Blokeatutako erabiltzaileak",
+    "unblock": "Desblokeatu"
+  }
+}

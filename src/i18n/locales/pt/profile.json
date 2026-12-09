@@ -1,0 +1,41 @@
+{
+  "header": {
+    "title": "O meu perfil",
+    "editTitle": "Editar perfil",
+    "edit": "Editar perfil"
+  },
+  "fields": {
+    "firstName": "Nome",
+    "lastName": "Apelidos",
+    "displayName": "Nome de utilizador (público)",
+    "friendCode": "Código de amigo"
+  },
+  "form": {
+    "firstNamePlaceholder": "O teu nome",
+    "lastNamePlaceholder": "Os teus apelidos",
+    "displayNamePlaceholder": "Ex.: Marta Soler",
+    "displayNameHint": "É o nome que os outros utilizadores vão ver.",
+    "cancel": "CANCELAR",
+    "save": "GUARDAR",
+    "saving": "A GUARDAR…"
+  },
+  "plan": {
+    "title": "O meu plano",
+    "paid": "PetPanic Social · ativo",
+    "trial_one": "Mês grátis · resta {{count}} dia",
+    "trial_other": "Mês grátis · restam {{count}} dias",
+    "free": "PetPanic Grátis · ativo"
+  },
+  "logout": "TERMINAR SESSÃO",
+  "delete": {
+    "button": "Eliminar a minha conta",
+    "title": "Eliminar a tua conta?",
+    "body": "Esta ação é permanente. Todos os teus dados vão ser eliminados: animais, alertas, amigos e zonas de passeio. Não é possível anular.",
+    "cancel": "Cancelar",
+    "confirm": "Sim, eliminar",
+    "deleting": "A eliminar…",
+    "noSession": "Não há nenhuma sessão ativa.",
+    "failed": "Não foi possível eliminar a conta."
+  },
+  "changePassword": "Alterar palavra-passe"
+}

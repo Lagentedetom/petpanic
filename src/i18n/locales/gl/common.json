@@ -1,0 +1,35 @@
+{
+  "brand": "PetPanic",
+  "actions": {
+    "save": "Gardar",
+    "cancel": "Cancelar",
+    "close": "Pechar",
+    "back": "Volver",
+    "continue": "Continuar",
+    "retry": "Tentar de novo",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "send": "Enviar",
+    "accept": "Aceptar",
+    "loading": "Cargando…"
+  },
+  "nav": {
+    "home": "Inicio",
+    "pets": "Mascotas",
+    "zones": "Zonas",
+    "friends": "Amigos",
+    "alerts": "Avisos",
+    "alertsNone": "Avisos, sen alertas",
+    "alertsNearby_one": "Avisos, {{count}} alerta próxima",
+    "alertsNearby_other": "Avisos, {{count}} alertas próximas",
+    "logout": "Pechar sesión",
+    "alertsEmpty": "Non hai ningunha mascota perdida preto. Se se perde algunha no teu barrio, avisarémoste."
+  },
+  "language": {
+    "label": "Idioma"
+  },
+  "errors": {
+    "generic": "Algo fallou. Téntao de novo."
+  },
+  "documentTitle": "PetPanic · Mascotas perdidas e zonas de paseo"
+}

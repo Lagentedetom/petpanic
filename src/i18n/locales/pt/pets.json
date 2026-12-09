@@ -1,0 +1,75 @@
+{
+  "species": {
+    "perro": "Cão",
+    "gato": "Gato",
+    "otro": "Outro"
+  },
+  "fields": {
+    "name": "Nome",
+    "species": "Espécie",
+    "breed": "Raça",
+    "color": "Cor",
+    "traits": "Características e feitio",
+    "empty": "-"
+  },
+  "dashboard": {
+    "nearbyTitle": "Alertas próximos (a menos de 2 km)",
+    "lostTitle": "{{name}} perdeu-se!",
+    "distanceFromYou": "a {{distance}} de ti",
+    "myPets": "Os meus animais",
+    "registerPet": "Registar animal",
+    "empty": "Ainda não registaste nenhum animal.",
+    "registerNow": "Regista-o agora",
+    "showQr": "Ver código QR",
+    "editPet": "Editar animal",
+    "found": "Já apareceu!",
+    "panicButton": "BOTÃO DE PÂNICO"
+  },
+  "history": {
+    "title": "Histórico",
+    "found": "{{name}} apareceu",
+    "after": "Ao fim de {{duration}}",
+    "minutes": "{{count}} min",
+    "hoursMinutes": "{{hours}} h {{minutes}} min"
+  },
+  "panicConfirm": {
+    "title": "{{name}} perdeu-se?",
+    "description": "Os utilizadores próximos vão ser avisados. Depois de enviados, os avisos não podem ser retirados.",
+    "confirm": "Sim, ativar o alerta"
+  },
+  "qr": {
+    "title": "QR de {{name}}",
+    "description": "Lê-o para abrir o perfil público do teu animal. Descarrega-o, imprime-o e põe-no na coleira.",
+    "download": "Descarregar para imprimir"
+  },
+  "register": {
+    "titleNew": "Registar animal",
+    "titleEdit": "Editar animal",
+    "photo": {
+      "uploading": "A carregar…",
+      "change": "Mudar foto",
+      "add": "Carregar foto",
+      "previewAlt": "Foto do animal",
+      "inputLabel": "Escolher uma foto do animal",
+      "errorType": "Só são aceites imagens JPG, PNG ou WebP.",
+      "errorSize": "A imagem não pode ter mais de 5 MB."
+    },
+    "namePlaceholder": "Ex.: Max",
+    "breedPlaceholder": "Ex.: Labrador",
+    "colorPlaceholder": "Ex.: Castanho e branco",
+    "traitsPlaceholder": "Ex.: Assusta-se com facilidade, é muito meigo…",
+    "contact": "Dados de contacto (privados)",
+    "contactPlaceholder": "Ex.: Telemóvel 600 000 000",
+    "contactHelp": "Só são mostrados se ativares o botão de pânico: nessa altura, vão vê-los os utilizadores próximos e qualquer pessoa que leia o QR do teu animal.",
+    "submitNew": "Guardar animal",
+    "submitEdit": "Guardar alterações"
+  },
+  "public": {
+    "notFound": "Não encontrámos este animal.",
+    "registeredBy": "Registado por {{name}}",
+    "lostTitle": "{{name}} perdeu-se!",
+    "lostHelp": "Se vires este animal, avisa o dono o mais depressa possível.",
+    "callOwner": "Ligar ao dono",
+    "footer": "Perfil criado com a PetPanic"
+  }
+}

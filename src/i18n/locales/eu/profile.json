@@ -1,0 +1,41 @@
+{
+  "header": {
+    "title": "Nire profila",
+    "editTitle": "Editatu profila",
+    "edit": "Editatu profila"
+  },
+  "fields": {
+    "firstName": "Izena",
+    "lastName": "Abizenak",
+    "displayName": "Erabiltzaile-izena (publikoa)",
+    "friendCode": "Lagun-kodea"
+  },
+  "form": {
+    "firstNamePlaceholder": "Zure izena",
+    "lastNamePlaceholder": "Zure abizenak",
+    "displayNamePlaceholder": "Adib.: Miren Etxeberria",
+    "displayNameHint": "Beste erabiltzaileek ikusiko duten izena da.",
+    "cancel": "UTZI",
+    "save": "GORDE",
+    "saving": "GORDETZEN…"
+  },
+  "plan": {
+    "title": "Nire plana",
+    "paid": "PetPanic Social · aktibo",
+    "trial_one": "Doako hilabetea · egun {{count}} geratzen da",
+    "trial_other": "Doako hilabetea · {{count}} egun geratzen dira",
+    "free": "PetPanic Doan · aktibo"
+  },
+  "logout": "ITXI SAIOA",
+  "delete": {
+    "button": "Ezabatu nire kontua",
+    "title": "Zure kontua ezabatu nahi duzu?",
+    "body": "Ekintza hau behin betikoa da. Zure datu guztiak ezabatuko dira: maskotak, alertak, lagunak eta paseo-guneak. Ezin da desegin.",
+    "cancel": "Utzi",
+    "confirm": "Bai, ezabatu",
+    "deleting": "Ezabatzen…",
+    "noSession": "Ez dago saio aktiborik.",
+    "failed": "Ezin izan da kontua ezabatu."
+  },
+  "changePassword": "Aldatu pasahitza"
+}

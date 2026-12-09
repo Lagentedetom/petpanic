@@ -1,0 +1,69 @@
+{
+  "signup": {
+    "eyebrow": "Para associações",
+    "title": "Recebam alertas de cães perdidos na vossa zona",
+    "intro": "Sem palavras-passe. Sem app. Sem perfil para manter. Só um e-mail sempre que um animal se perder ou for encontrado perto da vossa associação. Podem cancelar a inscrição com um clique quando quiserem.",
+    "features": {
+      "alert": "Um e-mail quando alguém ativa um alerta de cão perdido na vossa zona",
+      "zone": "Definem a zona com o código postal e um raio de cobertura",
+      "closed": "Outro e-mail quando o alerta é fechado, para não ficarem com casos pendentes"
+    },
+    "fields": {
+      "name": "Nome da associação",
+      "namePlaceholder": "Associação Protetora de Animais de…",
+      "email": "E-mail de contacto",
+      "emailPlaceholder": "alertas@protectora.org",
+      "postcode": "Código postal",
+      "postcodeChecking": "A verificar…",
+      "postcodeNotFound": "Código postal não encontrado",
+      "radius": "Raio (km)",
+      "radiusHint": "De 5 a 100 km"
+    },
+    "optIns": {
+      "legend": "O que querem receber?",
+      "lost": "Avisos de animais perdidos",
+      "found": "Avisos de animais encontrados (fecho do caso)",
+      "overflow": "Incluir também alertas até 50 km (zona alargada)",
+      "digest": "Resumo diário (um só e-mail por dia com todos os casos)"
+    },
+    "submit": "Inscrever-nos nos alertas",
+    "submitting": "A enviar…",
+    "consent": "Ao inscreverem-se, aceitam receber e-mails relacionados com alertas de animais perdidos na vossa zona. Podem cancelar a inscrição com um clique a qualquer momento. Cumprimos o RGPD e a LOPDGDD: têm mais detalhes na nossa <privacyLink>política de privacidade</privacyLink>.",
+    "sent": {
+      "title": "Vejam o vosso e-mail",
+      "body": "Enviámos um e-mail para <strong>{{email}}</strong> para confirmar a inscrição. Só têm de o abrir e carregar no botão <em>Confirmar inscrição</em>.",
+      "spam": "Não o encontram? Vejam na pasta de spam ou de promoções. O remetente é <strong>{{sender}}</strong>."
+    },
+    "errors": {
+      "send": "Não conseguimos enviar a inscrição. Tentem novamente daqui a um minuto.",
+      "invalidName": "O nome da associação não é válido.",
+      "invalidEmail": "O e-mail não é válido.",
+      "invalidPostcode": "Esse código postal não existe na nossa base de dados.",
+      "invalidRadius": "O raio tem de estar entre 5 e 100 km.",
+      "noOptIn": "Têm de marcar pelo menos um dos dois tipos de aviso.",
+      "generic": "Não conseguimos processar a vossa inscrição."
+    }
+  },
+  "confirm": {
+    "loading": "A confirmar a vossa inscrição…",
+    "okTitle": "Inscrição ativada!",
+    "okBody": "<strong>{{name}}</strong> vai receber um e-mail em <strong>{{email}}</strong> sempre que um animal se perder ou for encontrado na vossa zona.",
+    "okFooter": "Podem cancelar a inscrição com um só clique a partir de qualquer um desses e-mails. Obrigado por se juntarem à rede de procura.",
+    "invalidTitle": "Link inválido",
+    "invalidBody": "Este link de confirmação não é válido ou já foi usado. Se já tinham uma inscrição ativa, continua em funcionamento: vão receber os e-mails normalmente.",
+    "backToSignup": "Voltar ao formulário de inscrição",
+    "errorTitle": "Algo correu mal",
+    "errorBody": "Não conseguimos confirmar a vossa inscrição neste momento. Tentem novamente daqui a um minuto ou voltem a inscrever-se."
+  },
+  "unsubscribe": {
+    "loading": "A processar o cancelamento…",
+    "okTitle": "A vossa inscrição foi cancelada",
+    "okBody": "<strong>{{email}}</strong> já não vai receber mais alertas. Obrigado pelo tempo em que estiveram a ajudar a encontrar animais perdidos.",
+    "okFooter": "Se foi um engano ou se mudarem de ideias, podem voltar a inscrever-se quando quiserem.",
+    "resubscribe": "Voltar a inscrever-se",
+    "invalidTitle": "Link inválido",
+    "invalidBody": "Este link não é válido ou a inscrição já tinha sido cancelada. Não vão receber mais e-mails.",
+    "errorTitle": "Algo correu mal",
+    "errorBody": "Não conseguimos processar o cancelamento neste momento. Tentem novamente daqui a um minuto. Se o problema continuar, escrevam-nos para hola@petpanic.es."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Eliminar a túa conta",
+  "intro": "Podes borrar a túa conta de PetPanic e todos os seus datos cando queiras, desde a app ou escribíndonos.",
+  "inApp": {
+    "title": "Desde a app",
+    "step1": "Entra en PetPanic coa túa conta.",
+    "step2": "Abre o teu perfil.",
+    "step3": "Preme «Eliminar a miña conta» e confírmao."
+  },
+  "byEmail": {
+    "title": "Se xa non tes a app",
+    "body": "Escríbenos a <a>{{email}}</a> desde o correo co que te rexistraches e pide que borremos a túa conta. Facémolo nun máximo de 30 días e avisámoste cando estea feito."
+  },
+  "what": {
+    "title": "Que se borra",
+    "deleted": "Bórranse a túa conta, o teu perfil, as túas mascotas, as túas alertas, as túas mensaxes, as túas amizades e a túa localización gardada.",
+    "kept": "Se tiñas unha subscrición a PetPanic Social, as facturas consérvanse o tempo que esixe a lei fiscal, sen ningún outro dato teu. Se pagabas desde a App Store ou Google Play, cancela tamén alí a subscrición: borrar a conta non a cancela."
+  },
+  "email": {
+    "subject": "Eliminar a miña conta de PetPanic",
+    "body": "Ola, quero que borredes a miña conta de PetPanic e todos os seus datos. O meu correo de rexistro é este mesmo."
+  }
+}

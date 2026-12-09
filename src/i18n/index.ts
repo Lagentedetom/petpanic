@@ -1,4 +1,5 @@
-// Idiomas de la app: castellano (por defecto), catalán e inglés.
+// Idiomas de la app: castellano (por defecto), catalán, euskera, gallego,
+// portugués (de Portugal) e inglés.
 //
 // Cada pantalla tiene su «namespace»: un JSON por idioma en
 // src/i18n/locales/<idioma>/<namespace>.json. Para añadir un idioma basta con
@@ -11,9 +12,11 @@
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
 
-export const LANGUAGES = ['es', 'ca', 'en'] as const;
+export const LANGUAGES = ['es', 'ca', 'eu', 'gl', 'pt', 'en'] as const;
 export type Language = (typeof LANGUAGES)[number];
-export const LANGUAGE_NAMES: Record<Language, string> = { es: 'Castellano', ca: 'Català', en: 'English' };
+export const LANGUAGE_NAMES: Record<Language, string> = {
+  es: 'Castellano', ca: 'Català', eu: 'Euskara', gl: 'Galego', pt: 'Português', en: 'English',
+};
 
 const STORAGE_KEY = 'pp_lang';
 
@@ -37,16 +40,20 @@ function readStored(): Language | null {
   }
 }
 
-/** Idioma del dispositivo: catalán si lo pide, castellano si es español, inglés para el resto. */
+/**
+ * Idioma del dispositivo, no de la región de la tienda: quien tiene el móvil en
+ * euskera ve la app en euskera esté donde esté. Si el primer idioma del móvil no
+ * lo tenemos, se prueba el siguiente de su lista; y si ninguno, inglés.
+ */
 export function detectLanguage(): Language {
   const stored = readStored();
   if (stored) return stored;
   const wanted = typeof navigator !== 'undefined' ? navigator.languages ?? [navigator.language] : [];
   for (const tag of wanted) {
     const base = tag.toLowerCase().split('-')[0];
-    if (base === 'ca' || base === 'es' || base === 'en') return base;
-    // Gallego, euskera y valenciano/aranés caen en castellano antes que en inglés
-    if (base === 'gl' || base === 'eu' || base === 'oc') return 'es';
+    if ((LANGUAGES as readonly string[]).includes(base)) return base as Language;
+    // Valenciano (ca-ES-valencia ya entra arriba) y aranés: catalán antes que inglés
+    if (base === 'oc') return 'ca';
   }
   return 'en';
 }

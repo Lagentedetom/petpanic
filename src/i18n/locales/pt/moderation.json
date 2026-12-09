@@ -1,0 +1,42 @@
+{
+  "menu": {
+    "label": "Mais opções",
+    "report": {
+      "alert": "Denunciar este alerta",
+      "message": "Denunciar esta mensagem",
+      "user": "Denunciar este utilizador"
+    },
+    "block": "Bloquear {{name}}"
+  },
+  "report": {
+    "title": {
+      "alert": "Denunciar alerta",
+      "message": "Denunciar mensagem",
+      "user": "Denunciar utilizador"
+    },
+    "why": "O que se passa com este conteúdo?",
+    "reasons": {
+      "spam": "É spam ou publicidade",
+      "offensive": "É ofensivo ou insultuoso",
+      "fake": "É falso ou um engano",
+      "danger": "Põe alguém ou um animal em perigo",
+      "other": "Outra coisa"
+    },
+    "details": "Conta-nos mais (opcional)",
+    "promise": "Revemos todas as denúncias em menos de 24 horas. Quem é denunciado não sabe quem fez a denúncia.",
+    "send": "Enviar denúncia",
+    "sent": "Obrigado. Vamos rever em menos de 24 horas.",
+    "already": "Já tinhas denunciado isto. Estamos a rever.",
+    "error": "Não foi possível enviar a denúncia. Tenta novamente."
+  },
+  "block": {
+    "confirm": "Bloquear {{name}}? Deixas de ver as mensagens desta pessoa. Podes desbloqueá-la a partir do teu perfil.",
+    "done": "Bloqueaste {{name}}.",
+    "error": "Não foi possível bloquear. Tenta novamente.",
+    "thisUser": "este utilizador"
+  },
+  "blocked": {
+    "title": "Utilizadores bloqueados",
+    "unblock": "Desbloquear"
+  }
+}

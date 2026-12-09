@@ -1,0 +1,139 @@
+{
+  "updated": "Azken eguneratzea: {{date}}",
+  "terms": {
+    "title": "Zerbitzu-baldintzak",
+    "owner": {
+      "title": "1. Zerbitzuaren titularra",
+      "body": "PetPanic <strong>La Gente de Tom S.L.U.</strong> enpresaren zerbitzu bat da; NIF B65836116 du, eta helbide soziala Sant Cugat del Vallèsen (Bartzelona). <strong>hola@petpanic.es</strong> helbidera idatz diezagukezu."
+    },
+    "acceptance": {
+      "title": "2. Baldintzak onartzea",
+      "body": "PetPanicen sartu eta hura erabiltzean, zerbitzu-baldintza hauek onartzen dituzu. Ados ez bazaude, ez erabili aplikazioa."
+    },
+    "service": {
+      "title": "3. Zerbitzuaren deskribapena",
+      "body": "PetPanic plataforma komunitario bat da, eta maskoten jabeei aukera ematen die beren animaliak erregistratzeko, galtzen direnean alertak sortzeko eta inguruko beste erabiltzaile batzuekin konektatzeko, bilaketa errazteko. Paseo-gune komunitarioak ere eskaintzen ditu, denbora errealeko presentziarekin."
+    },
+    "account": {
+      "title": "4. Erregistroa eta kontua",
+      "body": "PetPanic erabiltzeko, kontu bat sortu behar duzu, informazio egiazkoarekin. Zure kredentzialen konfidentzialtasuna gordetzea zure ardura da. 16 urtetik gorakoa izan behar duzu zerbitzua erabiltzeko."
+    },
+    "acceptableUse": {
+      "title": "5. Erabilera onargarria",
+      "intro": "Konpromiso hauek hartzen dituzu:",
+      "items": {
+        "noFakeAlerts": "Ez sortzea maskota galduen alerta faltsurik.",
+        "noHarassment": "Ez erabiltzea plataforma beste erabiltzaile batzuk jazartzeko, mehatxatzeko edo gogaitzeko.",
+        "noOffensiveContent": "Ez partekatzea eduki iraingarririk, legez kanpokorik edo desegokirik mezuetan.",
+        "truthfulInfo": "Zure maskotei buruzko informazio egiazkoa ematea.",
+        "noUnauthorizedAccess": "Ez saiatzea beste erabiltzaile batzuen datuetara baimenik gabe sartzen."
+      }
+    },
+    "location": {
+      "title": "6. Geokokapena",
+      "body": "Aplikazioa erabiltzen duzun bitartean, PetPanicek zure kokapena erabiltzen du, 100 metro inguru biribilduta, 5 km-ko erradioan galdutako maskoten alertak bidaltzeko eta paseo-guneetan zauden detektatzeko. Ez dugu bigarren planoko jarraipenik egiten. Geokokapena zure gailuaren ezarpenetan desaktiba dezakezu, nahiz eta funtzio batzuk erabilgarri ez egon."
+    },
+    "content": {
+      "title": "7. Erabiltzaileen edukia",
+      "body": "Argitaratzen duzun edukiaren erantzule zara (argazkiak, mezuak, maskoten datuak). Debekatuta dago eduki iraingarria, faltsua, bortitza edo maskota galduen bilaketarekin zerikusirik ez duena argitaratzea. Edozein erabiltzailek salatu dezake eduki bat aplikaziotik, eta beste erabiltzaile bat blokeatu. Salaketak 24 ordu baino gutxiagoan berrikusten ditugu, eta edukia kendu eta baldintza hauek betetzen ez dituenaren kontua itxi dezakegu."
+    },
+    "liability": {
+      "title": "8. Erantzukizunaren mugak",
+      "body": "PetPanic laguntza komunitariorako tresna bat da. Ez dugu bermatzen galdutako maskotak berreskuratuko direnik. Ez gara plataformatik kanpo erabiltzaileen artean gertatzen diren harremanen erantzule."
+    },
+    "changes": {
+      "title": "9. Aldaketak",
+      "body": "Baldintza hauek aldatzeko eskubidea gordetzen dugu. Aldaketen berri aplikazioaren bidez emango dizugu."
+    },
+    "law": {
+      "title": "10. Legeria aplikagarria",
+      "body": "Baldintza hauek Espainiako legeriaren arabera arautzen dira. Edozein auzitarako, Espainiako epaitegiak eta auzitegiak izango dira eskudun."
+    },
+    "contact": {
+      "title": "11. Harremana",
+      "body": "Baldintza hauei buruzko edozein kontsultatarako, idatzi <strong>hola@petpanic.es</strong> helbidera."
+    }
+  },
+  "privacy": {
+    "title": "Pribatutasun-politika",
+    "controller": {
+      "title": "1. Tratamenduaren arduraduna",
+      "body": "Zure datu pertsonalen tratamenduaren arduraduna <strong>La Gente de Tom S.L.U.</strong> da, PetPanicen titularra; NIF B65836116 du, eta helbide soziala Sant Cugat del Vallèsen (Bartzelona). <strong>hola@petpanic.es</strong> helbidera idatz diezagukezu."
+    },
+    "data": {
+      "title": "2. Biltzen ditugun datuak",
+      "intro": "Datu hauek biltzen ditugu:",
+      "items": {
+        "account": "<strong>Kontuaren datuak:</strong> helbide elektronikoa, izena, abizenak, erabiltzaile-izena eta profileko argazkia (Google erabiltzen baduzu).",
+        "pets": "<strong>Maskoten datuak:</strong> izena, espeziea, arraza, kolorea, ezaugarriak, argazkia eta harremanetarako datuak.",
+        "location": "<strong>Kokapen-datuak:</strong> zure gutxi gorabeherako posizioa, 100 metro inguru biribilduta, aplikazioa erabiltzen duzun bitartean. Ez dugu zure kokapena bigarren planoan erregistratzen.",
+        "usage": "<strong>Erabilera-datuak:</strong> zu kide zaren paseo-guneak, sortutako alertak eta bidalitako mezuak.",
+        "health": "<strong>Osasun- eta bidaia-historia:</strong> maskota bakoitzaren historian idazten duzuna (txertoak, alergiak, medikazioa, ebakuntzak, dieta, oharrak), prestatzen dituzun bidaiak eta, fitxa ingelesez eskatzen baduzu, orain nola dagoen idazten duzuna.",
+        "payments": "<strong>Harpidetza-datuak:</strong> PetPanic Social planera harpidetzen bazara, plana, haren egoera eta datak. Txartelaren datuak Stripek, Applek edo Googlek tratatzen dituzte; guk ez ditugu ikusten."
+      }
+    },
+    "purpose": {
+      "title": "3. Tratamenduaren helburua",
+      "intro": "Zure datuak hauetarako erabiltzen ditugu:",
+      "items": {
+        "account": "Zure kontua eta profila kudeatzeko.",
+        "lostPets": "Maskota galduen bilaketa errazteko, alerta geokokatuen bidez.",
+        "zones": "Zu kide zaren paseo-guneetan zure presentzia erakusteko; zure izena zure lagunek bakarrik ikusten dute.",
+        "push": "Zure posiziotik 5 km-ko erradioan dauden alertei buruzko push jakinarazpenak bidaltzeko.",
+        "messages": "Erabiltzaileen arteko komunikazioa ahalbidetzeko, alerten mezuen bidez.",
+        "travel": "Bidaiak prestatzen, albaitaritza-larrialdiak bilatzen eta haren fitxa albaitariari erakusten laguntzeko, ingelesera itzulita ere bai.",
+        "billing": "PetPanic Social planerako zure harpidetza kudeatzeko."
+      }
+    },
+    "legalBasis": {
+      "title": "4. Lege-oinarria",
+      "intro": "Zure datuen tratamendua honetan oinarritzen da:",
+      "items": {
+        "consent": "<strong>Baimena:</strong> erregistratzean eta baldintza hauek onartzean.",
+        "contract": "<strong>Kontratua betetzea:</strong> zerbitzua emateko.",
+        "legitimateInterest": "<strong>Interes legitimoa:</strong> plataformaren segurtasuna eta funtzionamendua hobetzeko."
+      }
+    },
+    "location": {
+      "title": "5. Kokapena eta pribatutasuna",
+      "body": "Aplikazioa erabiltzen duzun bitartean, zure posizioa gordetzen dugu, 100 metro inguru biribilduta; ez dugu inoiz zure kokapen zehatza gordetzen. Zugandik 5 km baino gutxiagora galdutako maskoten alertak bidaltzeko erabiltzen dugu. Ez dugu bigarren planoko jarraipenik egiten: aplikazioa erabiltzen ez duzunean, ez dugu zure kokapena erregistratzen. Paseo-guneetan, gainerako kideek zenbaketa anonimo bat bakarrik ikusten dute; zure izena eta zure maskotarena zure lagunek bakarrik ikusten dituzte. Alerta bat sortzen duzunean, kokapen publiko bakarra maskota galdu zen puntua da."
+    },
+    "sharing": {
+      "title": "6. Datuak partekatzea",
+      "body": "Ez ditugu zure datuak saltzen. Zerbitzua emateko behar ditugun hornitzaileekin bakarrik partekatzen ditugu, eta ezinbestekoa bakarrik: <strong>Supabase</strong> (datu-basea, kontuak eta fitxategiak, Londresko zerbitzariekin; Erresuma Batuak Europako Batzordearen egokitasun-erabakia du); <strong>Netlify</strong> (webgunearen ostatua); <strong>Stripe</strong>, <strong>Apple</strong>, <strong>Google</strong> eta <strong>RevenueCat</strong> (harpidetzaren kobrantza); <strong>Resend</strong> (mezu elektronikoen bidalketa); <strong>Apple</strong> eta <strong>Google</strong> (push jakinarazpenak); <strong>Google Gemini</strong> (fitxa ingelesez eskatzen duzunean bakarrik: historiako testuak eta nola dagoen idazten duzuna bidaltzen dizkiogu, zure izenik eta telefonorik gabe); eta <strong>OpenStreetMap</strong> (mapa eta albaitaritza-larrialdien bilaketa: zure nabigatzaileak begiratzen ari zaren eremua eskatzen dio). Horietakoren batek Europako Esparru Ekonomikotik kanpo datuak tratatzen dituenean, RGPDk eskatzen dituen bermeekin egiten du (egokitasun-erabakia, EB-AEB Datuen Pribatutasun Esparrua edo kontratu-klausula tipoak)."
+    },
+    "retention": {
+      "title": "7. Datuak gordetzea",
+      "body": "Zure datuak gordetzen ditugu zure kontua aktibo mantentzen duzun bitartean. Ebatzitako alertak historiko gisa gordetzen dira. Zure kontua eta zure datu guztiak ezabatzeko eska dezakezu edozein unetan, zure profiletik."
+    },
+    "rights": {
+      "title": "8. Zure eskubideak (RGPD)",
+      "intro": "Eskubide hauek dituzu:",
+      "items": {
+        "access": "<strong>Sarbidea:</strong> zure datu pertsonalen kopia bat eskatzea.",
+        "rectification": "<strong>Zuzenketa:</strong> datu okerrak zure profiletik zuzentzea.",
+        "erasure": "<strong>Ezabaketa:</strong> zure kontua eta zure datu guztiak profiletik ezabatzea.",
+        "portability": "<strong>Eramangarritasuna:</strong> zure datuak formatu irakurgarri batean eskatzea.",
+        "objection": "<strong>Aurkaratzea:</strong> zure datuen tratamenduaren aurka egitea.",
+        "restriction": "<strong>Mugatzea:</strong> tratamendua mugatzeko eskatzea."
+      },
+      "outro": "Eskubide horiek erabiltzeko, idatzi <strong>hola@petpanic.es</strong> helbidera."
+    },
+    "security": {
+      "title": "9. Segurtasuna",
+      "body": "Segurtasun-neurri tekniko eta antolakuntzakoak aplikatzen ditugu; adibidez, igorpeneko zifratzea (HTTPS), autentifikazio segurua eta datu-basean bertan ezarritako sarbide-politikak (Row Level Security)."
+    },
+    "storage": {
+      "title": "10. Cookieak eta biltegiratze lokala",
+      "body": "PetPanicek ez du hirugarrenen cookierik erabiltzen. Nabigatzailearen biltegiratze lokala (localStorage) erabiltzen dugu, zure saioa aktibo mantentzeko eta aukeratu duzun hizkuntza gogoratzeko soilik. Ez da publizitate-jarraipenik egiten."
+    },
+    "minors": {
+      "title": "11. Adingabeak",
+      "body": "PetPanic ez dago 16 urtetik beherakoei zuzenduta. Ez dugu nahita adin horretatik beherakoen daturik biltzen."
+    },
+    "authority": {
+      "title": "12. Kontrol-agintaritza",
+      "body": "Erreklamazio bat aurkez dezakezu Agencia Española de Protección de Datos (AEPD) erakundearen aurrean, <strong>www.aepd.es</strong> helbidean."
+    }
+  }
+}

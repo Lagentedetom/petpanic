@@ -1,0 +1,33 @@
+{
+  "header": {
+    "title": "LAGUNAK",
+    "yourCode": "Zure kodea"
+  },
+  "search": {
+    "placeholder": "Idatzi zure lagunaren kodea",
+    "submit": "Bilatu"
+  },
+  "results": {
+    "title": "Emaitzak",
+    "sendRequest": "Bidali eskaera: {{name}}",
+    "pending": "Zain",
+    "friends": "Lagunak"
+  },
+  "card": {
+    "code": "Kodea: {{code}}"
+  },
+  "pending": {
+    "title": "Zain dauden eskaerak",
+    "newRequest": "Eskaera berria",
+    "fallbackUser": "erabiltzaile hau",
+    "accept": "Onartu eskaera: {{name}}",
+    "decline": "Ukatu eskaera: {{name}}"
+  },
+  "list": {
+    "title": "Zure lagunak",
+    "empty": "Oraindik ez duzu lagunik gehitu.",
+    "unknownUser": "Konektatutako erabiltzailea",
+    "fallbackFriend": "lagun hau",
+    "remove": "Kendu {{name}} zure lagunen artetik"
+  }
+}

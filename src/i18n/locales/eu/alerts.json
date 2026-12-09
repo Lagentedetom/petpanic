@@ -1,0 +1,34 @@
+{
+  "details": {
+    "title": "Alertaren xehetasunak",
+    "notFound": "Ez dugu alerta hau aurkitu.",
+    "resolvedBanner": "<strong>Alerta ebatzita.</strong> Maskota hau agertu da dagoeneko. Orria erreferentzia gisa gordetzen da, baina txatak ez du mezu berririk onartzen.",
+    "lostSince": "{{time}} galdu zen",
+    "mapTitle": "Maskotaren gutxi gorabeherako kokapena",
+    "openInMaps": "IREKI GOOGLE MAPSEN",
+    "breed": "Arraza",
+    "color": "Kolorea",
+    "traits": "Ezaugarriak",
+    "notSpecified": "Zehaztu gabe",
+    "noDescription": "Deskribapen gehigarririk ez",
+    "ownerContact": "Jabearen kontaktua",
+    "contactNote": "Mesedez, jarri harremanetan informazio baliagarria baduzu bakarrik."
+  },
+  "share": {
+    "button": "Partekatu alerta",
+    "title": "{{name}} galdu da!",
+    "text": "Lagundu {{name}} aurkitzen ({{description}}). Kontaktua: {{contact}}",
+    "fallbackDescription": "maskota",
+    "copied": "Alerta arbelean kopiatu da"
+  },
+  "chat": {
+    "title": "Laguntza-mezuak",
+    "empty": "Oraindik ez dago mezurik. Zerbait badakizu, idatzi hemen.",
+    "photoAlt": "Erantsitako argazkia",
+    "messageLabel": "Mezua",
+    "placeholder": "Idatzi mezu bat…",
+    "attachPhoto": "Erantsi argazkia",
+    "send": "Bidali mezua",
+    "closed": "Txata itxi egin zen alerta ebatzi zenean."
+  }
+}

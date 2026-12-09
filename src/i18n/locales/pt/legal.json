@@ -1,0 +1,139 @@
+{
+  "updated": "Última atualização: {{date}}",
+  "terms": {
+    "title": "Termos de serviço",
+    "owner": {
+      "title": "1. Titular do serviço",
+      "body": "A PetPanic é um serviço da <strong>La Gente de Tom S.L.U.</strong>, com NIF B65836116 e sede social em Sant Cugat del Vallès (Barcelona). Podes escrever-nos para <strong>hola@petpanic.es</strong>."
+    },
+    "acceptance": {
+      "title": "2. Aceitação dos termos",
+      "body": "Ao aceder à PetPanic e utilizá-la, aceitas estes termos de serviço. Se não concordares, não utilizes a aplicação."
+    },
+    "service": {
+      "title": "3. Descrição do serviço",
+      "body": "A PetPanic é uma plataforma comunitária que permite aos donos de animais de estimação registar os seus animais, criar alertas quando se perdem e entrar em contacto com outros utilizadores próximos para facilitar a sua procura. Oferece também zonas de passeio comunitárias com presença em tempo real."
+    },
+    "account": {
+      "title": "4. Registo e conta",
+      "body": "Para usar a PetPanic, deves criar uma conta com informação verdadeira. És responsável por manter a confidencialidade das tuas credenciais. Tens de ter mais de 16 anos para usar o serviço."
+    },
+    "acceptableUse": {
+      "title": "5. Utilização aceitável",
+      "intro": "Comprometes-te a:",
+      "items": {
+        "noFakeAlerts": "Não criar alertas falsos de animais perdidos.",
+        "noHarassment": "Não utilizar a plataforma para assediar, ameaçar ou incomodar outros utilizadores.",
+        "noOffensiveContent": "Não partilhar conteúdo ofensivo, ilegal ou inadequado nas mensagens.",
+        "truthfulInfo": "Fornecer informação verdadeira sobre os teus animais.",
+        "noUnauthorizedAccess": "Não tentar aceder a dados de outros utilizadores sem autorização."
+      }
+    },
+    "location": {
+      "title": "6. Geolocalização",
+      "body": "Enquanto usas a app, a PetPanic utiliza a tua localização, arredondada a cerca de 100 metros, para te enviar os alertas de animais perdidos num raio de 5 km e para detetar a tua presença nas zonas de passeio. Não fazemos seguimento em segundo plano. Podes desativar a geolocalização nas definições do teu dispositivo, embora algumas funções deixem de estar disponíveis."
+    },
+    "content": {
+      "title": "7. Conteúdo dos utilizadores",
+      "body": "És responsável pelo conteúdo que publicas (fotos, mensagens, dados dos animais). É proibido publicar conteúdo ofensivo, falso, violento ou alheio à procura de animais perdidos. Qualquer utilizador pode denunciar um conteúdo a partir da app e bloquear outro utilizador. Revemos as denúncias em menos de 24 horas e podemos retirar o conteúdo e encerrar a conta de quem não cumprir estes termos."
+    },
+    "liability": {
+      "title": "8. Limitação de responsabilidade",
+      "body": "A PetPanic é uma ferramenta de ajuda comunitária. Não garantimos a recuperação de animais perdidos. Não somos responsáveis pelas interações entre utilizadores fora da plataforma."
+    },
+    "changes": {
+      "title": "9. Alterações",
+      "body": "Reservamo-nos o direito de alterar estes termos. Vamos avisar-te das alterações através da aplicação."
+    },
+    "law": {
+      "title": "10. Legislação aplicável",
+      "body": "Estes termos regem-se pela legislação espanhola. Para qualquer litígio, serão competentes os julgados e tribunais de Espanha."
+    },
+    "contact": {
+      "title": "11. Contacto",
+      "body": "Para qualquer questão sobre estes termos, escreve-nos para <strong>hola@petpanic.es</strong>."
+    }
+  },
+  "privacy": {
+    "title": "Política de privacidade",
+    "controller": {
+      "title": "1. Responsável pelo tratamento",
+      "body": "O responsável pelo tratamento dos teus dados pessoais é a <strong>La Gente de Tom S.L.U.</strong>, titular da PetPanic, com NIF B65836116 e sede social em Sant Cugat del Vallès (Barcelona). Podes escrever-nos para <strong>hola@petpanic.es</strong>."
+    },
+    "data": {
+      "title": "2. Dados que recolhemos",
+      "intro": "Recolhemos os seguintes dados:",
+      "items": {
+        "account": "<strong>Dados de conta:</strong> endereço de e-mail, nome, apelidos, nome de utilizador e foto de perfil (se usares o Google).",
+        "pets": "<strong>Dados dos animais:</strong> nome, espécie, raça, cor, características, foto e dados de contacto.",
+        "location": "<strong>Dados de localização:</strong> a tua posição aproximada, arredondada a cerca de 100 metros, enquanto usas a app. Não registamos a tua localização em segundo plano.",
+        "usage": "<strong>Dados de utilização:</strong> zonas de passeio a que pertences, alertas criados e mensagens enviadas.",
+        "health": "<strong>Histórico de saúde e viagens:</strong> o que registares no histórico de cada animal (vacinas, alergias, medicação, cirurgias, dieta, notas), as viagens que preparares e, se pedires a ficha em inglês, o que escreveres sobre como está agora.",
+        "payments": "<strong>Dados de subscrição:</strong> se subscreveres a PetPanic Social, o plano, o respetivo estado e as respetivas datas. Os dados do cartão são tratados pela Stripe, pela Apple ou pela Google; nós não os vemos."
+      }
+    },
+    "purpose": {
+      "title": "3. Finalidade do tratamento",
+      "intro": "Utilizamos os teus dados para:",
+      "items": {
+        "account": "Gerir a tua conta e o teu perfil.",
+        "lostPets": "Facilitar a procura de animais perdidos através de alertas geolocalizados.",
+        "zones": "Mostrar a tua presença nas zonas de passeio a que pertences; o teu nome só é visto pelos teus amigos.",
+        "push": "Enviar-te notificações push sobre alertas num raio de 5 km da tua posição.",
+        "messages": "Permitir a comunicação entre utilizadores através das mensagens dos alertas.",
+        "travel": "Ajudar-te a preparar viagens, procurar urgências veterinárias e mostrar a ficha do animal ao veterinário, também traduzida para inglês.",
+        "billing": "Gerir a tua subscrição da PetPanic Social."
+      }
+    },
+    "legalBasis": {
+      "title": "4. Fundamento jurídico",
+      "intro": "O tratamento dos teus dados baseia-se em:",
+      "items": {
+        "consent": "<strong>Consentimento:</strong> ao registares-te e aceitares estes termos.",
+        "contract": "<strong>Execução do contrato:</strong> para te prestarmos o serviço.",
+        "legitimateInterest": "<strong>Interesse legítimo:</strong> para melhorar a segurança e o funcionamento da plataforma."
+      }
+    },
+    "location": {
+      "title": "5. Localização e privacidade",
+      "body": "Enquanto usas a app, guardamos a tua posição arredondada a cerca de 100 metros; nunca guardamos a tua localização exata. Usamo-la para te enviar os alertas de animais perdidos a menos de 5 km de ti. Não fazemos seguimento em segundo plano: quando não usas a app, não registamos a tua localização. Nas zonas de passeio, os outros membros só veem uma contagem anónima; o teu nome e o do teu animal só são vistos pelos teus amigos. Quando crias um alerta, a única localização pública é o ponto onde o animal se perdeu."
+    },
+    "sharing": {
+      "title": "6. Partilha de dados",
+      "body": "Não vendemos os teus dados. Só os partilhamos com os fornecedores de que precisamos para prestar o serviço, e só o indispensável: <strong>Supabase</strong> (base de dados, contas e ficheiros, com servidores em Londres; o Reino Unido tem uma decisão de adequação da Comissão Europeia); <strong>Netlify</strong> (alojamento do site); <strong>Stripe</strong>, <strong>Apple</strong>, <strong>Google</strong> e <strong>RevenueCat</strong> (cobrança da subscrição); <strong>Resend</strong> (envio de e-mails); <strong>Apple</strong> e <strong>Google</strong> (notificações push); <strong>Google Gemini</strong> (só quando pedes a ficha em inglês: enviamos-lhe os textos do histórico e o que escreveres sobre como está, sem o teu nome nem o teu telefone); e <strong>OpenStreetMap</strong> (mapa e procura de urgências veterinárias: o teu navegador pede-lhe a zona que estás a ver). Quando algum deles trata dados fora do Espaço Económico Europeu, fá-lo com as garantias exigidas pelo RGPD (decisão de adequação, Quadro de Privacidade de Dados UE-EUA ou cláusulas contratuais-tipo)."
+    },
+    "retention": {
+      "title": "7. Conservação dos dados",
+      "body": "Conservamos os teus dados enquanto mantiveres a tua conta ativa. Os alertas resolvidos são mantidos como histórico. Podes pedir a eliminação da tua conta e de todos os teus dados a qualquer momento a partir do teu perfil."
+    },
+    "rights": {
+      "title": "8. Os teus direitos (RGPD)",
+      "intro": "Tens direito a:",
+      "items": {
+        "access": "<strong>Acesso:</strong> pedir uma cópia dos teus dados pessoais.",
+        "rectification": "<strong>Retificação:</strong> corrigir dados inexatos a partir do teu perfil.",
+        "erasure": "<strong>Apagamento:</strong> eliminar a tua conta e todos os teus dados a partir do perfil.",
+        "portability": "<strong>Portabilidade:</strong> pedir os teus dados num formato legível.",
+        "objection": "<strong>Oposição:</strong> opor-te ao tratamento dos teus dados.",
+        "restriction": "<strong>Limitação:</strong> pedir a limitação do tratamento."
+      },
+      "outro": "Para exercer estes direitos, escreve-nos para <strong>hola@petpanic.es</strong>."
+    },
+    "security": {
+      "title": "9. Segurança",
+      "body": "Aplicamos medidas de segurança técnicas e organizativas, como a cifragem em trânsito (HTTPS), a autenticação segura e políticas de acesso na própria base de dados (Row Level Security)."
+    },
+    "storage": {
+      "title": "10. Cookies e armazenamento local",
+      "body": "A PetPanic não utiliza cookies de terceiros. Utilizamos o armazenamento local do navegador (localStorage) exclusivamente para manter a tua sessão ativa e recordar o idioma que escolheste. Não é feito rastreio publicitário."
+    },
+    "minors": {
+      "title": "11. Menores",
+      "body": "A PetPanic não se destina a menores de 16 anos. Não recolhemos intencionalmente dados de menores dessa idade."
+    },
+    "authority": {
+      "title": "12. Autoridade de controlo",
+      "body": "Podes apresentar uma reclamação junto da Agencia Española de Protección de Datos (AEPD) em <strong>www.aepd.es</strong>."
+    }
+  }
+}

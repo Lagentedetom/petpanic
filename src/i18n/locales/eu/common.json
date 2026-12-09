@@ -1,0 +1,35 @@
+{
+  "brand": "PetPanic",
+  "actions": {
+    "save": "Gorde",
+    "cancel": "Utzi",
+    "close": "Itxi",
+    "back": "Itzuli",
+    "continue": "Jarraitu",
+    "retry": "Saiatu berriro",
+    "delete": "Ezabatu",
+    "edit": "Editatu",
+    "send": "Bidali",
+    "accept": "Onartu",
+    "loading": "Kargatzen…"
+  },
+  "nav": {
+    "home": "Hasiera",
+    "pets": "Maskotak",
+    "zones": "Guneak",
+    "friends": "Lagunak",
+    "alerts": "Abisuak",
+    "alertsNone": "Abisuak, alertarik ez",
+    "alertsNearby_one": "Abisuak, inguruko {{count}} alerta",
+    "alertsNearby_other": "Abisuak, inguruko {{count}} alerta",
+    "logout": "Itxi saioa",
+    "alertsEmpty": "Ez dago maskota galdurik inguruan. Zure auzoan bat galtzen bada, abisatuko dizugu."
+  },
+  "language": {
+    "label": "Hizkuntza"
+  },
+  "errors": {
+    "generic": "Zerbaitek huts egin du. Saiatu berriro."
+  },
+  "documentTitle": "PetPanic · Maskota galduak eta paseo-guneak"
+}

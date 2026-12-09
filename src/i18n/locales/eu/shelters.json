@@ -1,0 +1,69 @@
+{
+  "signup": {
+    "eyebrow": "Animalia-babesleentzat",
+    "title": "Jaso zuen inguruan galdutako txakurren alertak",
+    "intro": "Pasahitzik gabe. Aplikaziorik gabe. Mantendu beharreko profilik gabe. Mezu elektroniko bat, besterik ez, zuen elkartetik gertu maskota bat galdu edo aurkitzen den bakoitzean. Klik batekin eman ahal izango duzue baja nahi duzuenean.",
+    "features": {
+      "alert": "Mezu bat norbaitek zuen inguruan txakur galdu baten alerta aktibatzen duenean",
+      "zone": "Eremua posta-kodearekin eta estaldura-erradio batekin zehazten duzue",
+      "closed": "Beste mezu bat alerta ixten denean, kasurik zintzilik gera ez dakizuen"
+    },
+    "fields": {
+      "name": "Elkartearen izena",
+      "namePlaceholder": "…(e)ko Animalien Babeserako Elkartea",
+      "email": "Harremanetarako helbide elektronikoa",
+      "emailPlaceholder": "alertak@elkartea.eus",
+      "postcode": "Posta-kodea",
+      "postcodeChecking": "Egiaztatzen…",
+      "postcodeNotFound": "Ez da posta-kodea aurkitu",
+      "radius": "Erradioa (km)",
+      "radiusHint": "5 eta 100 km artean"
+    },
+    "optIns": {
+      "legend": "Zer jaso nahi duzue?",
+      "lost": "Maskota galduen abisuak",
+      "found": "Aurkitutako maskoten abisuak (kasua ixtea)",
+      "overflow": "Sartu 50 km arteko alertak ere (eremu zabaldua)",
+      "digest": "Eguneko laburpena (egunean mezu bakarra, kasu guztiekin)"
+    },
+    "submit": "Harpidetu alertetara",
+    "submitting": "Bidaltzen…",
+    "consent": "Alta ematean, zuen inguruko maskota galduen alertei buruzko mezu elektronikoak jasotzea onartzen duzue. Edozein unetan eman ahal izango duzue baja, klik batekin. RGPD eta LOPDGDD betetzen ditugu: xehetasun gehiago dituzue gure <privacyLink>pribatutasun-politikan</privacyLink>.",
+    "sent": {
+      "title": "Begiratu zuen posta",
+      "body": "Mezu bat bidali dugu <strong>{{email}}</strong> helbidera harpidetza berresteko. Ireki eta sakatu <em>Berretsi harpidetza</em> botoia, besterik ez.",
+      "spam": "Ez duzue ikusten? Begiratu spam edo promozioen karpetan. Igorlea <strong>{{sender}}</strong> da."
+    },
+    "errors": {
+      "send": "Ezin izan dugu harpidetza bidali. Saiatu berriro minutu bat barru.",
+      "invalidName": "Elkartearen izena ez da baliozkoa.",
+      "invalidEmail": "Helbide elektronikoa ez da baliozkoa.",
+      "invalidPostcode": "Posta-kode hori ez dago gure datu-basean.",
+      "invalidRadius": "Erradioak 5 eta 100 km artean egon behar du.",
+      "noOptIn": "Bi abisu motetako bat markatu behar duzue gutxienez.",
+      "generic": "Ezin izan dugu zuen harpidetza prozesatu."
+    }
+  },
+  "confirm": {
+    "loading": "Zuen harpidetza berresten…",
+    "okTitle": "Harpidetza aktibatu da!",
+    "okBody": "<strong>{{name}}</strong> elkarteak mezu bat jasoko du <strong>{{email}}</strong> helbidean, zuen inguruan maskota bat galdu edo aurkitzen den bakoitzean.",
+    "okFooter": "Mezu horietako edozeinetatik eman dezakezue baja, klik bakar batekin. Eskerrik asko bilaketa-sarera batzeagatik.",
+    "invalidTitle": "Esteka ez da baliozkoa",
+    "invalidBody": "Berresteko esteka hau ez da baliozkoa edo erabili da dagoeneko. Harpidetza aktiboa bazenuten, martxan jarraitzen du: mezuak ohi bezala jasoko dituzue.",
+    "backToSignup": "Itzuli alta-formulariora",
+    "errorTitle": "Zerbaitek huts egin du",
+    "errorBody": "Ezin izan dugu zuen harpidetza berretsi oraintxe. Saiatu berriro minutu bat barru, edo eman alta berriro."
+  },
+  "unsubscribe": {
+    "loading": "Baja prozesatzen…",
+    "okTitle": "Baja eman duzue",
+    "okBody": "<strong>{{email}}</strong> helbideak ez du alerta gehiago jasoko. Eskerrik asko maskota galduak aurkitzen lagundu duzuen denboragatik.",
+    "okFooter": "Akats bat izan bada edo iritziz aldatzen baduzue, nahi duzuenean eman dezakezue alta berriro.",
+    "resubscribe": "Eman alta berriro",
+    "invalidTitle": "Esteka ez da baliozkoa",
+    "invalidBody": "Esteka hau ez da baliozkoa edo harpidetzari baja emanda zegoen jada. Ez duzue mezu gehiago jasoko.",
+    "errorTitle": "Zerbaitek huts egin du",
+    "errorBody": "Ezin izan dugu baja prozesatu oraintxe. Saiatu berriro minutu bat barru. Arazoak jarraitzen badu, idatzi hola@petpanic.es helbidera."
+  }
+}

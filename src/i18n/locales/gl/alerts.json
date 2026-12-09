@@ -1,0 +1,34 @@
+{
+  "details": {
+    "title": "Detalles da alerta",
+    "notFound": "Non atopamos esta alerta.",
+    "resolvedBanner": "<strong>Alerta resolta.</strong> Esta mascota xa apareceu. A páxina mantense como referencia, pero o chat xa non admite mensaxes novas.",
+    "lostSince": "Perdeuse {{time}}",
+    "mapTitle": "Localización aproximada da mascota",
+    "openInMaps": "ABRIR EN GOOGLE MAPS",
+    "breed": "Raza",
+    "color": "Cor",
+    "traits": "Trazos",
+    "notSpecified": "Sen especificar",
+    "noDescription": "Sen descrición adicional",
+    "ownerContact": "Contacto do dono",
+    "contactNote": "Por favor, contacta só se tes información útil."
+  },
+  "share": {
+    "button": "Compartir alerta",
+    "title": "{{name}} perdeuse!",
+    "text": "Axuda a atopar a {{name}} ({{description}}). Contacto: {{contact}}",
+    "fallbackDescription": "mascota",
+    "copied": "Alerta copiada no portapapeis"
+  },
+  "chat": {
+    "title": "Mensaxes de axuda",
+    "empty": "Aínda non hai mensaxes. Se sabes algo, escríbeo aquí.",
+    "photoAlt": "Foto adxunta",
+    "messageLabel": "Mensaxe",
+    "placeholder": "Escribe unha mensaxe…",
+    "attachPhoto": "Adxuntar foto",
+    "send": "Enviar mensaxe",
+    "closed": "O chat pechouse ao resolverse a alerta."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "toast": {
+    "alertActivated": "Alerta aktibatu da! Inguruko erabiltzaileei abisatu diegu.",
+    "petFound": "Maskota aurkitu da! Alerta ebatzita.",
+    "zoneCreated": "«{{name}}» gunea sortu da. Zu zara haren sortzailea."
+  },
+  "errors": {
+    "alert": {
+      "locationRequired": "Zure kokapena behar dugu alerta aktibatzeko.",
+      "contactRequired": "Gehitu harremanetarako datuak zure maskotari alerta aktibatu aurretik.",
+      "activate": "Ezin izan da alerta aktibatu. Saiatu berriro.",
+      "resolve": "Ezin izan da alerta ebatzi. Saiatu berriro."
+    },
+    "zone": {
+      "overlap": "Badago paseo-gune bat 200 m baino gutxiagora. Batu hartara, berri bat sortu beharrean.",
+      "limitReached": "Zure planarekin sor ditzakezun guneen mugara iritsi zara.",
+      "createNeedsSocial": "PetPanic Social behar duzu paseo-guneak sortzeko.",
+      "create": "Ezin izan da gunea sortu. Saiatu berriro.",
+      "joinNeedsSocial": "PetPanic Social behar duzu paseo-gune batera batzeko.",
+      "join": "Ezin izan zara gunera batu. Saiatu berriro."
+    },
+    "friends": {
+      "codeMissing": "Ezin da eskaera bidali: lagun-kodea falta da.",
+      "codeInvalid": "Lagun-kodea ez da baliozkoa.",
+      "requestExists": "Badago eskaera bat zuen artean.",
+      "requestNeedsSocial": "PetPanic Social behar duzu lagun-eskaerak bidaltzeko.",
+      "request": "Ezin izan da eskaera bidali. Saiatu berriro."
+    }
+  },
+  "distance": {
+    "meters": "{{value}} m",
+    "kilometers": "{{value}} km"
+  }
+}

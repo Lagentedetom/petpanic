@@ -1,0 +1,23 @@
+{
+  "title": "Eliminar a tua conta",
+  "intro": "Podes apagar a tua conta da PetPanic e todos os dados quando quiseres, a partir da app ou escrevendo-nos.",
+  "inApp": {
+    "title": "A partir da app",
+    "step1": "Entra na PetPanic com a tua conta.",
+    "step2": "Abre o teu perfil.",
+    "step3": "Carrega em «Eliminar a minha conta» e confirma."
+  },
+  "byEmail": {
+    "title": "Se já não tens a app",
+    "body": "Escreve-nos para <a>{{email}}</a> a partir do e-mail com que te registaste e pede que apaguemos a tua conta. Fazemo-lo num prazo máximo de 30 dias e avisamos-te quando estiver feito."
+  },
+  "what": {
+    "title": "O que é apagado",
+    "deleted": "São apagados a tua conta, o teu perfil, os teus animais, os teus alertas, as tuas mensagens, as tuas amizades e a tua localização guardada.",
+    "kept": "Se tinhas uma subscrição da PetPanic Social, as faturas são conservadas durante o tempo exigido pela lei fiscal, sem nenhum outro dado teu. Se pagavas através da App Store ou do Google Play, cancela também lá a subscrição: apagar a conta não a cancela."
+  },
+  "email": {
+    "subject": "Eliminar a minha conta da PetPanic",
+    "body": "Olá, quero que apaguem a minha conta da PetPanic e todos os dados associados. O meu e-mail de registo é este mesmo."
+  }
+}

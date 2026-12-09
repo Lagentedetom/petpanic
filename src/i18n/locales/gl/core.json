@@ -1,0 +1,34 @@
+{
+  "toast": {
+    "alertActivated": "Alerta activada! Avisamos os usuarios próximos.",
+    "petFound": "Mascota atopada! Alerta resolta.",
+    "zoneCreated": "Zona «{{name}}» creada. Xa es o seu fundador/a."
+  },
+  "errors": {
+    "alert": {
+      "locationRequired": "Necesitamos a túa localización para activar a alerta.",
+      "contactRequired": "Engade datos de contacto á túa mascota antes de activar a alerta.",
+      "activate": "Non se puido activar a alerta. Téntao de novo.",
+      "resolve": "Non se puido resolver a alerta. Téntao de novo."
+    },
+    "zone": {
+      "overlap": "Xa hai unha zona de paseo a menos de 200 m. Únete a ela en lugar de crear unha nova.",
+      "limitReached": "Alcanzaches o límite de zonas que podes crear co teu plan.",
+      "createNeedsSocial": "Necesitas PetPanic Social para crear zonas de paseo.",
+      "create": "Non se puido crear a zona. Téntao de novo.",
+      "joinNeedsSocial": "Necesitas PetPanic Social para unirte a unha zona de paseo.",
+      "join": "Non puideches unirte á zona. Téntao de novo."
+    },
+    "friends": {
+      "codeMissing": "Non se pode enviar a solicitude: falta o código de amigo.",
+      "codeInvalid": "O código de amigo non é válido.",
+      "requestExists": "Xa hai unha solicitude entre vós.",
+      "requestNeedsSocial": "Necesitas PetPanic Social para enviar solicitudes de amizade.",
+      "request": "Non se puido enviar a solicitude. Téntao de novo."
+    }
+  },
+  "distance": {
+    "meters": "{{value}} m",
+    "kilometers": "{{value}} km"
+  }
+}

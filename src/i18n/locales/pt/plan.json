@@ -1,0 +1,96 @@
+{
+  "title": "O meu plano",
+  "toast": {
+    "activated": "Subscrição ativada. Bem-vindo à PetPanic Social.",
+    "cancelled": "Pagamento cancelado. Podes ativar a Social quando quiseres.",
+    "checkoutError": "Não foi possível iniciar o pagamento. Tenta novamente.",
+    "purchased": "Compra concluída. A Social fica ativa dentro de segundos.",
+    "purchaseError": "Não foi possível concluir a compra. Tenta novamente.",
+    "restored": "Compras restauradas.",
+    "nothingToRestore": "Não há nenhuma subscrição para restaurar nesta conta.",
+    "manageError": "Não foi possível abrir a gestão da subscrição."
+  },
+  "status": {
+    "activeLabel": "Plano ativo",
+    "activeAnnual": "PetPanic Social anual",
+    "activeMonthly": "PetPanic Social mensal",
+    "managedOnWeb": "A tua subscrição é gerida a partir do site da PetPanic.",
+    "managedOnApple": "A tua subscrição é gerida a partir da App Store, nas definições do teu iPhone.",
+    "managedOnGoogle": "A tua subscrição é gerida a partir do Google Play.",
+    "manage": "Gerir subscrição",
+    "trialLabel": "Teste gratuito",
+    "trialDaysLeft_one": "Resta-te {{count}} dia da PetPanic Social",
+    "trialDaysLeft_other": "Restam-te {{count}} dias da PetPanic Social",
+    "trialBody": "Tens a Social completa sem pagar nada nem dar cartão. No fim, decides se continuas.",
+    "expiredLabel": "O teu teste gratuito terminou",
+    "expiredTitle": "Ativa a Social para voltares às tuas zonas",
+    "expiredBody": "Procurar o teu animal continua a ser grátis. As zonas de passeio e os amigos voltam assim que ativares a Social."
+  },
+  "social": {
+    "badge": "O gratuito vem incluído",
+    "intervalLabel": "Escolhe de quanto em quanto tempo pagas",
+    "annual": "Anual",
+    "monthly": "Mensal",
+    "perYear": "por ano",
+    "perMonth": "por mês",
+    "features": {
+      "zones": "Cria a tua zona de passeio e junta-te às do teu bairro",
+      "join": "Aparece nas zonas em que te inscreves",
+      "count": "Vê quantas pessoas estão a passear agora nas tuas zonas",
+      "friendArrives": "Aviso quando chega um amigo, mesmo que estejas em casa",
+      "friends": "Amigos por código e mensagens privadas",
+      "travel": "Viagens: de que documentos precisa em cada país",
+      "vets": "Urgências veterinárias perto de ti ou no teu destino"
+    },
+    "cta": "Ativar a PetPanic Social",
+    "ctaTrial": "Subscrever já",
+    "trialNote": "Se subscreveres agora, é cobrado hoje e o teste termina.",
+    "storeSoon": "A subscrição a partir da app vai estar disponível muito em breve."
+  },
+  "legal": {
+    "autoRenewApple": "Subscrição de renovação automática. É cobrada na tua conta Apple quando confirmas a compra e renova-se no fim de cada período, a menos que a canceles pelo menos 24 horas antes. Podes geri-la e cancelá-la nas definições da tua conta Apple.",
+    "autoRenewGoogle": "Subscrição de renovação automática. É cobrada na tua conta Google Play quando confirmas a compra e renova-se no fim de cada período, a menos que a canceles antes. Podes geri-la e cancelá-la em Google Play → Subscrições.",
+    "terms": "Termos de utilização",
+    "privacy": "Política de privacidade",
+    "restore": "Restaurar compras",
+    "webNote": "Pagamento seguro com Stripe. Sem fidelização: cancelas quando quiseres."
+  },
+  "free": {
+    "title": "Procurar o teu animal",
+    "always": "grátis, sempre",
+    "features": {
+      "pets": "Fichas sem limite para todos os teus animais",
+      "panic": "Botão de pânico e alerta no mapa",
+      "notify": "Aviso a vizinhos e associações num raio de 5 km",
+      "chat": "Chat do alerta, com fotos",
+      "qr": "QR para imprimir e pôr na coleira",
+      "health": "Histórico de saúde de cada animal",
+      "sheet": "Ficha para o veterinário, também em inglês"
+    },
+    "note": "Isto nunca vai ser pago. Se deixares a Social, as tuas zonas continuam no mapa e a procura funciona na mesma."
+  },
+  "privacy": {
+    "title": "A tua localização, sem letras pequenas",
+    "location": "Enquanto usas a app, guardamos a tua posição <b>arredondada a cerca de 100 metros</b>, para saber que alertas te dizem respeito. Não te seguimos com a app fechada e mais ninguém vê onde estás.",
+    "zones": "Nas zonas de passeio, o teu nome só é visto pelos <b>teus amigos</b>. Os outros veem quantas pessoas há, nunca quem."
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "free": {
+      "q": "Tenho de pagar para lançar um alerta?",
+      "a": "Não. Os alertas, os avisos, o chat, as fichas e o QR para a coleira são grátis e vão continuar a ser."
+    },
+    "trial": {
+      "q": "Como funciona o teste?",
+      "a": "Ao criares a conta, tens 2 meses de Social sem dar cartão. No fim, se não subscreveres, perdes as zonas de passeio e os amigos, mas a procura continua igual. Não te é cobrado nada sem o pedires."
+    },
+    "cancel": {
+      "q": "Posso cancelar quando quiser?",
+      "a": "Sim, a partir de {{store}}. Se cancelares, manténs a Social até ao fim do período que já pagaste."
+    },
+    "zones": {
+      "q": "O que acontece às minhas zonas se deixar a Social?",
+      "a": "Continuam no mapa para todos. Recuperas a parte social assim que voltares a ativar a Social, sem perder nada."
+    }
+  }
+}

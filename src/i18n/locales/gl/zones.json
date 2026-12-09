@@ -1,0 +1,70 @@
+{
+  "list": {
+    "title": "ZONAS DE PASEO",
+    "available": "Zonas dispoñibles",
+    "empty": "Aínda non hai ningunha zona. Sé o primeiro!",
+    "radius": "{{radius}} m de raio",
+    "youAreHere": "Estás aquí!",
+    "primaryZone": "Zona principal",
+    "members_one": "{{count}} membro",
+    "members_other": "{{count}} membros",
+    "join": "Unirse",
+    "member": "Membro"
+  },
+  "gate": {
+    "title": "Desbloquea as zonas de paseo",
+    "subtitle": "Con PetPanic Social podes crear a túa zona e unirte a outras",
+    "cta": "Activar"
+  },
+  "trial": {
+    "usage": "Mes de balde · usas {{used}}/{{max}} zonas propias",
+    "myPlan": "O meu plan"
+  },
+  "search": {
+    "placeholder": "Busca unha cidade ou zona (p. ex.: Lugo)",
+    "submit": "Buscar",
+    "locateMe": "A miña localización"
+  },
+  "map": {
+    "viewDetails": "Ver detalles"
+  },
+  "create": {
+    "cta": "Crear zona aquí",
+    "title": "Crear unha zona nova",
+    "hint": "A zona crearase na túa localización actual.",
+    "namePlaceholder": "Nome da zona (p. ex.: Alameda de Santiago)",
+    "radiusLabel": "Raio (metros): {{radius}} m",
+    "submit": "Crear zona aquí",
+    "cancel": "Cancelar"
+  },
+  "limit": {
+    "trial": "Durante o mes de balde só podes crear 1 zona",
+    "reached_one": "Límite alcanzado ({{count}} zona)",
+    "reached_other": "Límite alcanzado ({{count}} zonas)"
+  },
+  "toasts": {
+    "noGeolocation": "O teu navegador non admite a xeolocalización.",
+    "locationFailed": "Non se puido obter a túa localización.",
+    "needSocialCreate": "Necesitas PetPanic Social para crear zonas de paseo.",
+    "needSocialJoin": "Necesitas PetPanic Social para unirte a unha zona.",
+    "trialLimit": "Durante o mes de balde só podes crear 1 zona. Activa Social para crear ata 5.",
+    "limitReached_one": "Alcanzaches o límite de {{count}} zona.",
+    "limitReached_other": "Alcanzaches o límite de {{count}} zonas."
+  },
+  "details": {
+    "notFound": "Non se atopou a zona.",
+    "currentStatus": "Estado actual",
+    "walking_one": "{{count}} PERSOA PASEANDO",
+    "walking_other": "{{count}} PERSOAS PASEANDO",
+    "privacyNote": "Por privacidade, só verás os nomes dos teus amigos. O resto aparece como unha conta anónima.",
+    "joinToSee": "Únete á zona para ver quen está paseando.",
+    "presentNow": "Agora na zona",
+    "nobodyHere": "Agora mesmo non hai ninguén na zona.",
+    "you": "Ti",
+    "withPets": "Con: {{pets}}",
+    "noPet": "Sen mascota",
+    "othersHidden_one": "+ {{count}} paseante máis na zona. Só verás o seu nome se sodes amigos.",
+    "othersHidden_other": "+ {{count}} paseantes máis na zona. Só verás os seus nomes se sodes amigos.",
+    "membersOnly": "Tes que ser membro desta zona para ver quen está paseando."
+  }
+}

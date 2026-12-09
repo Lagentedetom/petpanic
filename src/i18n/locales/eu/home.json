@@ -1,0 +1,24 @@
+{
+  "greeting": "Kaixo",
+  "openProfile": "Ireki nire profila",
+  "nearby": {
+    "title": "Inguruko alertak",
+    "lostTitle": "{{name}} galdu da!",
+    "nearYou": "Zure inguruan"
+  },
+  "pets": {
+    "title": "Nire maskotak",
+    "empty": "Erregistratu zure lehen maskota"
+  },
+  "zones": {
+    "title": "Paseo-guneak",
+    "walking": "paseoan",
+    "unit_one": "gune",
+    "unit_other": "gune"
+  },
+  "friends": {
+    "title": "Lagunak",
+    "unit": "zure sarean"
+  },
+  "settings": "Nire profila eta ezarpenak"
+}

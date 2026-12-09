@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "title": "PetPanic — Probatu aplikazioa | Beta itxia"
+  },
+  "header": {
+    "cta": "Probatu aplikazioa"
+  },
+  "hero": {
+    "badge": "Beta itxia — animalia-babesleekin egindako pilotua",
+    "title": "Galtzen bada,<br/><accent>auzo osoak bila dezala.</accent>",
+    "lead": "Abisu bat bidaltzen duzunean, PetPanicek jakinarazpen bat bidaltzen die 5 km baino gutxiagora aplikazioa dutenei, eta mezu elektroniko bat zure inguruan izena eman duten animalia-babesleei.",
+    "install": "Instalatu aplikazioa",
+    "tryWeb": "Probatu nabigatzailean",
+    "note": "Txartelik gabe. Bilatzea doakoa da, beti."
+  },
+  "whatIs": {
+    "title": "Abisua ez dadila farola batean geratu.",
+    "problem": "Etxeko WhatsApp taldean bidalitako mezu bat edo farola batean itsatsitako kartel bat handik pasatzen denak bakarrik ikusten du. Bitartean, zure maskota mugitzen ari da.",
+    "solution": "<strong>PetPanic</strong>ek 5 km baino gutxiagora aplikazioa dutenei eta inguruan izena eman duten animalia-babesleei bidaltzen die zure abisua. Ezer inprimatu gabe. Inork parteka dezan itxaron gabe."
+  },
+  "how": {
+    "title": "Nola dabilen",
+    "steps": {
+      "register": {
+        "title": "Erregistratu zure maskota",
+        "desc": "Argazki bat, izena eta oinarrizko datu batzuk."
+      },
+      "alert": {
+        "title": "Galtzen bada, bidali abisua",
+        "desc": "Botoi bakar bat. Aplikazioak zure kokapena hartzen du eta alerta berehala sortzen du."
+      },
+      "notify": {
+        "title": "Inguruan daudenei abisatzen diegu",
+        "desc": "5 km baino gutxiagora PetPanic dutenek jakinarazpen bat jasotzen dute, eta inguruan izena eman duten animalia-babesleek, mezu elektroniko bat."
+      },
+      "together": {
+        "title": "Elkarrekin bilatzen duzue",
+        "desc": "Alertaren txatean, ikusten duenak idatzi eta argazkiak bidaltzen dizkizu. Agertzen denean, alerta ebatzitzat markatzen duzu."
+      }
+    }
+  },
+  "features": {
+    "title": "Zuregatik egiten duena",
+    "items": {
+      "nearby": {
+        "title": "Abisuak 5 km-ko eremuan",
+        "desc": "Jakinarazpena abisutik 5 km baino gutxiagora PetPanic dutenei bakarrik iristen zaie. Spamik gabe, zaratarik gabe."
+      },
+      "shelters": {
+        "title": "Inguruko animalia-babesleak",
+        "desc": "Zure inguruan izena eman duten animalia-babesleek zure abisua jasotzen dute posta elektronikoz."
+      },
+      "chat": {
+        "title": "Alertaren txata",
+        "desc": "Alerta bakoitzak bere txata du, argazkiekin, zure maskota ikusten duenak kontatu ahal izan diezazun."
+      },
+      "tag": {
+        "title": "Lepokorako QR kodea",
+        "desc": "Deskargatu, inprimatu eta jarri lepokoan. Norbaitek zure maskota aurkitu eta kodea eskaneatzen badu, haren fitxa ikusiko du eta, galduta badago, zure telefonoa."
+      },
+      "friends": {
+        "title": "Lagun-sarea",
+        "desc": "Konektatu maskota duten beste pertsona batzuekin. PetPanic Social planean sartuta."
+      },
+      "walks": {
+        "title": "Paseo-guneak",
+        "desc": "Gorde paseatzera joan ohi zaren lekuak. PetPanic Social planean sartuta."
+      }
+    }
+  },
+  "pilot": {
+    "badge": "Pilotuko bazkideentzat",
+    "title": "Zure animalia-babeslearen bidez iritsi zaizu esteka hau?",
+    "intro": "PetPanic probatzen ari diren lehenetakoa zara. Kontatzen diguzunaren arabera erabakiko dugu zer konpondu eta zer egin lehenik.",
+    "join": {
+      "title": "Nola parte hartu",
+      "install": {
+        "title": "Instalatu aplikazioa.",
+        "play": "Eskuragarri dago <link>Google Playn (proba-kanala)</link>. iPhonean, oraingoz, erabili web-bertsioa.",
+        "web": "Google Playn alta ematen amaitzen ari gara. Bitartean, web-bertsioa erabil dezakezu, mugikorrean <link>app.petpanic.es</link> irekita."
+      },
+      "use": {
+        "title_one": "Erabili {{count}} astez, ohi bezala.",
+        "title_other": "Erabili {{count}} astez, ohi bezala.",
+        "desc": "Erregistratu zure maskota, bidali proba-abisu bat, konektatu lagunekin, begiratu mapa. Benetan egingo zenukeena."
+      },
+      "tell": {
+        "title": "Konta iezaguzu.",
+        "desc_one": "Pilotuaren amaieran galdetegi labur bat bidaliko dizugu ({{count}} minutu) zer gustatu zaizun eta zer ez esateko. Pilotuan zehar zerbaitek huts egiten badu, idatzi zuzenean <mail>{{email}}</mail> helbidera.",
+        "desc_other": "Pilotuaren amaieran galdetegi labur bat bidaliko dizugu ({{count}} minutu) zer gustatu zaizun eta zer ez esateko. Pilotuan zehar zerbaitek huts egiten badu, idatzi zuzenean <mail>{{email}}</mail> helbidera."
+      }
+    },
+    "perks": {
+      "title": "Zer jasotzen duzun",
+      "trial": "<strong>PetPanic Social doan 2 hilabetez</strong>, txartelik gabe: paseo-guneak eta lagunak. Gero, jarraitu nahi baduzu, 2,99 €/hilean edo 24,99 €/urtean.",
+      "free": "<strong>Bilatzea doakoa da, beti.</strong> Pilotuan parte hartzeko ez duzu ezer ordaindu behar.",
+      "team": "<strong>Taldearekin zuzeneko harremana.</strong> Zerbait ez bazaizu ondo iruditzen, idatzi eta zurekin aztertuko dugu."
+    }
+  },
+  "faq": {
+    "title": "Ohiko galderak",
+    "items": {
+      "free": {
+        "q": "Doakoa da?",
+        "a": "Bilatzea doakoa da, beti. PetPanic Social planak, paseo-gune eta lagunekin, 2,99 €/hilean edo 24,99 €/urtean balio du, eta 2 hilabete doan txartelik gabe. Pilotuan ez duzu behar."
+      },
+      "data": {
+        "q": "Zer gertatzen da nire datuekin?",
+        "a": "Zure datuak Europako zerbitzarietan daude (Supabase, eu-west-2). Abisu bat bidaltzen duzunean, haren kokapena 5 km baino gutxiagora PetPanic dutenei iristen zaie. Zure kontua edozein unetan ezaba dezakezu profiletik."
+      },
+      "iphone": {
+        "q": "iPhonean dabil?",
+        "a": "Web-bertsioak (app.petpanic.es) iPhonean funtzionatzen du. iOSerako aplikazio natiboa ez dago prest oraindik; TestFlighten eskuragarri dagoenean, posta elektronikoz abisatuko dizugu."
+      },
+      "noPet": {
+        "q": "Animalia-babesle bateko bazkidea naiz, baina ez dut maskotarik. Parte har dezaket?",
+        "a": "Bai. Maskotarik gabe erregistra zaitezke eta aplikazioa erabil dezakezu norbaitek zure inguruan abisu bat bidaltzen duenean laguntzeko. Hori da, hain zuzen, gehien probatu behar duguna."
+      },
+      "duration": {
+        "q": "Zenbat irauten du pilotuak?",
+        "a": "Hiru aste erabilera aktiboan eta beste bat itxieran. Gero zuk erabakiko duzu geratu ala ez, inolako konpromisorik gabe."
+      }
+    }
+  },
+  "cta": {
+    "title": "Hasiko gara?",
+    "text": "Honaino iritsi bazara, pilotuaren parte zara dagoeneko. Aplikazioa irekitzea besterik ez zaizu falta.",
+    "open": "Ireki PetPanic",
+    "write": "Idatzi iezaguzu",
+    "mailSubject": "PetPanicen pilotuan parte hartu nahi dut"
+  },
+  "footer": {
+    "privacy": "Pribatutasuna",
+    "terms": "Baldintzak",
+    "copyright": "© {{year}} La Gente de Tom S.L.U. — Sant Cugaten egina."
+  }
+}
