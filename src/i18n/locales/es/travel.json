@@ -1,9 +1,9 @@
 {
   "title": "Viajes",
-  "subtitle": "Prepara el viaje, lleva su historial traducido y encuentra urgencias allá donde estés.",
+  "subtitle": "Prepara el viaje, lleva su historial en inglés y encuentra urgencias allá donde estés.",
   "home": {
     "title": "Viajes",
-    "hint": "Historial, ficha traducida y urgencias"
+    "hint": "Historial, ficha en inglés y urgencias"
   },
   "noPets": "Registra primero a tu mascota para preparar un viaje.",
   "pickPet": "¿Con quién viajas?",
@@ -74,16 +74,16 @@
     "rabiesExpires": "La vacuna de la rabia caduca el {{date}}, antes de volver. Renuévala antes de salir.",
     "rabiesNoExpiry": "Apunta hasta cuándo vale la vacuna de la rabia para comprobar que no caduca en el viaje.",
     "tapeworm": "Tratamiento contra la tenia entre el {{from}} y el {{to}} (de 1 a 5 días antes de llegar). Lo pone un veterinario y lo apunta en el pasaporte.",
-    "bringSheet": "Lleva su ficha traducida al idioma del país y localiza antes las urgencias de la zona."
+    "bringSheet": "Lleva su ficha en inglés y localiza antes las urgencias de la zona."
   },
   "sheet": {
     "title": "Ficha para el veterinario",
-    "hint": "Su historial en el idioma del veterinario, listo para enseñar en la consulta.",
+    "hint": "Su historial tal como lo escribiste o en inglés, listo para enseñar en la consulta.",
     "open": "Abrir la ficha",
-    "language": "Idioma del veterinario",
+    "language": "Idioma de la ficha",
     "symptoms": "¿Qué le pasa ahora? (opcional)",
     "symptomsPh": "Desde ayer vomita, no come y está muy decaído…",
-    "translate": "Traducir",
+    "translate": "Traducir al inglés",
     "translating": "Traduciendo…",
     "back": "Esto es lo que dirá la traducción, vuelta al castellano:",
     "print": "Imprimir o guardar en PDF",
@@ -95,7 +95,8 @@
       "generic": "No se ha podido traducir. Inténtalo otra vez."
     },
     "seePlans": "Ver planes",
-    "emptyHealth": "Su historial está vacío: rellénalo para que la ficha sirva de algo."
+    "emptyHealth": "Su historial está vacío: rellénalo para que la ficha sirva de algo.",
+    "original": "Tal como lo escribiste"
   },
   "vets": {
     "title": "Urgencias veterinarias",

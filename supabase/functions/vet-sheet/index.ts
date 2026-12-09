@@ -63,6 +63,8 @@ serve(async (req) => {
 
     const { pet_id, target_lang, source_lang, symptoms } = await req.json().catch(() => ({}));
     if (typeof pet_id !== "string" || !LANGUAGE_NAMES[target_lang]) return json(400, { error: "bad_request" });
+    // Decisión de Nico (09-12-2026): solo se traduce al inglés, para no llenar esto de traducciones.
+    if (target_lang !== "en") return json(400, { error: "language_not_allowed" });
     const sourceLang = LANGUAGE_NAMES[source_lang] ? source_lang : "es";
     const symptomsText = typeof symptoms === "string" ? symptoms.trim().slice(0, MAX_SYMPTOMS) : "";
 

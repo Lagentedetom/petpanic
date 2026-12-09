@@ -1,9 +1,9 @@
 {
   "title": "Travel",
-  "subtitle": "Plan the trip, carry their records translated and find emergency vets wherever you are.",
+  "subtitle": "Plan the trip, bring their health record in English and find emergency vets wherever you are.",
   "home": {
     "title": "Travel",
-    "hint": "Records, translated sheet and emergency vets"
+    "hint": "Health record, sheet in English and emergency vets"
   },
   "noPets": "Add your pet first to plan a trip.",
   "pickPet": "Who's travelling with you?",
@@ -74,16 +74,16 @@
     "rabiesExpires": "The rabies vaccine expires on {{date}}, before you're back. Renew it before you go.",
     "rabiesNoExpiry": "Add when the rabies vaccine expires so we can check it doesn't run out during the trip.",
     "tapeworm": "Tapeworm treatment between {{from}} and {{to}} (1 to 5 days before arrival). A vet must give it and record it in the passport.",
-    "bringSheet": "Carry their sheet translated into the local language and look up emergency vets in the area beforehand."
+    "bringSheet": "Bring their sheet in English and look up emergency vets in the area beforehand."
   },
   "sheet": {
     "title": "Sheet for the vet",
-    "hint": "Their records in the vet's language, ready to show at the clinic.",
+    "hint": "Their health record as you wrote it or in English, ready to show at the vet's.",
     "open": "Open sheet",
-    "language": "Vet's language",
+    "language": "Sheet language",
     "symptoms": "What's happening now? (optional)",
     "symptomsPh": "Since yesterday he's been vomiting, won't eat and is very low…",
-    "translate": "Translate",
+    "translate": "Translate into English",
     "translating": "Translating…",
     "back": "This is what the translation says, back in English:",
     "print": "Print or save as PDF",
@@ -95,7 +95,8 @@
       "generic": "Couldn't translate. Please try again."
     },
     "seePlans": "See plans",
-    "emptyHealth": "Their records are empty: fill them in so the sheet is useful."
+    "emptyHealth": "Their records are empty: fill them in so the sheet is useful.",
+    "original": "As you wrote it"
   },
   "vets": {
     "title": "Emergency vets",

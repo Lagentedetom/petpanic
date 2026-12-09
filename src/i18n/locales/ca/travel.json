@@ -1,9 +1,9 @@
 {
   "title": "Viatges",
-  "subtitle": "Prepara el viatge, porta el seu historial traduït i troba urgències allà on siguis.",
+  "subtitle": "Prepara el viatge, porta el seu historial en anglès i troba urgències allà on siguis.",
   "home": {
     "title": "Viatges",
-    "hint": "Historial, fitxa traduïda i urgències"
+    "hint": "Historial, fitxa en anglès i urgències"
   },
   "noPets": "Registra primer la teva mascota per preparar un viatge.",
   "pickPet": "Amb qui viatges?",
@@ -74,16 +74,16 @@
     "rabiesExpires": "La vacuna de la ràbia caduca el {{date}}, abans de tornar. Renova-la abans de sortir.",
     "rabiesNoExpiry": "Apunta fins quan és vàlida la vacuna de la ràbia per comprovar que no caduca durant el viatge.",
     "tapeworm": "Tractament contra la tènia entre el {{from}} i el {{to}} (d'1 a 5 dies abans d'arribar). L'ha de posar un veterinari i apuntar-lo al passaport.",
-    "bringSheet": "Porta la seva fitxa traduïda a l'idioma del país i localitza abans les urgències de la zona."
+    "bringSheet": "Porta la seva fitxa en anglès i localitza abans les urgències de la zona."
   },
   "sheet": {
     "title": "Fitxa per al veterinari",
-    "hint": "El seu historial en l'idioma del veterinari, a punt per ensenyar a la consulta.",
+    "hint": "El seu historial tal com l'has escrit o en anglès, a punt per ensenyar a la consulta.",
     "open": "Obrir la fitxa",
-    "language": "Idioma del veterinari",
+    "language": "Idioma de la fitxa",
     "symptoms": "Què li passa ara? (opcional)",
     "symptomsPh": "Des d'ahir vomita, no menja i està molt decaigut…",
-    "translate": "Traduir",
+    "translate": "Tradueix a l'anglès",
     "translating": "Traduint…",
     "back": "Això és el que dirà la traducció, tornada al català:",
     "print": "Imprimir o desar en PDF",
@@ -95,7 +95,8 @@
       "generic": "No s'ha pogut traduir. Torna-ho a provar."
     },
     "seePlans": "Veure plans",
-    "emptyHealth": "El seu historial és buit: omple'l perquè la fitxa serveixi d'alguna cosa."
+    "emptyHealth": "El seu historial és buit: omple'l perquè la fitxa serveixi d'alguna cosa.",
+    "original": "Tal com l'has escrit"
   },
   "vets": {
     "title": "Urgències veterinàries",

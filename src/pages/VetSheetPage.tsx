@@ -50,9 +50,10 @@ export default function VetSheetPage() {
 
   const appLang = (i18n.resolvedLanguage ?? i18n.language) as SheetLanguage;
   const requested = params.get('lang') as SheetLanguage | null;
-  // Without Social the sheet is only available in the app's own language.
-  const fallbackLang: SheetLanguage = 'en';
-  const lang: SheetLanguage = requested && SHEET_LANGUAGES.includes(requested) ? requested : fallbackLang;
+  // Decisión de Nico (09-12-2026): la ficha solo existe tal como se escribió y en inglés.
+  // Nada de traducir a cualquier idioma: llenaría la base de traducciones.
+  const options: SheetLanguage[] = appLang === 'en' ? ['en'] : [SHEET_LANGUAGES.includes(appLang) ? appLang : 'es', 'en'];
+  const lang: SheetLanguage = requested && options.includes(requested) ? requested : 'en';
   const L = SHEET_LABELS[lang];
 
   const [symptoms, setSymptoms] = useState('');
@@ -67,7 +68,8 @@ export default function VetSheetPage() {
     surgeries: health?.surgeries ?? '', diet: health?.diet ?? '', notes: health?.notes ?? '',
   };
   const fingerprint = JSON.stringify([source, symptoms.trim()]);
-  const sameLanguage = lang === appLang;
+  // Solo se traduce al inglés; la otra opción es el texto tal cual.
+  const sameLanguage = lang !== 'en';
 
   // Al cambiar de idioma, recupera la última traducción guardada en el móvil.
   useEffect(() => {
@@ -138,7 +140,7 @@ export default function VetSheetPage() {
               <label htmlFor="sheet-lang" className="block text-xs font-bold uppercase tracking-wider text-stone-500 mb-1.5">{t('sheet.language')}</label>
               <select id="sheet-lang" value={lang} onChange={e => { const n = new URLSearchParams(params); n.set('lang', e.target.value); setParams(n, { replace: true }); }}
                 className="w-full bg-stone-50 border border-stone-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-600">
-                {SHEET_LANGUAGES.map(code => { const n = names.of(code) ?? code; return <option key={code} value={code}>{n.charAt(0).toLocaleUpperCase(appLang) + n.slice(1)}</option>; })}
+                {options.map(code => { const n = code === 'en' ? (names.of('en') ?? 'English') : t('sheet.original'); return <option key={code} value={code}>{n.charAt(0).toLocaleUpperCase(appLang) + n.slice(1)}</option>; })}
               </select>
             </div>
             <div>
