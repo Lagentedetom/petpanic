@@ -86,11 +86,12 @@ serve(async (req) => {
 
     const prompt = [
       `You translate a pet's medical record so that a veterinarian who speaks ${LANGUAGE_NAMES[target_lang]} can read it.`,
-      `The owner wrote it in ${LANGUAGE_NAMES[sourceLang]}.`,
+      `The owner's app is set to ${LANGUAGE_NAMES[sourceLang]}, but the text may be written in any language (often Spanish or Catalan): translate from whatever language each field is in.`,
       "Rules:",
       "- Translate faithfully. Use the standard veterinary term when there is one (drug names stay as written; keep doses and units exactly).",
       "- Do NOT add, infer, diagnose, summarise or give advice. Do not fix what the owner wrote.",
       "- An empty input field stays an empty string.",
+      `- Every non-empty field in your answer MUST be written in ${LANGUAGE_NAMES[target_lang]}. Never copy the original wording unless it is already ${LANGUAGE_NAMES[target_lang]}, a proper name or a drug name (e.g. \"negro\" -> \"black\" in English).`,
       `- \"symptoms\" is what is happening to the animal now. Translate it into ${LANGUAGE_NAMES[target_lang]} in plain first person from the owner (\"Since yesterday he...\").`,
       `- \"symptoms_back\" is your ${LANGUAGE_NAMES[target_lang]} symptoms translated back into ${LANGUAGE_NAMES[sourceLang]}, so the owner can check the meaning.`,
       "",
