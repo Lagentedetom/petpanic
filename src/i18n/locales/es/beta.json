@@ -92,7 +92,7 @@
     },
     "perks": {
       "title": "Qué te llevas tú",
-      "trial": "<strong>30 días gratis de PetPanic Social</strong>, sin tarjeta: zonas de paseo y amigos. Después, si quieres seguir, 4,99 €/mes o 39,99 €/año.",
+      "trial": "<strong>2 meses gratis de PetPanic Social</strong>, sin tarjeta: zonas de paseo y amigos. Después, si quieres seguir, 2,99 €/mes o 24,99 €/año.",
       "free": "<strong>Buscar es gratis, siempre.</strong> Para participar en el piloto no tienes que pagar nada.",
       "team": "<strong>Acceso directo al equipo.</strong> Si algo no te encaja, nos escribes y lo miramos contigo."
     }
@@ -102,7 +102,7 @@
     "items": {
       "free": {
         "q": "¿Es gratis?",
-        "a": "Buscar es gratis, siempre. PetPanic Social, con zonas de paseo y amigos, cuesta 4,99 €/mes o 39,99 €/año, con 30 días gratis sin tarjeta. Para el piloto no la necesitas."
+        "a": "Buscar es gratis, siempre. PetPanic Social, con zonas de paseo y amigos, cuesta 2,99 €/mes o 24,99 €/año, con 2 meses gratis sin tarjeta. Para el piloto no la necesitas."
       },
       "data": {
         "q": "¿Qué pasa con mis datos?",

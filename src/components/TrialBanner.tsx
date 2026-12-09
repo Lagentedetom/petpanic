@@ -12,7 +12,7 @@ import { useSubscription } from '../hooks/useSubscription';
  * - Subscription columns missing       → hidden (defensive: don't shout at users
  *                                        before the launch migration is applied)
  * - Active paid subscriber             → hidden (no upsell needed)
- * - Currently in 30-day trial          → countdown ("Te quedan X días…")
+ * - Currently in 60-day trial          → countdown ("Te quedan X días…")
  * - Last 5 days of trial               → urgent variant (orange CTA)
  * - Trial ended / subscription expired → "Tu mes gratis ha terminado…"
  * - Plain free user (never had Social) → soft upsell ("Descubre PetPanic Social")

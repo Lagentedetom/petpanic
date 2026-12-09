@@ -92,7 +92,7 @@
     },
     "perks": {
       "title": "What's in it for you",
-      "trial": "<strong>30 days of PetPanic Social free</strong>, no card needed: walking zones and friends. After that, if you want to keep it, €4.99/month or €39.99/year.",
+      "trial": "<strong>2 months of PetPanic Social free</strong>, no card needed: walking zones and friends. After that, if you want to keep it, €2.99/month or €24.99/year.",
       "free": "<strong>Searching is always free.</strong> You don't have to pay anything to take part in the pilot.",
       "team": "<strong>A direct line to the team.</strong> If something doesn't feel right, write to us and we'll look at it with you."
     }
@@ -102,7 +102,7 @@
     "items": {
       "free": {
         "q": "Is it free?",
-        "a": "Searching is always free. PetPanic Social, with walking zones and friends, costs €4.99/month or €39.99/year, with 30 days free and no card needed. You don't need it for the pilot."
+        "a": "Searching is always free. PetPanic Social, with walking zones and friends, costs €2.99/month or €24.99/year, with 2 months free and no card needed. You don't need it for the pilot."
       },
       "data": {
         "q": "What happens to my data?",

@@ -92,7 +92,7 @@
     },
     "perks": {
       "title": "Què hi guanyes",
-      "trial": "<strong>30 dies gratis de PetPanic Social</strong>, sense targeta: zones de passeig i amics. Després, si vols continuar, 4,99 €/mes o 39,99 €/any.",
+      "trial": "<strong>2 mesos gratis de PetPanic Social</strong>, sense targeta: zones de passeig i amics. Després, si vols continuar, 2,99 €/mes o 24,99 €/any.",
       "free": "<strong>Buscar és gratis, sempre.</strong> Per participar en la prova pilot no has de pagar res.",
       "team": "<strong>Accés directe a l'equip.</strong> Si alguna cosa no et convenç, ens escrius i ho mirem amb tu."
     }
@@ -102,7 +102,7 @@
     "items": {
       "free": {
         "q": "És gratis?",
-        "a": "Buscar és gratis, sempre. PetPanic Social, amb zones de passeig i amics, costa 4,99 €/mes o 39,99 €/any, amb 30 dies gratis sense targeta. Per a la prova pilot no et cal."
+        "a": "Buscar és gratis, sempre. PetPanic Social, amb zones de passeig i amics, costa 2,99 €/mes o 24,99 €/any, amb 2 mesos gratis sense targeta. Per a la prova pilot no et cal."
       },
       "data": {
         "q": "Què passa amb les meves dades?",

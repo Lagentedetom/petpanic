@@ -20,8 +20,8 @@ import {
 
 // Precios de la web (Stripe). En iOS y Android el precio que se enseña es el
 // que devuelve la tienda, ya en la moneda del usuario.
-const PRICE_MONTHLY = 4.99;
-const PRICE_ANNUAL = 39.99;
+const PRICE_MONTHLY = 2.99;
+const PRICE_ANNUAL = 24.99;
 const ANNUAL_SAVINGS_PCT = Math.round(((PRICE_MONTHLY * 12 - PRICE_ANNUAL) / (PRICE_MONTHLY * 12)) * 100);
 
 type Interval = 'month' | 'year';
