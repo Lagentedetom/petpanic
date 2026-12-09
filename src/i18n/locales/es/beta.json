@@ -55,8 +55,8 @@
         "desc": "Cada alerta tiene su chat, con fotos, para que quien vea a tu mascota te lo pueda contar."
       },
       "tag": {
-        "title": "Chapa con QR",
-        "desc": "Si alguien encuentra a tu mascota y escanea su chapa, ve su ficha y, si está perdida, tu teléfono."
+        "title": "QR para el collar",
+        "desc": "Lo descargas, lo imprimes y se lo pones en el collar. Si alguien encuentra a tu mascota y lo escanea, ve su ficha y, si está perdida, tu teléfono."
       },
       "friends": {
         "title": "Red de amigos",

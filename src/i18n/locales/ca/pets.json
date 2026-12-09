@@ -39,7 +39,8 @@
   },
   "qr": {
     "title": "QR de {{name}}",
-    "description": "Escaneja'l per obrir el perfil públic de la teva mascota. Imprimeix-lo i posa'l al collar."
+    "description": "Escaneja'l per obrir el perfil públic de la teva mascota. Descarrega'l, imprimeix-lo i posa'l al collar.",
+    "download": "Descarrega per imprimir"
   },
   "register": {
     "titleNew": "Registra una mascota",

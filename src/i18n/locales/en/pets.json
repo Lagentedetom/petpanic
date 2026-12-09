@@ -39,7 +39,8 @@
   },
   "qr": {
     "title": "{{name}}'s QR code",
-    "description": "Scan it to open your pet's public profile. Print it and attach it to their collar."
+    "description": "Scan it to open your pet's public profile. Download it, print it and attach it to their collar.",
+    "download": "Download to print"
   },
   "register": {
     "titleNew": "Add a pet",

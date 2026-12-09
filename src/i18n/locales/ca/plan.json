@@ -64,7 +64,7 @@
       "panic": "Botó del pànic i alerta al mapa",
       "notify": "Avís als veïns i protectores a 5 km",
       "chat": "Xat de l'alerta, amb fotos",
-      "qr": "Placa amb QR per al collar",
+      "qr": "QR per imprimir i posar-li al collar",
       "health": "Historial de salut de cada mascota"
     },
     "note": "Això no serà mai de pagament. Si deixes Social, les teves zones continuen al mapa i la cerca funciona igual."
@@ -78,7 +78,7 @@
     "title": "Preguntes freqüents",
     "free": {
       "q": "He de pagar per llançar una alerta?",
-      "a": "No. Les alertes, els avisos, el xat, les fitxes i la placa amb QR són gratuïts i ho continuaran sent."
+      "a": "No. Les alertes, els avisos, el xat, les fitxes i el QR per al collar són gratuïts i ho continuaran sent."
     },
     "trial": {
       "q": "Com funciona la prova?",

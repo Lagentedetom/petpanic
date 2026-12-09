@@ -64,7 +64,7 @@
       "panic": "Botón del pánico y alerta en el mapa",
       "notify": "Aviso a vecinos y protectoras en 5 km",
       "chat": "Chat de la alerta, con fotos",
-      "qr": "Chapa con QR para el collar",
+      "qr": "QR para imprimir y ponerle en el collar",
       "health": "Historial de salud de cada mascota"
     },
     "note": "Esto no va a ser nunca de pago. Si dejas Social, tus zonas siguen en el mapa y la búsqueda funciona igual."
@@ -78,7 +78,7 @@
     "title": "Preguntas frecuentes",
     "free": {
       "q": "¿Tengo que pagar para lanzar una alerta?",
-      "a": "No. Las alertas, los avisos, el chat, las fichas y la chapa con QR son gratis y lo van a seguir siendo."
+      "a": "No. Las alertas, los avisos, el chat, las fichas y el QR para el collar son gratis y lo van a seguir siendo."
     },
     "trial": {
       "q": "¿Cómo funciona la prueba?",

@@ -55,8 +55,8 @@
         "desc": "Cada alerta té el seu xat, amb fotos, perquè qui vegi la teva mascota t'ho pugui explicar."
       },
       "tag": {
-        "title": "Placa amb QR",
-        "desc": "Si algú troba la teva mascota i n'escaneja la placa, en veu la fitxa i, si s'ha perdut, el teu telèfon."
+        "title": "QR per al collar",
+        "desc": "El descarregues, l'imprimeixes i li poses al collar. Si algú troba la teva mascota i l'escaneja, en veu la fitxa i, si s'ha perdut, el teu telèfon."
       },
       "friends": {
         "title": "Xarxa d'amics",

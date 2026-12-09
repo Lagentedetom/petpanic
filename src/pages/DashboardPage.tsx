@@ -1,9 +1,9 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
-import { Dog, Cat, Plus, Bell, AlertCircle, MapPin, ChevronLeft, Edit2, CheckCircle2, X, QrCode, Clock, History, Plane } from 'lucide-react';
-import { QRCodeSVG } from 'qrcode.react';
+import { Dog, Cat, Plus, Bell, AlertCircle, MapPin, ChevronLeft, Edit2, CheckCircle2, X, QrCode, Clock, History, Plane, Download } from 'lucide-react';
+import { QRCodeCanvas, QRCodeSVG } from 'qrcode.react';
 import { useApp } from '../context/AppContext';
 import { calculateDistance, formatDistance } from '../utils';
 import type { Pet } from '../types';
@@ -18,6 +18,20 @@ export default function DashboardPage() {
   const { pets, nearbyAlerts, activeAlerts, resolvedAlerts, location, triggerPanic, resolveAlert } = useApp();
   const [confirmPanicPet, setConfirmPanicPet] = useState<Pet | null>(null);
   const [qrPet, setQrPet] = useState<Pet | null>(null);
+  const qrCanvasRef = useRef<HTMLCanvasElement>(null);
+
+  // Descarga el QR en PNG grande (1024 px) para imprimirlo nítido.
+  const downloadQr = (pet: Pet) => {
+    const canvas = qrCanvasRef.current;
+    if (!canvas) return;
+    const a = document.createElement('a');
+    a.href = canvas.toDataURL('image/png');
+    const slug = pet.name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-zA-Z0-9]+/g, '-').toLowerCase() || 'mascota';
+    a.download = `petpanic-qr-${slug}.png`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  };
 
   return (
     <motion.div key="dashboard" initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: 20 }} className="space-y-8">
@@ -193,6 +207,11 @@ export default function DashboardPage() {
                 />
               </div>
               <p className="text-xs text-stone-500 break-all">{PUBLIC_APP_URL}/pet/{qrPet.id}</p>
+              <QRCodeCanvas ref={qrCanvasRef} value={`${PUBLIC_APP_URL}/pet/${qrPet.id}`} size={1024} level="M" marginSize={4} className="hidden" aria-hidden="true" />
+              <button onClick={() => downloadQr(qrPet)}
+                className="w-full flex items-center justify-center gap-2 py-3 bg-orange-600 hover:bg-orange-700 text-white rounded-2xl font-bold transition-colors">
+                <Download className="w-5 h-5" aria-hidden="true" /> {t('qr.download')}
+              </button>
               <button onClick={() => setQrPet(null)}
                 className="w-full py-3 border border-stone-200 rounded-2xl font-bold text-stone-600 hover:bg-stone-50 transition-colors">
                 {t('common:actions.close')}

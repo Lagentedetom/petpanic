@@ -55,8 +55,8 @@
         "desc": "Every alert has its own chat, with photos, so anyone who sees your pet can tell you."
       },
       "tag": {
-        "title": "QR tag",
-        "desc": "If someone finds your pet and scans their tag, they see your pet's profile and, if your pet is lost, your phone number."
+        "title": "QR code for the collar",
+        "desc": "Download it, print it and put it on the collar. If someone finds your pet and scans it, they see your pet's profile and, if your pet is lost, your phone number."
       },
       "friends": {
         "title": "Friends network",

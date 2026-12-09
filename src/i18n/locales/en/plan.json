@@ -64,7 +64,7 @@
       "panic": "Panic button and alert on the map",
       "notify": "Alert to neighbours and shelters within 5 km",
       "chat": "Alert chat, with photos",
-      "qr": "QR tag for the collar",
+      "qr": "QR code to print and put on the collar",
       "health": "Health record for each pet"
     },
     "note": "This will never be paid. If you leave Social, your zones stay on the map and searching works just the same."
@@ -78,7 +78,7 @@
     "title": "Questions",
     "free": {
       "q": "Do I have to pay to send an alert?",
-      "a": "No. Alerts, notifications, the chat, pet profiles and the QR tag are free and will stay that way."
+      "a": "No. Alerts, notifications, the chat, pet profiles and the collar QR code are free and will stay that way."
     },
     "trial": {
       "q": "How does the trial work?",
