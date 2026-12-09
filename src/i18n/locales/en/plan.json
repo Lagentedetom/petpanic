@@ -40,8 +40,7 @@
       "friendArrives": "Get told when a friend arrives, even if you're at home",
       "friends": "Friends by code and private messages",
       "travel": "Travel: which papers it needs in each country",
-      "vets": "Emergency vets near you or at your destination",
-      "sheet": "Vet sheet translated into the vet's language"
+      "vets": "Emergency vets near you or at your destination"
     },
     "cta": "Turn on PetPanic Social",
     "ctaTrial": "Subscribe now",
@@ -65,7 +64,8 @@
       "notify": "Alert to neighbours and shelters within 5 km",
       "chat": "Alert chat, with photos",
       "qr": "QR code to print and put on the collar",
-      "health": "Health record for each pet"
+      "health": "Health record for each pet",
+      "sheet": "Vet sheet translated into the vet's language"
     },
     "note": "This will never be paid. If you leave Social, your zones stay on the map and searching works just the same."
   },

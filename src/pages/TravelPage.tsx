@@ -26,7 +26,7 @@ export default function TravelPage() {
   const { t, i18n } = useTranslation('travel');
   const navigate = useNavigate();
   const [params, setParams] = useSearchParams();
-  const { pets } = useApp();
+  const { pets, petsLoaded } = useApp();
   const { hasActiveSocial } = useSubscription();
   const lang = i18n.resolvedLanguage ?? i18n.language;
 
@@ -70,7 +70,7 @@ export default function TravelPage() {
         </div>
       </div>
 
-      {!pet ? (
+      {!pet && !petsLoaded ? null : !pet ? (
         <div className="bg-white border-2 border-dashed border-stone-200 rounded-3xl p-10 text-center space-y-4">
           <p className="text-stone-500">{t('noPets')}</p>
           <button onClick={() => navigate('/pets/register')} className="text-orange-700 font-bold">{t('pets:dashboard.registerNow')}</button>
@@ -166,7 +166,7 @@ export default function TravelPage() {
           )}
 
           {/* Ficha para el veterinario */}
-          <button onClick={() => navigate(`/viajes/${pet.id}/ficha?lang=${hasActiveSocial ? sheetLang : lang}`)} className="w-full bg-white p-5 rounded-3xl border border-stone-200 shadow-sm flex items-center gap-4 text-left hover:border-stone-300 transition-colors">
+          <button onClick={() => navigate(`/viajes/${pet.id}/ficha?lang=${sheetLang}`)} className="w-full bg-white p-5 rounded-3xl border border-stone-200 shadow-sm flex items-center gap-4 text-left hover:border-stone-300 transition-colors">
             <div className="w-12 h-12 rounded-2xl bg-violet-50 flex items-center justify-center flex-shrink-0"><Languages className="w-6 h-6 text-violet-600" aria-hidden="true" /></div>
             <div className="flex-1 min-w-0">
               <p className="font-bold">{t('sheet.title')}</p>

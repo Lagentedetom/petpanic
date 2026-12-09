@@ -40,8 +40,7 @@
       "friendArrives": "Aviso cuando llega un amigo, aunque estés en casa",
       "friends": "Amigos por código y mensajes privados",
       "travel": "Viajes: qué papeles necesita en cada país",
-      "vets": "Urgencias veterinarias cerca de ti o en tu destino",
-      "sheet": "Ficha para el veterinario traducida a su idioma"
+      "vets": "Urgencias veterinarias cerca de ti o en tu destino"
     },
     "cta": "Activar PetPanic Social",
     "ctaTrial": "Suscribirme ya",
@@ -65,7 +64,8 @@
       "notify": "Aviso a vecinos y protectoras en 5 km",
       "chat": "Chat de la alerta, con fotos",
       "qr": "QR para imprimir y ponerle en el collar",
-      "health": "Historial de salud de cada mascota"
+      "health": "Historial de salud de cada mascota",
+      "sheet": "Ficha para el veterinario traducida a su idioma"
     },
     "note": "Esto no va a ser nunca de pago. Si dejas Social, tus zonas siguen en el mapa y la búsqueda funciona igual."
   },

@@ -25,6 +25,8 @@ interface AppContextType {
   zonesLoaded: boolean;
   location: { lat: number; lng: number } | null;
   pets: Pet[];
+  /** True once the first fetch of the user's pets has finished. */
+  petsLoaded: boolean;
   activeAlerts: Alert[];
   resolvedAlerts: Alert[];
   nearbyAlerts: Alert[];
@@ -75,6 +77,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const [zonesLoaded, setZonesLoaded] = useState(false);
   const [location, setLocation] = useState<{ lat: number; lng: number } | null>(null);
   const [pets, setPets] = useState<Pet[]>([]);
+  const [petsLoaded, setPetsLoaded] = useState(false);
   const [activeAlerts, setActiveAlerts] = useState<Alert[]>([]);
   const [resolvedAlerts, setResolvedAlerts] = useState<Alert[]>([]);
   const [walkingZones, setWalkingZones] = useState<WalkingZone[]>([]);
@@ -219,6 +222,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     const fetchPets = async () => {
       const { data } = await supabase.from('pets').select('*').eq('owner_id', user.id);
       setPets((data ?? []) as Pet[]);
+      setPetsLoaded(true);
     };
     fetchPets();
 
@@ -745,7 +749,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   return (
     <AppContext.Provider value={{
-      user, userProfile, loading, zonesLoaded, location, pets, activeAlerts, resolvedAlerts, nearbyAlerts,
+      user, userProfile, loading, zonesLoaded, location, pets, petsLoaded, activeAlerts, resolvedAlerts, nearbyAlerts,
       walkingZones, currentZoneId, friendships, friendProfiles,
       primaryZonePresence, notification, toasts, showToast, setNotification,
       triggerPanic, resolveAlert,

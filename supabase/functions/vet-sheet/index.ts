@@ -15,7 +15,7 @@
 // Variables de entorno:
 //   GEMINI_API_KEY                        clave de la API de Gemini
 //   SUPABASE_URL, SUPABASE_ANON_KEY       para leer con el JWT del usuario (RLS)
-//   VET_SHEET_REQUIRES_SOCIAL             "false" para abrirlo a todos (por defecto, solo Social)
+//   VET_SHEET_REQUIRES_SOCIAL             "true" para dejarlo solo a Social (por defecto, abierto a todos: decisión de Nico, 09-12-2026)
 
 import { serve } from "https://deno.land/std@0.177.0/http/server.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
@@ -66,7 +66,7 @@ serve(async (req) => {
     const sourceLang = LANGUAGE_NAMES[source_lang] ? source_lang : "es";
     const symptomsText = typeof symptoms === "string" ? symptoms.trim().slice(0, MAX_SYMPTOMS) : "";
 
-    if (Deno.env.get("VET_SHEET_REQUIRES_SOCIAL") !== "false") {
+    if (Deno.env.get("VET_SHEET_REQUIRES_SOCIAL") === "true") {
       const { data: active } = await supabase.rpc("is_social_active", { p_user: user.id });
       if (!active) return json(402, { error: "social_required" });
     }

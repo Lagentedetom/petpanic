@@ -40,8 +40,7 @@
       "friendArrives": "Avís quan arriba un amic, encara que siguis a casa",
       "friends": "Amics per codi i missatges privats",
       "travel": "Viatges: quins papers necessita a cada país",
-      "vets": "Urgències veterinàries a prop teu o al teu destí",
-      "sheet": "Fitxa per al veterinari traduïda al seu idioma"
+      "vets": "Urgències veterinàries a prop teu o al teu destí"
     },
     "cta": "Activa PetPanic Social",
     "ctaTrial": "Subscriu-me ara",
@@ -65,7 +64,8 @@
       "notify": "Avís als veïns i protectores a 5 km",
       "chat": "Xat de l'alerta, amb fotos",
       "qr": "QR per imprimir i posar-li al collar",
-      "health": "Historial de salut de cada mascota"
+      "health": "Historial de salut de cada mascota",
+      "sheet": "Fitxa per al veterinari traduïda al seu idioma"
     },
     "note": "Això no serà mai de pagament. Si deixes Social, les teves zones continuen al mapa i la cerca funciona igual."
   },
