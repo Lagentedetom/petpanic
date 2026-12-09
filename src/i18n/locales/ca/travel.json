@@ -114,5 +114,13 @@
     "directions": "Com arribar-hi",
     "mapsFallback": "Cercar urgències a Google Maps",
     "disclaimer": "Dades d'OpenStreetMap, les manté la comunitat. Truca abans d'anar-hi: l'horari pot no estar al dia."
+  },
+  "lock": {
+    "badge": "Part de PetPanic Social",
+    "cta": "Mira PetPanic Social",
+    "tripBody": "Et diem quins papers i vacunes necessita per entrar a cada país i en quines dates, també per tornar.",
+    "vetsBody": "Clíniques veterinàries d'urgències a prop teu o al teu destí, amb telèfon i com arribar-hi.",
+    "sheetTitle": "Fitxa en un altre idioma",
+    "sheetBody": "Traduïm el seu historial i el que li passa a l'idioma del veterinari. En el teu idioma, la fitxa és gratuïta."
   }
 }

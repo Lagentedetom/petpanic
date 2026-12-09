@@ -2,12 +2,14 @@ import { useMemo, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { motion } from 'motion/react';
-import { ChevronLeft, ChevronRight, HeartPulse, Languages, Plane, CheckCircle2, CircleDashed, AlertTriangle, Info, ExternalLink, Dog, Cat } from 'lucide-react';
+import { ChevronLeft, ChevronRight, HeartPulse, Languages, Plane, Siren, CheckCircle2, CircleDashed, AlertTriangle, Info, ExternalLink, Dog, Cat } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { cn } from '../lib/cn';
 import { usePetHealth, healthProgress } from '../lib/petHealth';
 import { buildChecklist, DESTINATIONS, OFFICIAL_SOURCES, REVIEWED_AT, sheetLanguageFor, type CheckStatus, type Destination } from '../lib/travelRules';
 import EmergencyVets from '../components/EmergencyVets';
+import SocialLock from '../components/SocialLock';
+import { useSubscription } from '../hooks/useSubscription';
 
 const STATUS_ICON: Record<CheckStatus, { icon: typeof Info; className: string }> = {
   ok: { icon: CheckCircle2, className: 'text-green-600' },
@@ -25,6 +27,7 @@ export default function TravelPage() {
   const navigate = useNavigate();
   const [params, setParams] = useSearchParams();
   const { pets } = useApp();
+  const { hasActiveSocial } = useSubscription();
   const lang = i18n.resolvedLanguage ?? i18n.language;
 
   const pet = pets.find(p => p.id === params.get('pet')) ?? pets[0];
@@ -101,7 +104,10 @@ export default function TravelPage() {
             <ChevronRight className="w-5 h-5 text-stone-300" aria-hidden="true" />
           </button>
 
-          {/* Preparar el viaje */}
+          {/* Preparar el viaje (Social) */}
+          {!hasActiveSocial ? (
+            <SocialLock icon={Plane} title={t('trip.title')} body={t('lock.tripBody')} />
+          ) : (
           <section className="bg-white rounded-3xl border border-stone-200 shadow-sm p-6 space-y-5" aria-labelledby="trip-title">
             <div className="flex items-start gap-3">
               <div className="w-10 h-10 rounded-xl bg-sky-50 flex items-center justify-center flex-shrink-0"><Plane className="w-5 h-5 text-sky-600" aria-hidden="true" /></div>
@@ -157,9 +163,10 @@ export default function TravelPage() {
               </div>
             )}
           </section>
+          )}
 
           {/* Ficha para el veterinario */}
-          <button onClick={() => navigate(`/viajes/${pet.id}/ficha?lang=${sheetLang}`)} className="w-full bg-white p-5 rounded-3xl border border-stone-200 shadow-sm flex items-center gap-4 text-left hover:border-stone-300 transition-colors">
+          <button onClick={() => navigate(`/viajes/${pet.id}/ficha?lang=${hasActiveSocial ? sheetLang : lang}`)} className="w-full bg-white p-5 rounded-3xl border border-stone-200 shadow-sm flex items-center gap-4 text-left hover:border-stone-300 transition-colors">
             <div className="w-12 h-12 rounded-2xl bg-violet-50 flex items-center justify-center flex-shrink-0"><Languages className="w-6 h-6 text-violet-600" aria-hidden="true" /></div>
             <div className="flex-1 min-w-0">
               <p className="font-bold">{t('sheet.title')}</p>
@@ -168,7 +175,9 @@ export default function TravelPage() {
             <ChevronRight className="w-5 h-5 text-stone-300" aria-hidden="true" />
           </button>
 
-          <EmergencyVets country={destination || undefined} localLang={sheetLang} />
+          {hasActiveSocial
+            ? <EmergencyVets country={destination || undefined} localLang={sheetLang} />
+            : <SocialLock icon={Siren} title={t('vets.title')} body={t('lock.vetsBody')} />}
         </>
       )}
     </motion.div>

@@ -9,6 +9,8 @@ import { cn } from '../lib/cn';
 import { usePetHealth } from '../lib/petHealth';
 import { SHEET_LABELS } from '../lib/vetSheetLabels';
 import { SHEET_LANGUAGES, type SheetLanguage } from '../lib/travelRules';
+import { useSubscription } from '../hooks/useSubscription';
+import SocialLock from '../components/SocialLock';
 
 type FreeField = 'breed' | 'color' | 'traits' | 'other_vaccines' | 'allergies' | 'conditions' | 'medications' | 'surgeries' | 'diet' | 'notes';
 
@@ -50,7 +52,10 @@ export default function VetSheetPage() {
 
   const appLang = (i18n.resolvedLanguage ?? i18n.language) as SheetLanguage;
   const requested = params.get('lang') as SheetLanguage | null;
-  const lang: SheetLanguage = requested && SHEET_LANGUAGES.includes(requested) ? requested : 'en';
+  const { hasActiveSocial } = useSubscription();
+  // Without Social the sheet is only available in the app's own language.
+  const fallbackLang: SheetLanguage = hasActiveSocial ? 'en' : (SHEET_LANGUAGES.includes(appLang) ? appLang : 'es');
+  const lang: SheetLanguage = requested && SHEET_LANGUAGES.includes(requested) ? requested : fallbackLang;
   const L = SHEET_LABELS[lang];
 
   const [symptoms, setSymptoms] = useState('');
@@ -66,6 +71,7 @@ export default function VetSheetPage() {
   };
   const fingerprint = JSON.stringify([source, symptoms.trim()]);
   const sameLanguage = lang === appLang;
+  const locked = !hasActiveSocial && !sameLanguage;
 
   // Al cambiar de idioma, recupera la última traducción guardada en el móvil.
   useEffect(() => {
@@ -139,6 +145,7 @@ export default function VetSheetPage() {
                 {SHEET_LANGUAGES.map(code => { const n = names.of(code) ?? code; return <option key={code} value={code}>{n.charAt(0).toLocaleUpperCase(appLang) + n.slice(1)}</option>; })}
               </select>
             </div>
+            {!locked && (<>
             <div>
               <label htmlFor="sheet-symptoms" className="block text-xs font-bold uppercase tracking-wider text-stone-500 mb-1.5">{t('sheet.symptoms')}</label>
               <textarea id="sheet-symptoms" rows={3} value={symptoms} maxLength={2000} placeholder={t('sheet.symptomsPh')} onChange={e => setSymptoms(e.target.value)}
@@ -161,12 +168,16 @@ export default function VetSheetPage() {
                 <p className="text-stone-700">{translation.symptoms_back}</p>
               </div>
             )}
+            </>)}
             {!health && <p className="text-sm text-orange-700">{t('sheet.emptyHealth')}</p>}
           </div>
         </div>
       )}
 
       {/* La ficha: lo que se enseña al veterinario */}
+      {locked ? (
+        <SocialLock icon={Languages} title={t('lock.sheetTitle')} body={t('lock.sheetBody')} />
+      ) : (
       <article lang={lang} className={cn('bg-white rounded-3xl border-2 border-stone-900 p-6 space-y-5', presenting && 'text-lg')} aria-label={L.title}>
         <header className="flex items-center gap-4">
           <div className="w-20 h-20 rounded-2xl bg-stone-100 overflow-hidden flex-shrink-0">
@@ -208,6 +219,7 @@ export default function VetSheetPage() {
         </dl>
         {!sameLanguage && fresh && <p className="text-xs text-stone-500 italic">{L.machine}</p>}
       </article>
+      )}
 
       <div className="flex gap-3 print:hidden">
         <button onClick={() => setPresenting(p => !p)} className="flex-1 flex items-center justify-center gap-2 bg-stone-900 text-white font-bold py-3.5 rounded-2xl">

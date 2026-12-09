@@ -14,17 +14,17 @@
     "activeLabel": "Plan activo",
     "activeAnnual": "PetPanic Social anual",
     "activeMonthly": "PetPanic Social mensual",
-    "managedOnWeb": "Tu suscripción se gestiona desde la web de PetPanic.",
-    "managedOnApple": "Tu suscripción se gestiona desde la App Store, en los ajustes de tu iPhone.",
-    "managedOnGoogle": "Tu suscripción se gestiona desde Google Play.",
+    "managedOnWeb": "Tu suscripción se gestiona desde la web de PetPanic.",
+    "managedOnApple": "Tu suscripción se gestiona desde la App Store, en los ajustes de tu iPhone.",
+    "managedOnGoogle": "Tu suscripción se gestiona desde Google Play.",
     "manage": "Gestionar suscripción",
     "trialLabel": "Prueba gratuita",
-    "trialDaysLeft_one": "Te queda {{count}} día de PetPanic Social",
-    "trialDaysLeft_other": "Te quedan {{count}} días de PetPanic Social",
-    "trialBody": "Tienes todo Social sin pagar nada ni dar tarjeta. Al acabar, decides si sigues.",
+    "trialDaysLeft_one": "Te queda {{count}} día de PetPanic Social",
+    "trialDaysLeft_other": "Te quedan {{count}} días de PetPanic Social",
+    "trialBody": "Tienes todo Social sin pagar nada ni dar tarjeta. Al acabar, decides si sigues.",
     "expiredLabel": "Tu prueba gratuita ha terminado",
     "expiredTitle": "Activa Social para volver a tus zonas",
-    "expiredBody": "Buscar a tu mascota sigue siendo gratis. Las zonas de paseo y los amigos vuelven en cuanto actives Social."
+    "expiredBody": "Buscar a tu mascota sigue siendo gratis. Las zonas de paseo y los amigos vuelven en cuanto actives Social."
   },
   "social": {
     "badge": "Lo gratis va incluido",
@@ -34,11 +34,14 @@
     "perYear": "al año",
     "perMonth": "al mes",
     "features": {
-      "zones": "Crea tu zona de paseo y únete a las de tu barrio",
-      "join": "Aparece en las zonas a las que te apuntas",
-      "count": "Mira cuánta gente pasea ahora en tus zonas",
-      "friendArrives": "Aviso cuando llega un amigo, aunque estés en casa",
-      "friends": "Amigos por código y mensajes privados"
+      "zones": "Crea tu zona de paseo y únete a las de tu barrio",
+      "join": "Aparece en las zonas a las que te apuntas",
+      "count": "Mira cuánta gente pasea ahora en tus zonas",
+      "friendArrives": "Aviso cuando llega un amigo, aunque estés en casa",
+      "friends": "Amigos por código y mensajes privados",
+      "travel": "Viajes: qué papeles necesita en cada país",
+      "vets": "Urgencias veterinarias cerca de ti o en tu destino",
+      "sheet": "Ficha para el veterinario traducida a su idioma"
     },
     "cta": "Activar PetPanic Social",
     "ctaTrial": "Suscribirme ya",
@@ -57,36 +60,37 @@
     "title": "Buscar a tu mascota",
     "always": "gratis, siempre",
     "features": {
-      "pets": "Fichas sin límite para todas tus mascotas",
-      "panic": "Botón del pánico y alerta en el mapa",
-      "notify": "Aviso a vecinos y protectoras en 5 km",
-      "chat": "Chat de la alerta, con fotos",
-      "qr": "Chapa con QR para el collar"
+      "pets": "Fichas sin límite para todas tus mascotas",
+      "panic": "Botón del pánico y alerta en el mapa",
+      "notify": "Aviso a vecinos y protectoras en 5 km",
+      "chat": "Chat de la alerta, con fotos",
+      "qr": "Chapa con QR para el collar",
+      "health": "Historial de salud de cada mascota"
     },
-    "note": "Esto no va a ser nunca de pago. Si dejas Social, tus zonas siguen en el mapa y la búsqueda funciona igual."
+    "note": "Esto no va a ser nunca de pago. Si dejas Social, tus zonas siguen en el mapa y la búsqueda funciona igual."
   },
   "privacy": {
     "title": "Tu ubicación, sin letra pequeña",
-    "location": "Mientras usas la app guardamos tu posición <b>redondeada a unos 100 metros</b>, para saber qué alertas te tocan. No te seguimos con la app cerrada y nadie más ve dónde estás.",
-    "zones": "En las zonas de paseo, tu nombre solo lo ven <b>tus amigos</b>. Los demás ven cuánta gente hay, nunca quién."
+    "location": "Mientras usas la app guardamos tu posición <b>redondeada a unos 100 metros</b>, para saber qué alertas te tocan. No te seguimos con la app cerrada y nadie más ve dónde estás.",
+    "zones": "En las zonas de paseo, tu nombre solo lo ven <b>tus amigos</b>. Los demás ven cuánta gente hay, nunca quién."
   },
   "faq": {
     "title": "Preguntas frecuentes",
     "free": {
       "q": "¿Tengo que pagar para lanzar una alerta?",
-      "a": "No. Las alertas, los avisos, el chat, las fichas y la chapa con QR son gratis y lo van a seguir siendo."
+      "a": "No. Las alertas, los avisos, el chat, las fichas y la chapa con QR son gratis y lo van a seguir siendo."
     },
     "trial": {
       "q": "¿Cómo funciona la prueba?",
-      "a": "Al crear la cuenta tienes 30 días de Social sin dar tarjeta. Al acabar, si no te suscribes, pierdes las zonas de paseo y los amigos, pero la búsqueda sigue igual. No se te cobra nada sin que lo pidas."
+      "a": "Al crear la cuenta tienes 30 días de Social sin dar tarjeta. Al acabar, si no te suscribes, pierdes las zonas de paseo y los amigos, pero la búsqueda sigue igual. No se te cobra nada sin que lo pidas."
     },
     "cancel": {
       "q": "¿Puedo cancelar cuando quiera?",
-      "a": "Sí, desde {{store}}. Si cancelas, mantienes Social hasta el final del periodo que ya has pagado."
+      "a": "Sí, desde {{store}}. Si cancelas, mantienes Social hasta el final del periodo que ya has pagado."
     },
     "zones": {
       "q": "¿Qué pasa con mis zonas si dejo Social?",
-      "a": "Siguen en el mapa para todos. Recuperas su parte social en cuanto vuelvas a activar Social, sin perder nada."
+      "a": "Siguen en el mapa para todos. Recuperas su parte social en cuanto vuelvas a activar Social, sin perder nada."
     }
   }
 }

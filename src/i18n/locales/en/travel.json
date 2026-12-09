@@ -114,5 +114,13 @@
     "directions": "Directions",
     "mapsFallback": "Search emergency vets on Google Maps",
     "disclaimer": "OpenStreetMap data, maintained by the community. Call before you go: opening hours may be out of date."
+  },
+  "lock": {
+    "badge": "Part of PetPanic Social",
+    "cta": "See PetPanic Social",
+    "tripBody": "We tell you which papers and vaccines it needs to enter each country and by when, including the way back.",
+    "vetsBody": "Emergency vet clinics near you or at your destination, with phone number and directions.",
+    "sheetTitle": "Sheet in another language",
+    "sheetBody": "We translate its health record and what's wrong into the vet's language. In your own language, the sheet is free."
   }
 }

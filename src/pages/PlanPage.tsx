@@ -236,7 +236,7 @@ export default function PlanPage() {
           </div>
 
           <ul className="space-y-2.5 text-sm">
-            {(['zones', 'join', 'count', 'friendArrives', 'friends'] as const).map((key) => (
+            {(['zones', 'join', 'count', 'friendArrives', 'friends', 'travel', 'vets', 'sheet'] as const).map((key) => (
               <li key={key} className="flex gap-2.5">
                 <Check aria-hidden="true" className="w-4 h-4 mt-0.5 flex-shrink-0 text-orange-400" />
                 <span className="text-stone-200">{t(`social.features.${key}`)}</span>
@@ -288,7 +288,7 @@ export default function PlanPage() {
           </p>
         </div>
         <ul className="space-y-2.5 text-sm">
-          {(['pets', 'panic', 'notify', 'chat', 'qr'] as const).map((key) => (
+          {(['pets', 'panic', 'notify', 'chat', 'qr', 'health'] as const).map((key) => (
             <li key={key} className="flex gap-2.5">
               <Check aria-hidden="true" className="w-4 h-4 mt-0.5 flex-shrink-0 text-emerald-600" />
               <span className="text-stone-700">{t(`free.features.${key}`)}</span>
